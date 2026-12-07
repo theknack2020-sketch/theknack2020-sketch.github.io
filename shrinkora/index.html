@@ -1,50 +1,140 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" dir="ltr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Shrinkora — the clean, on-device video compressor. Shrink it, send it, it never leaves your phone.">
-<title>Shrinkora — Video Compressor</title>
-<style>
-  :root { --bg: #F6F1E6; --fg: #211C15; --muted: #6E655A; --accent: #B23A26; --gold: #E9AE2E; --card: #FCF8EF; --border: rgba(41, 34, 23, 0.12); }
-  @media (prefers-color-scheme: dark) { :root { --bg: #000; --fg: #F0E8D9; --muted: #A89D89; --accent: #E8542F; --gold: #E8542F; --card: #16120B; --border: rgba(243, 234, 215, 0.15); } }
-  * { box-sizing: border-box; }
-  body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.6; margin: 0; padding: 48px 20px 64px; text-align: center; }
-  main { max-width: 620px; margin: 0 auto; }
-  .drum { width: 120px; height: 120px; border-radius: 50%; margin: 0 auto 24px; background: radial-gradient(circle at 35% 30%, #E4C37B, #96742F); display: flex; align-items: center; justify-content: center; }
-  .drum span { width: 84px; height: 84px; border-radius: 50%; background: #171106; color: var(--gold); display: flex; align-items: center; justify-content: center; font-family: "New York", Georgia, serif; font-size: 40px; font-weight: 700; }
-  h1 { font-family: "New York", Georgia, "Times New Roman", serif; font-size: 2.4rem; margin: 8px 0; }
-  .tag { color: var(--muted); font-size: 1.15rem; margin-bottom: 32px; }
-  .features { text-align: left; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px 24px; margin: 24px 0; }
-  .features li { margin-bottom: 8px; }
-  a.btn { display: inline-block; background: var(--gold); color: #211C15; text-decoration: none; font-weight: 600; padding: 12px 28px; border-radius: 999px; margin-top: 8px; }
-  nav { margin-top: 36px; }
-  nav a { color: var(--accent); text-decoration: underline; margin: 0 8px; }
-  footer { color: var(--muted); font-size: 0.85rem; margin-top: 40px; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shrinkora: Video Compressor — fits the size limit</title>
+<meta name="description" content="Shrinkora is an app for iPhone that compresses a video on your iPhone so it fits the size limit of where you are sending it.">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://theknackapps.com/shrinkora/">
+<meta name="apple-itunes-app" content="app-id=6794055483">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#96311F" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#96311F" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TheKnack">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Shrinkora: Video Compressor — fits the size limit">
+<meta property="og:description" content="Shrinkora is an app for iPhone that compresses a video on your iPhone so it fits the size limit of where you are sending it.">
+<meta property="og:url" content="https://theknackapps.com/shrinkora/">
+<meta property="og:image" content="https://theknackapps.com/assets/og/shrinkora-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Shrinkora: Video Compressor">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://theknackapps.com/assets/og/shrinkora-1200x630.jpg">
+<meta name="twitter:description" content="Shrinkora is an app for iPhone that compresses a video on your iPhone so it fits the size limit of where you are sending it.">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/brand/theknack-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<style>:root{--d:#96311F;--di:#FFF8F7;--g:#FAF7F3;--g2:#F1EAE3;--i:#37120B;--i2:#68392F;--a:#C25F4B;--e:transparent}@media (prefers-color-scheme: dark){:root{--d:#96311F;--di:#FFF8F7;--g:#1E1310;--g2:#2E1C18;--i:#FFEDE9;--i2:#E0C3BC;--a:#E78672;--e:transparent}}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://theknackapps.com/#org",
+   "name": "TheKnack",
+   "description": "TheKnack is the name behind 32 apps for iPhone and iPad on the App Store.",
+   "url": "https://theknackapps.com/",
+   "logo": "https://theknackapps.com/assets/brand/theknack-512.png",
+   "sameAs": [
+    "https://apps.apple.com/developer/id1885204934"
+   ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "support@theknackapps.com"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://theknackapps.com/#website",
+   "url": "https://theknackapps.com/",
+   "name": "TheKnack",
+   "alternateName": [
+    "theknackapps.com"
+   ],
+   "publisher": {
+    "@id": "https://theknackapps.com/#org"
+   },
+   "inLanguage": "en"
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://theknackapps.com/shrinkora/",
+   "url": "https://theknackapps.com/shrinkora/",
+   "name": "Shrinkora: Video Compressor — fits the size limit",
+   "description": "Shrinkora is an app for iPhone that compresses a video on your iPhone so it fits the size limit of where you are sending it.",
+   "isPartOf": {
+    "@id": "https://theknackapps.com/#website"
+   },
+   "about": {
+    "@id": "https://theknackapps.com/shrinkora/#app"
+   },
+   "primaryImageOfPage": "https://theknackapps.com/assets/og/shrinkora-1200x630.jpg",
+   "dateModified": "2026-12-06",
+   "inLanguage": "en",
+   "breadcrumb": {
+    "@id": "https://theknackapps.com/shrinkora/#breadcrumb"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://theknackapps.com/shrinkora/#app",
+   "name": "Shrinkora: Video Compressor",
+   "description": "Shrinkora is an app for iPhone that compresses a video on your iPhone so it fits the size limit of where you are sending it.",
+   "applicationCategory": "MultimediaApplication",
+   "operatingSystem": "iOS 17.0 or later",
+   "installUrl": "https://apps.apple.com/app/id6794055483",
+   "sameAs": [
+    "https://apps.apple.com/app/id6794055483"
+   ],
+   "url": "https://theknackapps.com/shrinkora/",
+   "image": "https://theknackapps.com/assets/icons/shrinkora-512.jpg",
+   "publisher": {
+    "@id": "https://theknackapps.com/#org"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "url": "https://apps.apple.com/app/id6794055483",
+    "availability": "https://schema.org/InStock"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://theknackapps.com/shrinkora/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "TheKnack",
+     "item": "https://theknackapps.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Shrinkora",
+     "item": "https://theknackapps.com/shrinkora/"
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
-<body>
-<main>
-  <h1>Shrinkora</h1>
-  <p class="tag">Shrink it. Send it. It never leaves your phone.</p>
-
-  <div class="hero">
-    <p>The clean, on-device video compressor. Pick a video, pick where it's going, and Shrinkora makes it fit — with no ads, no tracking, and no uploads.</p>
-    <ul>
-      <li><strong>Made to fit</strong> — WhatsApp, iMessage, Email, Discord, or a custom megabyte target</li>
-      <li><strong>Proof before you commit</strong> — see the result size and a quality preview first</li>
-      <li><strong>On-device only</strong> — your video is compressed by your phone's hardware encoder</li>
-      <li><strong>No photo-library access</strong> — the system picker hands over just the one video</li>
-      <li><strong>No network</strong> — the app has no networking code, so nothing can be uploaded</li>
-      <li>Batch mode and custom targets in <strong>Shrinkora Pro</strong>; 3 free compressions to start</li>
-    </ul>
-  </div>
-
-  <p class="tag" style="font-size:1rem;">No ads · No tracking · Never leaves your phone. App Privacy: Data Not Collected.</p>
-
-  <p><a href="./privacy-policy.html">Privacy Policy</a> · <a href="./terms-of-use.html">Terms of Use</a> · <a href="./support.html">Support</a></p>
-
-  <footer>© 2026 TheKnack</footer>
+<body class="room short">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="wordmark" href="/" aria-label="TheKnack, home">The<span>Knack</span></a><nav aria-label="Site"><ul><li><a href="/#apps">Apps</a></li><li><a href="/about/">About</a></li></ul></nav></header>
+<main id="main">
+<header class="door"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">TheKnack</a></li><li><a href="/#apps">Apps</a></li><li aria-current="page">Shrinkora</li></ol></nav><img class="app-icon" src="/assets/icons/shrinkora-192.png" width="112" height="112" alt="Shrinkora app icon"><h1 style="--lw:10">Shrinkora: Video Compressor</h1><p class="app-meta"><span>Listed under <a href="/#g-tools">Everyday tools</a></span> <span>from <a href="/about/">TheKnack</a></span></p><p class="lede">Shrinkora is an app for iPhone that compresses a video on your iPhone so it fits the size limit of where you are sending it.</p><p class="cta"><a class="btn" href="https://apps.apple.com/app/id6794055483"><span>View Shrinkora in the App Store</span></a></p></header><div class="room-body"><div class="room-main"><section class="sect" aria-labelledby="facts"><h2 id="facts">Key facts</h2><table class="facts"><caption class="vh">Shrinkora: Video Compressor</caption><tbody><tr><th scope="row">Made by</th><td>TheKnack</td></tr><tr><th scope="row">Works on</th><td>iPhone</td></tr><tr><th scope="row">Requires</th><td>iOS 17.0 or later</td></tr><tr><th scope="row">App Store category</th><td>Photo &amp; Video</td></tr><tr><th scope="row">Languages</th><td>English</td></tr><tr><th scope="row">Data collected</th><td>None. The App Store privacy label says Data Not Collected.</td></tr><tr><th scope="row">Where to get it</th><td>On the App Store: <a href="https://apps.apple.com/app/id6794055483">Shrinkora: Video Compressor</a> (ID 6794055483)</td></tr></tbody></table></section><section class="sect" aria-labelledby="support"><h2 id="support">Support and legal pages</h2><p>Questions about Shrinkora: <a href="mailto:support@theknackapps.com">support@theknackapps.com</a></p><ul class="links"><li><a href="/shrinkora/support.html">Support</a></li><li><a href="/shrinkora/privacy-policy.html">Privacy Policy</a></li><li><a href="/shrinkora/terms-of-use.html">Terms of Use</a></li></ul></section><section class="sect" aria-labelledby="more"><h2 id="more">More apps in Everyday tools by TheKnack</h2><ul class="links"><li><a href="/db-meter/">dB Meter: Decibel Sound Level</a></li><li><a href="/fanwake/">FanWake: Flash &amp; Light Alarm</a></li><li><a href="/caliper/">Caliper: Level, Ruler &amp; Angle</a></li><li><a href="/ratora/">Ratora</a></li><li><a href="/did-i/">did I? - Daily Check Reminder</a></li><li><a href="/tidora/">Tidora: Clean Photos by Month</a></li><li><a href="/wrenchlog/">WrenchLog: Car Maintenance Log</a></li></ul><p class="back"><a href="/#apps">All apps</a></p></section></div></div>
 </main>
+<footer class="foot" aria-label="Footer"><p class="foot-line"><a class="wordmark" href="/" aria-label="TheKnack, home">The<span>Knack</span></a> <span>makes apps for iPhone and iPad.</span></p><ul class="foot-links"><li><a href="/">All apps</a></li><li><a href="/about/">About</a></li><li><a href="https://apps.apple.com/developer/id1885204934">App Store developer page</a></li><li><a href="mailto:support@theknackapps.com">support@theknackapps.com</a></li></ul></footer>
 </body>
 </html>

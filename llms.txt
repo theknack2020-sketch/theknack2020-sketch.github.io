@@ -1,73 +1,480 @@
 # TheKnack
 
-> TheKnack makes apps for iPhone and iPad. 32 of them are on the App Store, and all are listed below with one plain sentence and an App Store link. 6 have a full page on this site with key facts, what is included with the download, privacy and answers to common questions.
+> TheKnack makes apps for iPhone and iPad. This page lists all 32 by what they are for, each with a plain sentence and a link to its App Store page.
 
-## App pages on this site
+## Pages on this site
 
-- [Ethiopian Bible: Lost Books](https://theknackapps.com/ethiopian-bible/): An offline English reader for the King James Bible and the Book of Enoch, with Jubilees, Jasher, Meqabyan and the KJV Apocrypha in the Full Library, and a map of the 81-book Ethiopian canon.
-- [Septuagint LXX: Old Testament](https://theknackapps.com/septuagint/): An English and Greek Septuagint reader for iPhone and iPad in Brenton’s 1851 edition, with the Apostles’ Map of 1,606 links between the New Testament and the Old.
-- [Migora: Migraine Tracker](https://theknackapps.com/migora/): A private migraine and headache diary: log an attack in a few taps on a true-black screen and see the air pressure around your attacks, with no account.
-- [NoBuy: No Spend Day Tracker](https://theknackapps.com/no-buy/): Tracks no-spend days with one question each night, and helps in the moment with an urge timer and a waiting list.
-- [dB Meter: Decibel Sound Level](https://theknackapps.com/db-meter/): A sound level meter in dBA with the minimum, LEQ and maximum, today’s NIOSH noise dose, and measuring with the screen locked for up to 8 hours.
-- [FanWake: Flash & Light Alarm](https://theknackapps.com/fanwake/): An alarm clock whose alarm screen flashes between two colors you pick, with an optional blinking flashlight and, on iPhone, vibration on every flash.
+### [TheKnack: apps for iPhone and iPad](https://theknackapps.com/)
 
-## All apps on the App Store
+TheKnack makes apps for iPhone and iPad. This page lists all 32 by what they are for, each with a plain sentence and a link to its App Store page.
 
-### Faith and reading
+### [About TheKnack, maker of apps for iPhone and iPad](https://theknackapps.com/about/)
 
-- Ethiopian Bible: Lost Books: An offline English reader for the King James Bible and the Book of Enoch, with Jubilees, Jasher, Meqabyan and the KJV Apocrypha in the Full Library, and a map of the 81-book Ethiopian canon. https://apps.apple.com/app/id6793595535
-- Septuagint LXX: Old Testament: An English and Greek Septuagint reader for iPhone and iPad in Brenton’s 1851 edition, with the Apostles’ Map of 1,606 links between the New Testament and the Old. https://apps.apple.com/app/id6799791328
+TheKnack is the name behind 32 apps for iPhone and iPad on the App Store, all listed together on one App Store developer page.
 
-### Health and fitness
+### [Ethiopian Bible: Lost Books — offline reader with Enoch](https://theknackapps.com/ethiopian-bible/)
 
-- Migora: Migraine Tracker: A private migraine and headache diary: log an attack in a few taps on a true-black screen and see the air pressure around your attacks, with no account. https://apps.apple.com/app/id6789600102
-- Pressora: Barometric Pressure: Reads the air pressure with your iPhone’s own sensor and lines it up with a 48-hour pressure forecast. https://apps.apple.com/app/id6789722462
-- Lumifaste: Fasting Stage Timer: A fasting timer that shows the time and your current fasting stage on the Lock Screen and in the Dynamic Island. https://apps.apple.com/app/id6760971357
-- AquaFaste — Hydration Score: A water tracker that sets a daily goal from your weight and activity level and gives you a Hydration Score from 0 to 100. https://apps.apple.com/app/id6760975661
-- Restbell: Sets, Rounds & Rest: A timer for the rest between lifting sets and for the work and rest blocks of interval training. https://apps.apple.com/app/id6801274064
-- Nurova: Baby & Contraction: One app for pregnancy week by week, a contraction timer, and a newborn’s feeds and sleep. https://apps.apple.com/app/id6789838880
+An offline English Bible reader for iPhone and iPad with the King James Bible, the Book of Enoch and more books of the Ethiopian Orthodox canon.
 
-### Habits and journaling
+An offline English reader for the King James Bible and the Book of Enoch, with Jubilees, Jasher, Meqabyan and the KJV Apocrypha in the Full Library, and a map of the 81-book Ethiopian canon.
 
-- Micro Journal: One Line a Day: A journal for one sentence a day, with an optional mood tag on each entry. https://apps.apple.com/app/id6760717868
-- Tendril Habits: A habit tracker with a garden that grows as you keep your habits. https://apps.apple.com/app/id6760949423
-- Selfora: Daily Affirmations: A feed of first-person “I am” affirmations, grouped by theme. https://apps.apple.com/app/id6782375179
-- Horizora: The Day Stack: Shows the time until or since a date as a stack of years, months, weeks or days, in a Home Screen widget. https://apps.apple.com/app/id6801275379
+- Made by: TheKnack
+- Works on: iPhone and iPad
+- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad
+- App Store category: Books (also listed under Reference)
+- Languages: English
+- Works without a connection: Yes. The whole library is on the device.
+- Account needed: No. There is no account and no ads.
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6793595535
 
-### Money
+### [Septuagint LXX: Old Testament — Brenton’s English and Greek](https://theknackapps.com/septuagint/)
 
-- NoBuy: No Spend Day Tracker: Tracks no-spend days with one question each night, and helps in the moment with an urge timer and a waiting list. https://apps.apple.com/app/id6760716822
-- ThingCost - Daily Cost Tracker: Shows the daily cost of the things you own: what you paid, divided by how long you have owned it. https://apps.apple.com/app/id6760629048
-- Cadora: Gift Readiness: Keeps gift ideas for the people in your life and shows how ready you are for each birthday, anniversary and occasion. https://apps.apple.com/app/id6789179574
+Brenton’s 1851 English Septuagint with his Greek text beside it, for iPhone and iPad, and a map linking New Testament verses to the Old Testament.
 
-### Everyday tools
+An English and Greek Septuagint reader for iPhone and iPad in Brenton’s 1851 edition, with the Apostles’ Map of 1,606 links between the New Testament and the Old.
 
-- dB Meter: Decibel Sound Level: A sound level meter in dBA with the minimum, LEQ and maximum, today’s NIOSH noise dose, and measuring with the screen locked for up to 8 hours. https://apps.apple.com/app/id6760597296
-- FanWake: Flash & Light Alarm: An alarm clock whose alarm screen flashes between two colors you pick, with an optional blinking flashlight and, on iPhone, vibration on every flash. https://apps.apple.com/app/id6760596100
-- Caliper: Level, Ruler & Angle: A bubble level, an on-screen ruler, an angle finder and a quick sound check in one app. https://apps.apple.com/app/id6794116622
-- Ratora: A unit converter for 14 unit families that shows the answer as you type. https://apps.apple.com/app/id6801280293
-- did I? - Daily Check Reminder: Confirms everyday checks, such as locking the door, with one tap that records the time and, with location on, the place. https://apps.apple.com/app/id6760625773
-- Shrinkora: Video Compressor: Compresses a video on your iPhone so it fits the size limit of where you are sending it. https://apps.apple.com/app/id6794055483
-- Tidora: Clean Photos by Month: Clears the camera roll one month at a time: swipe to keep or delete, then confirm. https://apps.apple.com/app/id6782422062
-- WrenchLog: Car Maintenance Log: A car maintenance log with a VIN decoder and safety recall checks against the NHTSA database. https://apps.apple.com/app/id6760980170
+- Made by: TheKnack
+- Works on: iPhone and iPad; the App Store also offers the iPad version on Mac (marked “Designed for iPad. Not verified for macOS.”) and on Apple Vision
+- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad; macOS 14.0 or later on a Mac with an Apple M1 chip or later; visionOS 1.0 or later on Apple Vision
+- App Store category: Reference (also listed under Books)
+- Languages: English. The scripture can also be shown in Brenton’s Greek.
+- Works without a connection: Yes. The English and Greek text and the map are inside the app, and the app’s own code makes no network calls.
+- Account needed: No. There is no account and no ads, and the app asks for no permissions.
+- Data collected: None. The app’s privacy manifest declares no collected data and no tracking, and its App Store privacy answer is Data Not Collected.
+- Translation: Sir Lancelot Brenton’s 1851 English translation and the Greek text he compiled, both in the public domain; New Testament verses in the map are from the King James Version (1769 text).
+- Where to get it: https://apps.apple.com/app/id6799791328
 
-### Family and pets
+### [Migora: Migraine Tracker — a private headache diary](https://theknackapps.com/migora/)
 
-- Dayrow: Visual Schedule: A visual schedule for children: a morning, a bedtime or a whole day laid out as a row of picture cards. https://apps.apple.com/app/id6794449826
-- Vettie: Pet Vaccine Reminder: A pet vaccination record that shows what is due. https://apps.apple.com/app/id6760741400
+A private migraine and headache diary for iPhone and iPad: log an attack in a few taps on a true-black screen, and Migora records the air pressure around it.
 
-### Hobby logs
+A private migraine and headache diary: log an attack in a few taps on a true-black screen and see the air pressure around your attacks, with no account.
 
-- Citora: City Travel Log: A map of every city you have visited, with more than 69,000 cities searchable offline. https://apps.apple.com/app/id6798396285
-- Saponora: Soap Making Log: A soap-making log with lye math and a cure tracker that says when bars are ready from their weight. https://apps.apple.com/app/id6798702739
-- Ovenspring: Sourdough Log: A sourdough starter log that measures each rise from photos of the jar that you mark. https://apps.apple.com/app/id6798660827
-- Coneglow: Pottery Log & Glaze: A pottery notebook that follows each piece from throwing to firing, with the glazes you used. https://apps.apple.com/app/id6798674813
-- Feltside: Vinyl Record Log: A log of your vinyl records: what you have, their condition, what you have played and how many hours are on your stylus. https://apps.apple.com/app/id6800852846
-- Flockora: Backyard Chickens: A backyard chicken log for daily egg counts, hens, health notes and purchases. https://apps.apple.com/app/id6793725764
-- Gambora: Keeps the chess openings you play as a map of lines and shows which ones are due for review. https://apps.apple.com/app/id6800003716
+- Made by: TheKnack
+- Works on: iPhone and iPad; the App Store also offers the iPad version on Mac (marked “Designed for iPad. Not verified for macOS.”) and on Apple Vision
+- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad; macOS 14.0 or later on a Mac with an Apple M1 chip or later; visionOS 1.0 or later on Apple Vision
+- App Store category: Health & Fitness (also listed under Medical)
+- Languages: English
+- Account needed: No. There is no account and no ads.
+- Data collected: None declared: Migora’s privacy manifests list no collected data and no tracking.
+- Location: Optional. An approximate location goes to Apple Weather, never to the developer; the next 48 hours of pressure and pressure-drop alerts need it.
+- Where to get it: https://apps.apple.com/app/id6789600102
+
+### [NoBuy: No Spend Day Tracker — for no-buy challenges](https://theknackapps.com/no-buy/)
+
+An iPhone and iPad app for no-spend and no-buy challenges: one question each night counts the days you keep, with no bank connection and no account.
+
+Tracks no-spend days with one question each night, and helps in the moment with an urge timer and a waiting list.
+
+- Made by: TheKnack
+- Works on: iPhone and iPad
+- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad
+- App Store category: Finance (also listed under Lifestyle)
+- Languages: English
+- Works without a connection: Yes. Everything the app does runs on the device. Buying or restoring NoBuy Pro and the system rating request go through Apple, and web pages open only when you tap a link.
+- Account needed: No. There is no account, no bank connection and no ads.
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6760716822
+
+### [dB Meter: Decibel Sound Level — measure noise on iPhone](https://theknackapps.com/db-meter/)
+
+A sound level meter for iPhone and iPad: decibels with minimum, LEQ and maximum, measuring with the screen locked, and a daily NIOSH noise dose.
+
+A sound level meter in dBA with the minimum, LEQ and maximum, today’s NIOSH noise dose, and measuring with the screen locked for up to 8 hours.
+
+- Made by: TheKnack
+- Works on: iPhone and iPad
+- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad
+- App Store category: Utilities
+- Languages: English
+- Works without a connection: Yes. Everything the app does runs on the device. Buying or restoring dB Meter Pro and the system rating request go through Apple, and web pages open only when you tap a link.
+- Account needed: No. There is no account and no ads.
+- Data collected: None declared: the app’s privacy manifest lists no collected data and no tracking.
+- Measures: With dB Meter open or with the screen locked, up to 8 hours per measurement.
+- Where to get it: https://apps.apple.com/app/id6760597296
+
+### [FanWake: Flash & Light Alarm — flashing colors you pick](https://theknackapps.com/fanwake/)
+
+An alarm clock for iPhone and iPad that you can see: while FanWake is open, the screen flashes two colors you pick and the flashlight can blink with it.
+
+An alarm clock whose alarm screen flashes between two colors you pick, with an optional blinking flashlight and, on iPhone, vibration on every flash.
+
+- Made by: TheKnack
+- Works on: iPhone and iPad
+- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad
+- App Store category: Utilities (also listed under Lifestyle)
+- Languages: English
+- Works without a connection: Yes. Everything the app does runs on the device. Buying or restoring FanWake Pro and the system rating request go through Apple, and web pages open only when you tap a link.
+- Account needed: No. There is no account and no ads.
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- How it rings: iOS 26 and later, once you allow alarms: a system alarm on the Lock Screen, even on silent and in Focus. iOS 17 to 25, with notifications allowed: a time-sensitive notification that repeats every 30 seconds for about five minutes. FanWake can plan these repeats only for the soonest alarm times, counted from the last time FanWake ran (opened, or Stop, Snooze or a tap on its notification): about the next six alarm times when you have one to three alarms (six mornings with one daily alarm, two mornings with three), fewer with alarms on chosen days, with many alarms, or while an alarm is snoozed or ringing. After that an alarm may ring only once, and with very many alarms some may not ring at all, in which case FanWake warns you on its home screen. Each time FanWake runs, it plans the repeats again.
+- Where to get it: https://apps.apple.com/app/id6760596100
+
+### [Pressora: Barometric Pressure — sensor and 48-hour forecast](https://theknackapps.com/pressora/)
+
+Pressora is an app for iPhone and iPad that reads the air pressure with your iPhone’s own sensor and lines it up with a 48-hour pressure forecast.
+
+Reads the air pressure with your iPhone’s own sensor and lines it up with a 48-hour pressure forecast.
+
+- Made by: TheKnack
+- Works on: iPhone and iPad
+- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad
+- App Store category: Health & Fitness
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6789722462
+
+### [Lumifaste: Fasting Stage Timer — on the Lock Screen](https://theknackapps.com/lumifaste/)
+
+Lumifaste is a fasting timer for iPhone and iPad that shows the time and your current fasting stage on the Lock Screen and in the Dynamic Island.
+
+A fasting timer that shows the time and your current fasting stage on the Lock Screen and in the Dynamic Island.
+
+- Made by: TheKnack
+- Works on: iPhone and iPad
+- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad
+- App Store category: Health & Fitness
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6760971357
+
+### [AquaFaste — Hydration Score — a daily goal from your weight](https://theknackapps.com/aquafaste/)
+
+AquaFaste is a water tracker for iPhone and iPad that sets a daily goal from your weight and activity level and gives you a Hydration Score from 0 to 100.
+
+A water tracker that sets a daily goal from your weight and activity level and gives you a Hydration Score from 0 to 100.
+
+- Made by: TheKnack
+- Works on: iPhone and iPad
+- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad
+- App Store category: Health & Fitness
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6760975661
+
+### [Restbell: Sets, Rounds & Rest — interval training timer](https://theknackapps.com/restbell/)
+
+Restbell is an app for iPhone and Apple Watch: a timer for the rest between lifting sets and for the work and rest blocks of interval training.
+
+A timer for the rest between lifting sets and for the work and rest blocks of interval training.
+
+- Made by: TheKnack
+- Works on: iPhone and Apple Watch
+- Requires: iOS 18.0 or later; watchOS 11.0 or later on Apple Watch
+- App Store category: Health & Fitness
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6801274064
+
+### [Nurova: Baby & Contraction — pregnancy, feeds and sleep](https://theknackapps.com/nurova/)
+
+Nurova is one app on iPhone and iPad for pregnancy week by week, a contraction timer, and a newborn’s feeds and sleep.
+
+One app for pregnancy week by week, a contraction timer, and a newborn’s feeds and sleep.
+
+- Made by: TheKnack
+- Works on: iPhone and iPad
+- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad
+- App Store category: Health & Fitness
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6789838880
+
+### [Micro Journal: One Line a Day — with optional mood tags](https://theknackapps.com/micro-journal/)
+
+Micro Journal is an app for iPhone and iPad: a journal for one sentence a day, with an optional mood tag on each entry.
+
+A journal for one sentence a day, with an optional mood tag on each entry.
+
+- Made by: TheKnack
+- Works on: iPhone and iPad
+- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad
+- App Store category: Lifestyle
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6760717868
+
+### [Tendril Habits — a tracker with a garden that grows](https://theknackapps.com/tendril-habits/)
+
+Tendril Habits is a habit tracker for iPhone and iPad with a garden that grows as you keep your habits.
+
+A habit tracker with a garden that grows as you keep your habits.
+
+- Made by: TheKnack
+- Works on: iPhone and iPad
+- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad
+- App Store category: Health & Fitness
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6760949423
+
+### [Selfora: Daily Affirmations — first-person, grouped by theme](https://theknackapps.com/selfora/)
+
+Selfora is a feed of first-person “I am” affirmations for iPhone and iPad, grouped by theme.
+
+A feed of first-person “I am” affirmations, grouped by theme.
+
+- Made by: TheKnack
+- Works on: iPhone and iPad
+- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad
+- App Store category: Health & Fitness
+- Languages: English
+- Data collected: The App Store privacy label says Data Not Linked to You: Usage Data.
+- Where to get it: https://apps.apple.com/app/id6782375179
+
+### [Horizora: The Day Stack — time until or since a date](https://theknackapps.com/horizora/)
+
+Horizora is an app for iPhone that shows the time until or since a date as a stack of years, months, weeks or days, in a Home Screen widget.
+
+Shows the time until or since a date as a stack of years, months, weeks or days, in a Home Screen widget.
+
+- Made by: TheKnack
+- Works on: iPhone
+- Requires: iOS 17.0 or later
+- App Store category: Utilities
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6801275379
+
+### [ThingCost - Daily Cost Tracker — for the things you own](https://theknackapps.com/thingcost/)
+
+ThingCost is an app for iPhone and iPad that shows the daily cost of the things you own: what you paid, divided by how long you have owned it.
+
+Shows the daily cost of the things you own: what you paid, divided by how long you have owned it.
+
+- Made by: TheKnack
+- Works on: iPhone and iPad
+- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad
+- App Store category: Finance
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6760629048
+
+### [Cadora: Gift Readiness — ready for each birthday](https://theknackapps.com/cadora/)
+
+Cadora is an app for iPhone and iPad that keeps gift ideas for the people in your life and shows how ready you are for each birthday, anniversary and occasion.
+
+Keeps gift ideas for the people in your life and shows how ready you are for each birthday, anniversary and occasion.
+
+- Made by: TheKnack
+- Works on: iPhone and iPad
+- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad
+- App Store category: Lifestyle
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6789179574
+
+### [Caliper: Level, Ruler & Angle — with a quick sound check](https://theknackapps.com/caliper/)
+
+Caliper is a bubble level, an on-screen ruler, an angle finder and a quick sound check in one app for iPhone.
+
+A bubble level, an on-screen ruler, an angle finder and a quick sound check in one app.
+
+- Made by: TheKnack
+- Works on: iPhone
+- Requires: iOS 17.0 or later
+- App Store category: Utilities
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6794116622
+
+### [Ratora — a converter for 14 unit families](https://theknackapps.com/ratora/)
+
+Ratora is an app for iPhone: a unit converter for 14 unit families that shows the answer as you type.
+
+A unit converter for 14 unit families that shows the answer as you type.
+
+- Made by: TheKnack
+- Works on: iPhone
+- Requires: iOS 17.0 or later
+- App Store category: Utilities
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6801280293
+
+### [did I? - Daily Check Reminder — one tap records the time](https://theknackapps.com/did-i/)
+
+did I? is an app for iPhone that confirms everyday checks, such as locking the door, with one tap that records the time and, with location on, the place.
+
+Confirms everyday checks, such as locking the door, with one tap that records the time and, with location on, the place.
+
+- Made by: TheKnack
+- Works on: iPhone
+- Requires: iOS 26.0 or later
+- App Store category: Utilities
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6760625773
+
+### [Shrinkora: Video Compressor — fits the size limit](https://theknackapps.com/shrinkora/)
+
+Shrinkora is an app for iPhone that compresses a video on your iPhone so it fits the size limit of where you are sending it.
+
+Compresses a video on your iPhone so it fits the size limit of where you are sending it.
+
+- Made by: TheKnack
+- Works on: iPhone
+- Requires: iOS 17.0 or later
+- App Store category: Photo & Video
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6794055483
+
+### [Tidora: Clean Photos by Month — swipe to keep or delete](https://theknackapps.com/tidora/)
+
+Tidora is an app for iPhone and iPad that clears the camera roll one month at a time: swipe to keep or delete, then confirm.
+
+Clears the camera roll one month at a time: swipe to keep or delete, then confirm.
+
+- Made by: TheKnack
+- Works on: iPhone and iPad
+- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad
+- App Store category: Photo & Video
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6782422062
+
+### [WrenchLog: Car Maintenance Log — VIN decoder, recall checks](https://theknackapps.com/wrenchlog/)
+
+WrenchLog is a car maintenance log for iPhone and iPad with a VIN decoder and safety recall checks against the NHTSA database.
+
+A car maintenance log with a VIN decoder and safety recall checks against the NHTSA database.
+
+- Made by: TheKnack
+- Works on: iPhone and iPad
+- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad
+- App Store category: Utilities
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6760980170
+
+### [Dayrow: Visual Schedule — picture cards for children](https://theknackapps.com/dayrow/)
+
+Dayrow is a visual schedule for children on iPhone and iPad: a morning, a bedtime or a whole day laid out as a row of picture cards.
+
+A visual schedule for children: a morning, a bedtime or a whole day laid out as a row of picture cards.
+
+- Made by: TheKnack
+- Works on: iPhone and iPad
+- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad
+- App Store category: Education
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6794449826
+
+### [Vettie: Pet Vaccine Reminder — shows what is due](https://theknackapps.com/vettie/)
+
+Vettie is a pet vaccination record for iPhone and iPad that shows what is due.
+
+A pet vaccination record that shows what is due.
+
+- Made by: TheKnack
+- Works on: iPhone and iPad
+- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad
+- App Store category: Health & Fitness
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6760741400
+
+### [Citora: City Travel Log — cities you have visited, on a map](https://theknackapps.com/citora/)
+
+Citora is an app for iPhone: a map of every city you have visited, with more than 69,000 cities searchable offline.
+
+A map of every city you have visited, with more than 69,000 cities searchable offline.
+
+- Made by: TheKnack
+- Works on: iPhone
+- Requires: iOS 17.0 or later
+- App Store category: Travel
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6798396285
+
+### [Saponora: Soap Making Log — lye math and a cure tracker](https://theknackapps.com/saponora/)
+
+Saponora is a soap-making log for iPhone with lye math and a cure tracker that says when bars are ready from their weight.
+
+A soap-making log with lye math and a cure tracker that says when bars are ready from their weight.
+
+- Made by: TheKnack
+- Works on: iPhone
+- Requires: iOS 17.0 or later
+- App Store category: Lifestyle
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6798702739
+
+### [Ovenspring: Sourdough Log — measures each rise from photos](https://theknackapps.com/ovenspring/)
+
+Ovenspring is a sourdough starter log for iPhone that measures each rise from photos of the jar that you mark.
+
+A sourdough starter log that measures each rise from photos of the jar that you mark.
+
+- Made by: TheKnack
+- Works on: iPhone
+- Requires: iOS 17.0 or later
+- App Store category: Food & Drink
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6798660827
+
+### [Coneglow: Pottery Log & Glaze — from throwing to firing](https://theknackapps.com/coneglow/)
+
+Coneglow is a pottery notebook for iPhone that follows each piece from throwing to firing, with the glazes you used.
+
+A pottery notebook that follows each piece from throwing to firing, with the glazes you used.
+
+- Made by: TheKnack
+- Works on: iPhone
+- Requires: iOS 17.0 or later
+- App Store category: Lifestyle
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6798674813
+
+### [Feltside: Vinyl Record Log — condition and stylus hours](https://theknackapps.com/feltside/)
+
+Feltside is a log of your vinyl records for iPhone: what you have, their condition, what you have played and how many hours are on your stylus.
+
+A log of your vinyl records: what you have, their condition, what you have played and how many hours are on your stylus.
+
+- Made by: TheKnack
+- Works on: iPhone
+- Requires: iOS 18.0 or later
+- App Store category: Music
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6800852846
+
+### [Flockora: Backyard Chickens — daily egg counts and hens](https://theknackapps.com/flockora/)
+
+Flockora is an app for iPhone: a backyard chicken log for daily egg counts, hens, health notes and purchases.
+
+A backyard chicken log for daily egg counts, hens, health notes and purchases.
+
+- Made by: TheKnack
+- Works on: iPhone
+- Requires: iOS 17.0 or later
+- App Store category: Lifestyle
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6793725764
+
+### [Gambora — chess openings due for review](https://theknackapps.com/gambora/)
+
+Gambora is an app for iPhone that keeps the chess openings you play as a map of lines and shows which ones are due for review.
+
+Keeps the chess openings you play as a map of lines and shows which ones are due for review.
+
+- Made by: TheKnack
+- Works on: iPhone
+- Requires: iOS 17.0 or later
+- App Store category: Education
+- Languages: English
+- Data collected: None. The App Store privacy label says Data Not Collected.
+- Where to get it: https://apps.apple.com/app/id6800003716
 
 ## About
 
-- [About TheKnack](https://theknackapps.com/about/)
 - [Sitemap](https://theknackapps.com/sitemap.xml)
 - [App Store developer page](https://apps.apple.com/developer/id1885204934)

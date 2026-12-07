@@ -1,148 +1,140 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" dir="ltr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Selfora — daily affirmations and positive self-talk. Private, on-device, built for iPhone and iPad. Become who you want to be.">
-<title>Selfora — Daily Affirmations</title>
-<style>
-  :root {
-    --bg: #FDF1E7; --fg: #3A2A33; --muted: #8A7480;
-    --accent: #E8896B; --card: #FFFFFF; --border: rgba(58, 42, 51, 0.12);
-    --hero-a: #FDF1E7; --hero-b: #F8C9B0; --hero-c: #E8896B;
-    --serif: "New York", Georgia, "Times New Roman", serif;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #1A1020; --fg: #F6E8DE; --muted: #B4A3AE; --accent: #F0A488;
-      --card: #2A1B30; --border: rgba(246, 232, 222, 0.15);
-      --hero-a: #1A1020; --hero-b: #2A1B30; --hero-c: #4A2433;
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Selfora: Daily Affirmations — first-person, grouped by theme</title>
+<meta name="description" content="Selfora is a feed of first-person “I am” affirmations for iPhone and iPad, grouped by theme.">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://theknackapps.com/selfora/">
+<meta name="apple-itunes-app" content="app-id=6782375179">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FFA289" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#9B2B05" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TheKnack">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Selfora: Daily Affirmations — first-person, grouped by theme">
+<meta property="og:description" content="Selfora is a feed of first-person “I am” affirmations for iPhone and iPad, grouped by theme.">
+<meta property="og:url" content="https://theknackapps.com/selfora/">
+<meta property="og:image" content="https://theknackapps.com/assets/og/selfora-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Selfora: Daily Affirmations">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://theknackapps.com/assets/og/selfora-1200x630.jpg">
+<meta name="twitter:description" content="Selfora is a feed of first-person “I am” affirmations for iPhone and iPad, grouped by theme.">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/brand/theknack-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<style>:root{--d:#FFA289;--di:#280C05;--g:#FAF7F3;--g2:#F1EAE3;--i:#361309;--i2:#68392C;--a:#C75B3D;--e:transparent}@media (prefers-color-scheme: dark){:root{--d:#9B2B05;--di:#FFF8F7;--g:#1E1310;--g2:#2E1C18;--i:#FFEDE9;--i2:#E2C2BA;--a:#FF9275;--e:transparent}}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://theknackapps.com/#org",
+   "name": "TheKnack",
+   "description": "TheKnack is the name behind 32 apps for iPhone and iPad on the App Store.",
+   "url": "https://theknackapps.com/",
+   "logo": "https://theknackapps.com/assets/brand/theknack-512.png",
+   "sameAs": [
+    "https://apps.apple.com/developer/id1885204934"
+   ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "support@theknackapps.com"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://theknackapps.com/#website",
+   "url": "https://theknackapps.com/",
+   "name": "TheKnack",
+   "alternateName": [
+    "theknackapps.com"
+   ],
+   "publisher": {
+    "@id": "https://theknackapps.com/#org"
+   },
+   "inLanguage": "en"
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://theknackapps.com/selfora/",
+   "url": "https://theknackapps.com/selfora/",
+   "name": "Selfora: Daily Affirmations — first-person, grouped by theme",
+   "description": "Selfora is a feed of first-person “I am” affirmations for iPhone and iPad, grouped by theme.",
+   "isPartOf": {
+    "@id": "https://theknackapps.com/#website"
+   },
+   "about": {
+    "@id": "https://theknackapps.com/selfora/#app"
+   },
+   "primaryImageOfPage": "https://theknackapps.com/assets/og/selfora-1200x630.jpg",
+   "dateModified": "2026-12-06",
+   "inLanguage": "en",
+   "breadcrumb": {
+    "@id": "https://theknackapps.com/selfora/#breadcrumb"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://theknackapps.com/selfora/#app",
+   "name": "Selfora: Daily Affirmations",
+   "description": "Selfora is a feed of first-person “I am” affirmations for iPhone and iPad, grouped by theme.",
+   "applicationCategory": "HealthApplication",
+   "operatingSystem": "iOS 17.0 or later, iPadOS 17.0 or later",
+   "installUrl": "https://apps.apple.com/app/id6782375179",
+   "sameAs": [
+    "https://apps.apple.com/app/id6782375179"
+   ],
+   "url": "https://theknackapps.com/selfora/",
+   "image": "https://theknackapps.com/assets/icons/selfora-512.jpg",
+   "publisher": {
+    "@id": "https://theknackapps.com/#org"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "url": "https://apps.apple.com/app/id6782375179",
+    "availability": "https://schema.org/InStock"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://theknackapps.com/selfora/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "TheKnack",
+     "item": "https://theknackapps.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Selfora",
+     "item": "https://theknackapps.com/selfora/"
     }
+   ]
   }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    background: var(--bg); color: var(--fg); line-height: 1.6;
-    margin: 0; padding: 0; -webkit-font-smoothing: antialiased;
-  }
-  .hero {
-    background: linear-gradient(135deg, var(--hero-a) 0%, var(--hero-b) 55%, var(--hero-c) 100%);
-    padding: 80px 24px 96px; text-align: center;
-  }
-  .mark { width: 96px; height: 96px; margin: 0 auto 24px; display: grid; place-items: center; }
-  .mark svg { width: 96px; height: 96px; }
-  .hero h1 {
-    font-family: var(--serif);
-    font-size: 2.75rem; font-weight: 700; margin: 0 0 12px; letter-spacing: -0.02em;
-  }
-  .hero p.tagline {
-    font-family: var(--serif);
-    font-size: 1.2rem; font-style: italic; color: var(--fg); opacity: 0.85; margin: 0 0 8px;
-    max-width: 520px; margin-left: auto; margin-right: auto;
-  }
-  .hero p.sub {
-    font-size: 1.05rem; color: var(--muted); margin: 0 0 32px;
-    max-width: 480px; margin-left: auto; margin-right: auto;
-  }
-  .cta {
-    display: inline-block; background: var(--accent); color: #FFFFFF;
-    padding: 14px 28px; border-radius: 999px; font-weight: 600;
-    text-decoration: none; font-size: 1rem;
-  }
-  .badge-note { display: block; margin-top: 14px; color: var(--muted); font-size: 0.8rem; }
-  main { max-width: 720px; margin: 0 auto; padding: 48px 24px 48px; }
-  h2 {
-    font-family: var(--serif);
-    font-size: 1.5rem; font-weight: 700; margin: 40px 0 12px;
-    padding-bottom: 8px; border-bottom: 3px solid var(--accent); display: inline-block;
-  }
-  .feature-grid {
-    display: grid; gap: 16px; margin-top: 24px;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  }
-  .feature {
-    background: var(--card); border: 1px solid var(--border);
-    padding: 20px; border-radius: 16px;
-  }
-  .feature h3 { margin: 0 0 8px; font-size: 1.05rem; }
-  .feature p { margin: 0; color: var(--muted); font-size: 0.95rem; }
-  .nav-links {
-    display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;
-    margin-top: 32px; padding-top: 32px; border-top: 1px solid var(--border);
-  }
-  .nav-links a { color: var(--fg); text-decoration: none; font-weight: 500; font-size: 0.95rem; }
-  .nav-links a:hover { color: var(--accent); }
-  footer { color: var(--muted); font-size: 0.85rem; text-align: center; padding: 32px 24px 48px; }
-</style>
+ ]
+}
+</script>
 </head>
-<body>
-<div class="hero">
-  <div class="mark" aria-hidden="true">
-    <!-- Sunrise gradient disc + serif "S" letterform -->
-    <svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#FBD9A8"/>
-          <stop offset="45%" stop-color="#F2A07C"/>
-          <stop offset="100%" stop-color="#E8896B"/>
-        </linearGradient>
-      </defs>
-      <circle cx="48" cy="48" r="44" fill="url(#sun)"/>
-      <text x="48" y="68" text-anchor="middle"
-            font-family="Georgia, 'Times New Roman', serif"
-            font-size="58" font-style="italic" font-weight="700" fill="#FFFFFF">S</text>
-    </svg>
-  </div>
-  <h1>Selfora</h1>
-  <p class="tagline">Become who you want to be.</p>
-  <p class="sub">Daily affirmations and positive self-talk — private, on-device, and made for your morning, your moments, and your wind-down.</p>
-  <a class="cta" href="#about">Learn more</a>
-  <!-- TODO once the app is live: add the App Store download badge + link here. -->
-</div>
-
-<main id="about">
-  <h2>What it is</h2>
-  <p>Selfora is a daily affirmation app for iPhone and iPad built around one idea: the words you repeat become the person you become. Swipe a calm full-screen feed of "I am" affirmations, favorite the ones that land, and build a gentle daily practice with a short breath-and-repetition session. Everything lives on your device and never asks for an account.</p>
-
-  <h2>Features</h2>
-  <div class="feature-grid">
-    <div class="feature">
-      <h3>Daily affirmations</h3>
-      <p>A calm full-screen feed across 20 categories, from Self-Love to New Beginnings.</p>
-    </div>
-    <div class="feature">
-      <h3>Practice &amp; streak</h3>
-      <p>A 1–2 minute breath-and-repetition session. The habit engine is always free.</p>
-    </div>
-    <div class="feature">
-      <h3>Home &amp; Lock widgets</h3>
-      <p>Affirmations rotate on your Home and Lock Screen throughout the day.</p>
-    </div>
-    <div class="feature">
-      <h3>Private by design</h3>
-      <p>No account, no tracking, no ads. Your data stays on your device.</p>
-    </div>
-    <div class="feature">
-      <h3>Write your own</h3>
-      <p>Add affirmations in your own voice and see them in your feed and widgets.</p>
-    </div>
-    <div class="feature">
-      <h3>Made for iPhone &amp; iPad</h3>
-      <p>A universal app with sunrise themes, dark mode, and a full-canvas iPad layout.</p>
-    </div>
-  </div>
-
-  <h2>Made by TheKnack</h2>
-  <p>Selfora is crafted by TheKnack, a small indie studio building calm, private Apple apps. Part of a wellbeing cluster alongside Nightbook, Micro Journal, and Sleepella.</p>
-
-  <nav class="nav-links" aria-label="Legal">
-    <a href="./privacy-policy.html">Privacy Policy</a>
-    <a href="./terms.html">Terms of Use</a>
-    <a href="./support.html">Support</a>
-  </nav>
+<body class="room short">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="wordmark" href="/" aria-label="TheKnack, home">The<span>Knack</span></a><nav aria-label="Site"><ul><li><a href="/#apps">Apps</a></li><li><a href="/about/">About</a></li></ul></nav></header>
+<main id="main">
+<header class="door"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">TheKnack</a></li><li><a href="/#apps">Apps</a></li><li aria-current="page">Selfora</li></ol></nav><img class="app-icon" src="/assets/icons/selfora-192.png" width="112" height="112" alt="Selfora app icon"><h1 style="--lw:12">Selfora: Daily Affirmations</h1><p class="app-meta"><span>Listed under <a href="/#g-habits">Habits and journaling</a></span> <span>from <a href="/about/">TheKnack</a></span></p><p class="lede">Selfora is a feed of first-person “I am” affirmations for iPhone and iPad, grouped by theme.</p><p class="cta"><a class="btn" href="https://apps.apple.com/app/id6782375179"><span>View Selfora in the App Store</span></a></p></header><div class="room-body"><div class="room-main"><section class="sect" aria-labelledby="facts"><h2 id="facts">Key facts</h2><table class="facts"><caption class="vh">Selfora: Daily Affirmations</caption><tbody><tr><th scope="row">Made by</th><td>TheKnack</td></tr><tr><th scope="row">Works on</th><td>iPhone and iPad</td></tr><tr><th scope="row">Requires</th><td>iOS 17.0 or later; iPadOS 17.0 or later on iPad</td></tr><tr><th scope="row">App Store category</th><td>Health &amp; Fitness</td></tr><tr><th scope="row">Languages</th><td>English</td></tr><tr><th scope="row">Data collected</th><td>The App Store privacy label says Data Not Linked to You: Usage Data.</td></tr><tr><th scope="row">Where to get it</th><td>On the App Store: <a href="https://apps.apple.com/app/id6782375179">Selfora: Daily Affirmations</a> (ID 6782375179)</td></tr></tbody></table></section><section class="sect" aria-labelledby="support"><h2 id="support">Support and legal pages</h2><p>Questions about Selfora: <a href="mailto:support@theknackapps.com">support@theknackapps.com</a></p><ul class="links"><li><a href="/selfora/support.html">Support</a></li><li><a href="/selfora/privacy-policy.html">Privacy Policy</a></li><li><a href="/selfora/terms.html">Terms of Use</a></li></ul></section><section class="sect" aria-labelledby="more"><h2 id="more">More apps in Habits and journaling by TheKnack</h2><ul class="links"><li><a href="/micro-journal/">Micro Journal: One Line a Day</a></li><li><a href="/tendril-habits/">Tendril Habits</a></li><li><a href="/horizora/">Horizora: The Day Stack</a></li></ul><p class="back"><a href="/#apps">All apps</a></p></section></div></div>
 </main>
-
-<footer>© 2026 TheKnack</footer>
+<footer class="foot" aria-label="Footer"><p class="foot-line"><a class="wordmark" href="/" aria-label="TheKnack, home">The<span>Knack</span></a> <span>makes apps for iPhone and iPad.</span></p><ul class="foot-links"><li><a href="/">All apps</a></li><li><a href="/about/">About</a></li><li><a href="https://apps.apple.com/developer/id1885204934">App Store developer page</a></li><li><a href="mailto:support@theknackapps.com">support@theknackapps.com</a></li></ul></footer>
 </body>
 </html>

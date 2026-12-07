@@ -1,75 +1,140 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" dir="ltr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Build your child's day as a row of pictures they can actually follow — first this, then that. 171 cards drawn as one set. No tracking, no subscription.">
-<title>Dayrow — Visual Schedule for Autism & ADHD</title>
-<style>
-  :root {
-    --bg: #EFE3D0; --fg: #2A2118; --muted: #6B5A45;
-    --accent: #B44E30; --card: #F6EDDC; --border: rgba(42, 33, 24, 0.14);
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #1C1712; --fg: #F0E3CC; --muted: #B9A489;
-      --accent: #E67D55; --card: #2A2118; --border: rgba(240, 227, 204, 0.16);
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dayrow: Visual Schedule — picture cards for children</title>
+<meta name="description" content="Dayrow is a visual schedule for children on iPhone and iPad: a morning, a bedtime or a whole day laid out as a row of picture cards.">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://theknackapps.com/dayrow/">
+<meta name="apple-itunes-app" content="app-id=6794449826">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#D4B89B" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#685036" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TheKnack">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Dayrow: Visual Schedule — picture cards for children">
+<meta property="og:description" content="Dayrow is a visual schedule for children on iPhone and iPad: a morning, a bedtime or a whole day laid out as a row of picture cards.">
+<meta property="og:url" content="https://theknackapps.com/dayrow/">
+<meta property="og:image" content="https://theknackapps.com/assets/og/dayrow-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dayrow: Visual Schedule">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://theknackapps.com/assets/og/dayrow-1200x630.jpg">
+<meta name="twitter:description" content="Dayrow is a visual schedule for children on iPhone and iPad: a morning, a bedtime or a whole day laid out as a row of picture cards.">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/brand/theknack-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<style>:root{--d:#D4B89B;--di:#1B150D;--g:#FAF7F4;--g2:#EFEAE6;--i:#261D13;--i2:#514539;--a:#947B61;--e:transparent}@media (prefers-color-scheme: dark){:root{--d:#685036;--di:#FBFAF8;--g:#1B150F;--g2:#272018;--i:#F5F1EC;--i2:#D0C9C2;--a:#C6AE94;--e:transparent}}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://theknackapps.com/#org",
+   "name": "TheKnack",
+   "description": "TheKnack is the name behind 32 apps for iPhone and iPad on the App Store.",
+   "url": "https://theknackapps.com/",
+   "logo": "https://theknackapps.com/assets/brand/theknack-512.png",
+   "sameAs": [
+    "https://apps.apple.com/developer/id1885204934"
+   ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "support@theknackapps.com"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://theknackapps.com/#website",
+   "url": "https://theknackapps.com/",
+   "name": "TheKnack",
+   "alternateName": [
+    "theknackapps.com"
+   ],
+   "publisher": {
+    "@id": "https://theknackapps.com/#org"
+   },
+   "inLanguage": "en"
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://theknackapps.com/dayrow/",
+   "url": "https://theknackapps.com/dayrow/",
+   "name": "Dayrow: Visual Schedule — picture cards for children",
+   "description": "Dayrow is a visual schedule for children on iPhone and iPad: a morning, a bedtime or a whole day laid out as a row of picture cards.",
+   "isPartOf": {
+    "@id": "https://theknackapps.com/#website"
+   },
+   "about": {
+    "@id": "https://theknackapps.com/dayrow/#app"
+   },
+   "primaryImageOfPage": "https://theknackapps.com/assets/og/dayrow-1200x630.jpg",
+   "dateModified": "2026-12-07",
+   "inLanguage": "en",
+   "breadcrumb": {
+    "@id": "https://theknackapps.com/dayrow/#breadcrumb"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://theknackapps.com/dayrow/#app",
+   "name": "Dayrow: Visual Schedule",
+   "description": "Dayrow is a visual schedule for children on iPhone and iPad: a morning, a bedtime or a whole day laid out as a row of picture cards.",
+   "applicationCategory": "EducationalApplication",
+   "operatingSystem": "iOS 17.0 or later, iPadOS 17.0 or later",
+   "installUrl": "https://apps.apple.com/app/id6794449826",
+   "sameAs": [
+    "https://apps.apple.com/app/id6794449826"
+   ],
+   "url": "https://theknackapps.com/dayrow/",
+   "image": "https://theknackapps.com/assets/icons/dayrow-512.jpg",
+   "publisher": {
+    "@id": "https://theknackapps.com/#org"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "url": "https://apps.apple.com/app/id6794449826",
+    "availability": "https://schema.org/InStock"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://theknackapps.com/dayrow/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "TheKnack",
+     "item": "https://theknackapps.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Dayrow",
+     "item": "https://theknackapps.com/dayrow/"
     }
+   ]
   }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    background: var(--bg); color: var(--fg); line-height: 1.62; margin: 0;
-    padding: 24px 20px 64px; -webkit-font-smoothing: antialiased;
-  }
-  main { max-width: 680px; margin: 0 auto; }
-  h1 {
-    font-family: "New York", Georgia, "Times New Roman", serif;
-    font-size: 2rem; font-weight: 700; margin: 24px 0 8px;
-    padding-bottom: 12px; border-bottom: 3px solid var(--accent); display: inline-block;
-  }
-  h2 { font-size: 1.22rem; font-weight: 600; margin: 32px 0 8px; }
-  p, li { font-size: 1rem; }
-  ul { padding-left: 20px; } li { margin-bottom: 6px; }
-  a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
-  a:hover { opacity: .8; }
-  .effective { color: var(--muted); font-size: .9rem; margin-bottom: 24px; }
-  .notice { background: var(--card); border: 1px solid var(--border); border-left: 3px solid var(--accent);
-            padding: 14px 16px; border-radius: 10px; margin: 20px 0; }
-  .tldr { font-weight: 600; font-size: 1.05rem; }
-  .card { background: var(--card); border: 1px solid var(--border); padding: 16px 20px; border-radius: 12px; margin-top: 32px; }
-  nav { margin-bottom: 8px; font-size: .9rem; }
-  footer { color: var(--muted); font-size: .85rem; margin-top: 48px; text-align: center; }
-</style>
+ ]
+}
+</script>
 </head>
-<body>
-<main>
-  <h1>Dayrow</h1>
-  <p class="effective">Visual Schedule · iPhone &amp; iPad</p>
-
-  <div class="notice">
-    <p class="tldr">Build your child's day as a row of pictures they can actually follow — first this, then that.</p>
-  </div>
-
-  <h2>Drawn, not borrowed</h2>
-  <p>171 picture cards, drawn for Dayrow by one hand as a single set. No clip art, no stock icons, no image library.</p>
-
-  <h2>A screen built for a child who cannot read</h2>
-  <p>One giant card for what is happening now, a smaller one for what comes next, and nothing else to touch. No menus, no links, and no way out without your passcode.</p>
-
-  <h2>Nothing leaves your device</h2>
-  <p>No analytics, no accounts, no servers of ours. The only network Dayrow touches is Apple's App Store, to sell and restore Dayrow Pro. What you make stays on the device you made it on.</p>
-
-  <h2>One payment</h2>
-  <p>Free to try. Dayrow Pro unlocks the rest, once. No subscription.</p>
-
-  <div class="card">
-    <p style="margin:0"><a href="https://theknackapps.com/dayrow/support.html">Support</a> · <a href="https://theknackapps.com/dayrow/privacy-policy.html">Privacy</a> · <a href="https://theknackapps.com/dayrow/terms-of-use.html">Terms</a></p>
-  </div>
-
-  <p style="margin-top:28px;color:var(--muted);font-size:.92rem">Dayrow is a visual support tool. It is not medical advice, it does not diagnose or treat anything, and it does not measure your child.</p>
-<footer>© 2026 TheKnack · <a href="https://theknackapps.com/dayrow/">Dayrow</a></footer>
+<body class="room short">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="wordmark" href="/" aria-label="TheKnack, home">The<span>Knack</span></a><nav aria-label="Site"><ul><li><a href="/#apps">Apps</a></li><li><a href="/about/">About</a></li></ul></nav></header>
+<main id="main">
+<header class="door"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">TheKnack</a></li><li><a href="/#apps">Apps</a></li><li aria-current="page">Dayrow</li></ol></nav><img class="app-icon" src="/assets/icons/dayrow-192.png" width="112" height="112" alt="Dayrow app icon"><h1 style="--lw:8">Dayrow: Visual Schedule</h1><p class="app-meta"><span>Listed under <a href="/#g-family">Family and pets</a></span> <span>from <a href="/about/">TheKnack</a></span></p><p class="lede">Dayrow is a visual schedule for children on iPhone and iPad: a morning, a bedtime or a whole day laid out as a row of picture cards.</p><p class="cta"><a class="btn" href="https://apps.apple.com/app/id6794449826"><span>View Dayrow in the App Store</span></a></p></header><div class="room-body"><div class="room-main"><section class="sect" aria-labelledby="facts"><h2 id="facts">Key facts</h2><table class="facts"><caption class="vh">Dayrow: Visual Schedule</caption><tbody><tr><th scope="row">Made by</th><td>TheKnack</td></tr><tr><th scope="row">Works on</th><td>iPhone and iPad</td></tr><tr><th scope="row">Requires</th><td>iOS 17.0 or later; iPadOS 17.0 or later on iPad</td></tr><tr><th scope="row">App Store category</th><td>Education</td></tr><tr><th scope="row">Languages</th><td>English</td></tr><tr><th scope="row">Data collected</th><td>None. The App Store privacy label says Data Not Collected.</td></tr><tr><th scope="row">Where to get it</th><td>On the App Store: <a href="https://apps.apple.com/app/id6794449826">Dayrow: Visual Schedule</a> (ID 6794449826)</td></tr></tbody></table></section><section class="sect" aria-labelledby="support"><h2 id="support">Support and legal pages</h2><p>Questions about Dayrow: <a href="mailto:support@theknackapps.com">support@theknackapps.com</a></p><ul class="links"><li><a href="/dayrow/support.html">Support</a></li><li><a href="/dayrow/privacy-policy.html">Privacy Policy</a></li><li><a href="/dayrow/terms-of-use.html">Terms of Use</a></li></ul></section><section class="sect" aria-labelledby="more"><h2 id="more">More apps in Family and pets by TheKnack</h2><ul class="links"><li><a href="/vettie/">Vettie: Pet Vaccine Reminder</a></li></ul><p class="back"><a href="/#apps">All apps</a></p></section></div></div>
 </main>
+<footer class="foot" aria-label="Footer"><p class="foot-line"><a class="wordmark" href="/" aria-label="TheKnack, home">The<span>Knack</span></a> <span>makes apps for iPhone and iPad.</span></p><ul class="foot-links"><li><a href="/">All apps</a></li><li><a href="/about/">About</a></li><li><a href="https://apps.apple.com/developer/id1885204934">App Store developer page</a></li><li><a href="mailto:support@theknackapps.com">support@theknackapps.com</a></li></ul></footer>
 </body>
 </html>
