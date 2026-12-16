@@ -12,20 +12,21 @@ TheKnack makes apps for iPhone and iPad. This page lists all 32 by what they are
 
 TheKnack is the name behind 32 apps for iPhone and iPad on the App Store, all listed together on one App Store developer page.
 
-### [Ethiopian Bible: Lost Books — offline reader with Enoch](https://theknackapps.com/ethiopian-bible/)
+### [Ethiopian Bible: Lost Books — read and hear Enoch and KJV](https://theknackapps.com/ethiopian-bible/)
 
-An offline English Bible reader for iPhone and iPad with the King James Bible, the Book of Enoch and more books of the Ethiopian Orthodox canon.
+An English Bible app for iPhone and iPad that reads every book aloud: the King James Bible, the Book of Enoch, Jubilees, Meqabyan, the Apocrypha and Jasher.
 
-An offline English reader for the King James Bible and the Book of Enoch, with Jubilees, Jasher, Meqabyan and the KJV Apocrypha in the Full Library, and a map of the 81-book Ethiopian canon.
+An English Bible reader that reads every book aloud: the King James Bible and the Book of Enoch, with Jubilees, Jasher, Meqabyan and the KJV Apocrypha in the Full Library, and a map of the 81-book Ethiopian canon.
 
 - Made by: TheKnack
-- Works on: iPhone and iPad
-- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad
+- Works on: iPhone and iPad; the App Store also offers the iPad version on Mac (marked “Designed for iPad. Not verified for macOS.”) and on Apple Vision
+- Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad; macOS 14.0 or later on a Mac with an Apple M1 chip or later; visionOS 1.0 or later on Apple Vision
 - App Store category: Books (also listed under Reference)
 - Languages: English
-- Works without a connection: Yes. The whole library is on the device.
+- Works without a connection: Reading, yes: the whole library is on the device. Listening, once a book is downloaded; otherwise the narration streams.
 - Account needed: No. There is no account and no ads.
 - Data collected: None. The App Store privacy label says Data Not Collected.
+- Read aloud: 86 books, 1,649 chapters, more than 115 hours, in one computer-generated voice
 - Where to get it: https://apps.apple.com/app/id6793595535
 
 ### [Septuagint LXX: Old Testament — Brenton’s English and Greek](https://theknackapps.com/septuagint/)
