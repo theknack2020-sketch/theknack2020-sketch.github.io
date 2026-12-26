@@ -1,16 +1,24 @@
 # TheKnack
 
-> TheKnack makes apps for iPhone and iPad. This page lists all 32 by what they are for, each with a plain sentence and a link to its App Store page.
+> TheKnack is an independent app, game and web product studio: 30+ apps and games, 87 free web tools and browser products. No ads and no accounts.
+
+## Web tools and products
+
+- [Free web tools](https://theknackapps.com/tools/): 87 free soap-making calculators and guides, the web companion to the Saponora app. They run in the browser.
+- [Soap and Lye Calculator](https://theknackapps.com/tools/soap-calculator/): lye, water and fragrance weights for bar or liquid soap from up to twelve oils.
+- Cookieloom: a cookie manager and editor for Chrome that works on the device. Coming soon to the Chrome Web Store. [Privacy policy](https://theknackapps.com/cookieloom/privacy/)
+- ShelfSignal: an AI shopping readiness audit and benchmark for Shopify stores. Launching soon.
+- World Streetball: a 3v3 arcade street basketball web game with 32 cities. Coming soon.
 
 ## Pages on this site
 
-### [TheKnack: apps for iPhone and iPad](https://theknackapps.com/)
+### [TheKnack: independent app, game and web product studio](https://theknackapps.com/)
 
-TheKnack makes apps for iPhone and iPad. This page lists all 32 by what they are for, each with a plain sentence and a link to its App Store page.
+The home page lists all apps and games by what they are for, each with a sentence, a page and a link to the App Store, and the studio’s web tools, extensions and games.
 
-### [About TheKnack, maker of apps for iPhone and iPad](https://theknackapps.com/about/)
+### [About TheKnack](https://theknackapps.com/about/)
 
-TheKnack is the name behind 32 apps for iPhone and iPad on the App Store, all listed together on one App Store developer page.
+What the studio makes, what stays the same across its products, and how the app pages are written.
 
 ### [Ethiopian Bible: Lost Books — read and hear Enoch and KJV](https://theknackapps.com/ethiopian-bible/)
 

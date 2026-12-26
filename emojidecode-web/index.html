@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmojiDecode — Decode the Emojis</title>
+    <link rel="canonical" href="https://theknackapps.com/emojidecode-web/">
+    <meta name="robots" content="noindex">
+    <style>
+        :root {
+            --primary: #6C5CE7;
+            --primary-dark: #4834D4;
+            --accent: #FDCB6E;
+            --bg: #0F0F1A;
+            --surface: #1A1A2E;
+            --text: #F5F5F5;
+            --text-secondary: #B2BEC3;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+        }
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 80px 24px 60px;
+            text-align: center;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+        }
+        .icon {
+            width: 120px;
+            height: 120px;
+            border-radius: 28px;
+            margin-bottom: 24px;
+            box-shadow: 0 20px 60px rgba(108, 92, 231, 0.4);
+        }
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin-bottom: 12px;
+        }
+        .tagline {
+            font-size: 1.2rem;
+            color: rgba(255,255,255,0.85);
+            max-width: 500px;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            max-width: 900px;
+            margin: -40px auto 60px;
+            padding: 0 24px;
+        }
+        .feature-card {
+            background: var(--surface);
+            border-radius: 20px;
+            padding: 32px 24px;
+            text-align: center;
+        }
+        .feature-emoji { font-size: 2.5rem; margin-bottom: 16px; }
+        .feature-card h3 { font-size: 1.1rem; margin-bottom: 8px; }
+        .feature-card p { color: var(--text-secondary); font-size: 0.95rem; line-height: 1.5; }
+        .links {
+            display: flex;
+            justify-content: center;
+            gap: 32px;
+            padding: 40px 24px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        .links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.2s;
+        }
+        .links a:hover { color: var(--accent); }
+        footer {
+            text-align: center;
+            padding: 24px;
+            color: var(--text-secondary);
+            font-size: 0.8rem;
+        }
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+            .tagline { font-size: 1rem; }
+            .hero { padding: 60px 20px 40px; }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <img src="icon.png" alt="EmojiDecode App Icon" class="icon">
+        <h1>EmojiDecode</h1>
+        <p class="tagline">Can you decode the emojis? 🧩 Test your emoji IQ with 200+ puzzles across 10 categories!</p>
+    </section>
+    <section class="features">
+        <div class="feature-card">
+            <div class="feature-emoji">🎬🍕🌍</div>
+            <h3>10 Categories</h3>
+            <p>Movies, food, countries, music, sports, animals and more. There's something for everyone.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-emoji">🔥</div>
+            <h3>Daily Challenge</h3>
+            <p>A new puzzle every day. Build your streak and share results with friends.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-emoji">🏆</div>
+            <h3>Achievements</h3>
+            <p>Unlock 18 achievements as you progress from beginner to emoji master.</p>
+        </div>
+    </section>
+    <nav class="links">
+        <a href="privacy">Privacy Policy</a>
+        <a href="terms">Terms of Use</a>
+        <a href="support">Support</a>
+    </nav>
+    <footer>© 2026 theknack. All rights reserved.</footer>
+</body>
+</html>

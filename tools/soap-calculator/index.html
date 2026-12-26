@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Soap &amp; Lye Calculator (NaOH and KOH) | TheKnack</title>
+<meta name="description" content="Free soap lye calculator for bar and liquid soap: multi-oil recipes, superfat, water, fragrance, property scores and a printable card.">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://theknackapps.com/tools/soap-calculator/">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0a0b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TheKnack">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Soap &amp; Lye Calculator (NaOH and KOH) | TheKnack">
+<meta property="og:description" content="Free soap lye calculator for bar and liquid soap: multi-oil recipes, superfat, water, fragrance, property scores and a printable card.">
+<meta property="og:url" content="https://theknackapps.com/tools/soap-calculator/">
+<meta property="og:image" content="https://theknackapps.com/assets/og/saponora-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Saponora: Soap Making Log">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Soap &amp; Lye Calculator (NaOH and KOH) | TheKnack">
+<meta name="twitter:image" content="https://theknackapps.com/assets/og/saponora-1200x630.jpg">
+<meta name="twitter:description" content="Free soap lye calculator for bar and liquid soap: multi-oil recipes, superfat, water, fragrance, property scores and a printable card.">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/brand/theknack-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<link rel="stylesheet" href="/assets/tools.css">
+<script src="/assets/soap-calc.js" defer></script>
+<style>:root{--h:#8f7a58}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://theknackapps.com/tools/soap-calculator/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "TheKnack",
+     "item": "https://theknackapps.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Tools",
+     "item": "https://theknackapps.com/tools/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Soap Calculator",
+     "item": "https://theknackapps.com/tools/soap-calculator/"
+    }
+   ]
+  },
+  {
+   "@type": "WebApplication",
+   "@id": "https://theknackapps.com/tools/soap-calculator/#app",
+   "name": "Soap and Lye Calculator",
+   "url": "https://theknackapps.com/tools/soap-calculator/",
+   "description": "Free soap lye calculator for bar and liquid soap: multi-oil recipes, superfat, water, fragrance, property scores and a printable card.",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://theknackapps.com/tools/soap-calculator/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How does the soap calculator work out lye?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It multiplies each oil weight by its SAP value, adds the results, then takes off your superfat percentage. KOH uses the NaOH figure times 1.40272, divided by purity."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What superfat should I use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Five percent is a common starting point for mixed-oil bars. Liquid soap usually sits at 0 to 3%, and 100% coconut bars often use about 20%."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why is the lye weight rounded down?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Rounding down means the display never asks for more lye than the calculation gives, so the superfat is not eroded by rounding."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much water should I use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "38% of oil weight is a traditional default. A 2:1 water to lye ratio uses less water and often unmolds sooner."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use volume instead of weight?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Soap must be made by weight. Cups and spoons are not accurate enough for lye."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why do other calculators give slightly different numbers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SAP values differ between charts and between batches of oil. Use your supplier’s value when you have it, and keep a margin of superfat."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="room short" data-calc>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap bar-in"><a class="wordmark" href="/" aria-label="TheKnack, home"><svg viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4v28M27 4 9.500 19.500 27 32"/></svg><span>TheKnack</span></a><nav aria-label="Site"><ul><li><a href="/#apps">Apps</a></li><li><a href="/tools/" aria-current="true">Tools</a></li><li><a href="/#studio">Studio</a></li><li><a href="/about/">About</a></li></ul></nav></div></header>
+<main id="main">
+<header class="door"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">TheKnack</a></li><li><a href="/tools/">Tools</a></li><li aria-current="page">Soap Calculator</li></ol></nav><h1 style="--lw:10">Soap and Lye Calculator</h1><p class="lede">Build a recipe from up to twelve oils and get lye, water and fragrance weights for bar or liquid soap, in grams, ounces or pounds.</p><p class="cta"><a class="btn" href="#calculator"><span>Start calculating</span></a><a class="btn" href="#sap"><span>SAP chart</span></a></p></header><div class="room-body"><div class="room-main"><section class="sect" aria-labelledby="calculator-h" id="calculator"><h2 id="calculator-h">Your recipe</h2><noscript><p class="msg">The interactive calculator needs JavaScript. The reference tables on this page work without it.</p></noscript>
+<script type="application/json" id="soap-preset">{"total":1000,"unit":"g","lye":"NaOH","purity":90,"superfat":5,"waterMode":"percent","waterValue":38,"frag":3,"rows":[{"oil":"olive","pct":50},{"oil":"coconut-76","pct":30},{"oil":"shea","pct":20}]}</script>
+<div id="soap-app" class="calc" hidden><form id="soap-form" novalidate>
+<fieldset><legend>Oils</legend>
+<div class="toggle" role="radiogroup" aria-label="Enter oils by"><label><input type="radio" name="mode" value="percent" id="mode-percent"> By percentage</label><label><input type="radio" name="mode" value="weight" id="mode-weight"> By weight</label></div>
+<div class="form-grid"><label for="f-unit">Unit<select id="f-unit"><option value="g">grams</option><option value="oz">ounces</option><option value="lb">pounds</option></select></label><label for="f-total"><span id="f-total-label">Total oil weight</span><input id="f-total" type="number" min="0" step="any" inputmode="decimal"></label></div>
+<div id="oil-rows"></div><button type="button" class="calc-btn" id="add-oil">Add oil</button></fieldset>
+<fieldset><legend>Lye</legend><div class="toggle" role="radiogroup" aria-label="Lye type"><label><input type="radio" name="lye" value="NaOH" id="lye-NaOH"> NaOH (bar soap)</label><label><input type="radio" name="lye" value="KOH" id="lye-KOH"> KOH (liquid soap)</label></div>
+<div id="purity-set" class="toggle" role="radiogroup" aria-label="KOH purity"><label><input type="radio" name="purity" value="90" id="purity-90"> KOH 90% pure</label><label><input type="radio" name="purity" value="100" id="purity-100"> KOH 100% pure</label></div></fieldset>
+<fieldset><legend>Superfat, water and fragrance</legend><div class="form-grid">
+<label for="f-sf">Superfat % (0–20)<input id="f-sf" type="number" min="0" max="20" step="0.5" inputmode="decimal"></label>
+<label for="f-sf-range">Superfat slider<input id="f-sf-range" type="range" min="0" max="20" step="0.5"></label>
+<label for="f-water-mode">Water method<select id="f-water-mode"><option value="percent">% of oils</option><option value="ratio">Water : lye ratio</option><option value="concentration">Lye concentration</option></select></label>
+<label for="f-water"><span id="f-water-label">Water</span><input id="f-water" type="number" min="0" step="any" inputmode="decimal"></label>
+<label for="f-frag">Fragrance % of oils<input id="f-frag" type="number" min="0" max="15" step="0.5" inputmode="decimal"></label></div>
+<p>Follow your fragrance or essential oil supplier’s maximum usage rate; IFRA limits apply, and some scents speed up trace.</p></fieldset>
+</form>
+<div id="soap-messages" role="status" aria-live="polite"></div>
+<div id="soap-results"></div>
+<p>Lye weights are always rounded down. Oil values are typical averages that vary by batch and supplier.</p></div></section><section class="sect recipe-sect" id="recipe" aria-labelledby="recipe-h" hidden><h2 id="recipe-h">Printable recipe card</h2><div class="recipe-card" id="recipe-card"></div><button type="button" class="calc-btn" id="print-recipe">Print recipe card</button></section><section class="sect" aria-labelledby="how-h" id="how"><h2 id="how-h">How it works</h2><p>Each oil has a saponification (SAP) value: the grams of sodium hydroxide that turn one gram of it into soap. The calculator adds up oil weight times SAP, then removes the superfat share so some oil is left over.</p><p>For liquid soap it converts to potassium hydroxide by multiplying by 1.40272 and dividing by your KOH purity. Water is set as a share of oils, a ratio to lye, or a lye concentration.</p><p>Property scores are weighted averages of fatty acids. INS is derived as the KOH SAP number (mg per g) minus the iodine value, so it can differ from other charts.</p></section><section class="sect" aria-labelledby="lye-safety-h" id="lye-safety"><h2 id="lye-safety-h">Before you mix</h2><p>Weigh everything on a digital scale. Use heat-safe plastic or stainless steel, never aluminium. Keep a plan for splashes: rinse skin or eyes with plenty of running water for at least 15 minutes and get medical help, urgently for eyes or swallowed lye.</p></section><section class="sect" aria-labelledby="example-h" id="example"><h2 id="example-h">Default recipe, solved</h2><div class="scroll"><table class="grid"><caption>1000 g: 50% olive, 30% coconut 76°, 20% shea, 5% superfat</caption><thead><tr><th scope="col">Ingredient</th><th scope="col">Weight</th></tr></thead><tbody><tr><th scope="row">Olive Oil</th><td>500.0 g</td></tr><tr><th scope="row">Coconut Oil, 76°</th><td>300.0 g</td></tr><tr><th scope="row">Shea Butter</th><td>200.0 g</td></tr><tr><th scope="row">NaOH</th><td>140.6 g</td></tr><tr><th scope="row">Water (38% of oils)</th><td>380.0 g</td></tr></tbody></table></div></section><section class="sect" aria-labelledby="sap-h" id="sap"><h2 id="sap-h">SAP chart for all oils</h2><p>Grams of lye per gram of oil, with no superfat. Typical averages; your supplier’s figure takes priority.</p><div class="scroll"><table class="grid"><caption>Saponification values</caption><thead><tr><th scope="col">Oil</th><th scope="col">NaOH</th><th scope="col">KOH 100%</th><th scope="col">KOH 90%</th></tr></thead><tbody><tr><th scope="row">Olive Oil</th><td>0.135</td><td>0.1894</td><td>0.2104</td></tr><tr><th scope="row">Olive Oil, Pomace</th><td>0.134</td><td>0.1880</td><td>0.2088</td></tr><tr><th scope="row">Coconut Oil, 76°</th><td>0.183</td><td>0.2567</td><td>0.2852</td></tr><tr><th scope="row">Coconut Oil, 92°</th><td>0.183</td><td>0.2567</td><td>0.2852</td></tr><tr><th scope="row">Coconut Oil, Fractionated</th><td>0.232</td><td>0.3254</td><td>0.3616</td></tr><tr><th scope="row">Palm Oil</th><td>0.142</td><td>0.1992</td><td>0.2213</td></tr><tr><th scope="row">Palm Kernel Oil</th><td>0.156</td><td>0.2188</td><td>0.2431</td></tr><tr><th scope="row">Babassu Oil</th><td>0.175</td><td>0.2455</td><td>0.2728</td></tr><tr><th scope="row">Castor Oil</th><td>0.128</td><td>0.1795</td><td>0.1995</td></tr><tr><th scope="row">Shea Butter</th><td>0.128</td><td>0.1795</td><td>0.1995</td></tr><tr><th scope="row">Cocoa Butter</th><td>0.138</td><td>0.1936</td><td>0.2151</td></tr><tr><th scope="row">Mango Butter</th><td>0.136</td><td>0.1908</td><td>0.2120</td></tr><tr><th scope="row">Kokum Butter</th><td>0.135</td><td>0.1894</td><td>0.2104</td></tr><tr><th scope="row">Beef Tallow</th><td>0.143</td><td>0.2006</td><td>0.2229</td></tr><tr><th scope="row">Lard (Pork)</th><td>0.141</td><td>0.1978</td><td>0.2198</td></tr><tr><th scope="row">Avocado Oil</th><td>0.133</td><td>0.1866</td><td>0.2073</td></tr><tr><th scope="row">Sweet Almond Oil</th><td>0.139</td><td>0.1950</td><td>0.2166</td></tr><tr><th scope="row">Apricot Kernel Oil</th><td>0.135</td><td>0.1894</td><td>0.2104</td></tr><tr><th scope="row">Sunflower Oil</th><td>0.135</td><td>0.1894</td><td>0.2104</td></tr><tr><th scope="row">Sunflower Oil, High Oleic</th><td>0.135</td><td>0.1894</td><td>0.2104</td></tr><tr><th scope="row">Safflower Oil</th><td>0.137</td><td>0.1922</td><td>0.2135</td></tr><tr><th scope="row">Safflower Oil, High Oleic</th><td>0.135</td><td>0.1894</td><td>0.2104</td></tr><tr><th scope="row">Canola Oil</th><td>0.125</td><td>0.1753</td><td>0.1948</td></tr><tr><th scope="row">Grapeseed Oil</th><td>0.129</td><td>0.1810</td><td>0.2011</td></tr><tr><th scope="row">Hemp Seed Oil</th><td>0.138</td><td>0.1936</td><td>0.2151</td></tr><tr><th scope="row">Rice Bran Oil</th><td>0.128</td><td>0.1795</td><td>0.1995</td></tr><tr><th scope="row">Sesame Oil</th><td>0.133</td><td>0.1866</td><td>0.2073</td></tr><tr><th scope="row">Soybean Oil</th><td>0.136</td><td>0.1908</td><td>0.2120</td></tr><tr><th scope="row">Corn Oil</th><td>0.137</td><td>0.1922</td><td>0.2135</td></tr><tr><th scope="row">Peanut Oil</th><td>0.137</td><td>0.1922</td><td>0.2135</td></tr><tr><th scope="row">Cottonseed Oil</th><td>0.138</td><td>0.1936</td><td>0.2151</td></tr><tr><th scope="row">Jojoba Oil</th><td>0.066</td><td>0.0926</td><td>0.1029</td></tr><tr><th scope="row">Meadowfoam Seed Oil</th><td>0.120</td><td>0.1683</td><td>0.1870</td></tr><tr><th scope="row">Neem Oil</th><td>0.138</td><td>0.1936</td><td>0.2151</td></tr><tr><th scope="row">Hazelnut Oil</th><td>0.136</td><td>0.1908</td><td>0.2120</td></tr><tr><th scope="row">Macadamia Nut Oil</th><td>0.139</td><td>0.1950</td><td>0.2166</td></tr><tr><th scope="row">Argan Oil</th><td>0.136</td><td>0.1908</td><td>0.2120</td></tr><tr><th scope="row">Walnut Oil</th><td>0.135</td><td>0.1894</td><td>0.2104</td></tr><tr><th scope="row">Pumpkin Seed Oil</th><td>0.139</td><td>0.1950</td><td>0.2166</td></tr><tr><th scope="row">Kukui Nut Oil</th><td>0.135</td><td>0.1894</td><td>0.2104</td></tr><tr><th scope="row">Flaxseed (Linseed) Oil</th><td>0.135</td><td>0.1894</td><td>0.2104</td></tr><tr><th scope="row">Tamanu Oil</th><td>0.143</td><td>0.2006</td><td>0.2229</td></tr><tr><th scope="row">Evening Primrose Oil</th><td>0.135</td><td>0.1894</td><td>0.2104</td></tr><tr><th scope="row">Borage Oil</th><td>0.136</td><td>0.1908</td><td>0.2120</td></tr><tr><th scope="row">Rosehip Oil</th><td>0.133</td><td>0.1866</td><td>0.2073</td></tr><tr><th scope="row">Camelina Oil</th><td>0.130</td><td>0.1824</td><td>0.2026</td></tr><tr><th scope="row">Emu Oil</th><td>0.136</td><td>0.1908</td><td>0.2120</td></tr><tr><th scope="row">Lanolin</th><td>0.076</td><td>0.1066</td><td>0.1185</td></tr><tr><th scope="row">Beeswax</th><td>0.067</td><td>0.0940</td><td>0.1044</td></tr><tr><th scope="row">Laurel Berry Oil</th><td>0.141</td><td>0.1978</td><td>0.2198</td></tr></tbody></table></div></section><section class="sect" aria-labelledby="directory-h" id="directory"><h2 id="directory-h">All soap calculators</h2><h3>Single-oil soap</h3><ul class="links"><li><a href="/tools/soap-calculator/olive-oil-soap/">Olive Oil</a></li><li><a href="/tools/soap-calculator/coconut-oil-soap/">Coconut Oil (76°)</a></li><li><a href="/tools/soap-calculator/coconut-oil-92-soap/">Coconut Oil (92°)</a></li><li><a href="/tools/soap-calculator/palm-oil-soap/">Palm Oil</a></li><li><a href="/tools/soap-calculator/palm-kernel-oil-soap/">Palm Kernel Oil</a></li><li><a href="/tools/soap-calculator/babassu-oil-soap/">Babassu Oil</a></li><li><a href="/tools/soap-calculator/castor-oil-soap/">Castor Oil</a></li><li><a href="/tools/soap-calculator/shea-butter-soap/">Shea Butter</a></li><li><a href="/tools/soap-calculator/cocoa-butter-soap/">Cocoa Butter</a></li><li><a href="/tools/soap-calculator/mango-butter-soap/">Mango Butter</a></li><li><a href="/tools/soap-calculator/kokum-butter-soap/">Kokum Butter</a></li><li><a href="/tools/soap-calculator/beef-tallow-soap/">Beef Tallow</a></li><li><a href="/tools/soap-calculator/lard-soap/">Lard</a></li><li><a href="/tools/soap-calculator/avocado-oil-soap/">Avocado Oil</a></li><li><a href="/tools/soap-calculator/sweet-almond-oil-soap/">Sweet Almond Oil</a></li><li><a href="/tools/soap-calculator/apricot-kernel-oil-soap/">Apricot Kernel Oil</a></li><li><a href="/tools/soap-calculator/sunflower-oil-soap/">Sunflower Oil</a></li><li><a href="/tools/soap-calculator/high-oleic-sunflower-oil-soap/">High Oleic Sunflower Oil</a></li><li><a href="/tools/soap-calculator/safflower-oil-soap/">Safflower Oil</a></li><li><a href="/tools/soap-calculator/canola-oil-soap/">Canola Oil</a></li><li><a href="/tools/soap-calculator/grapeseed-oil-soap/">Grapeseed Oil</a></li><li><a href="/tools/soap-calculator/hemp-seed-oil-soap/">Hemp Seed Oil</a></li><li><a href="/tools/soap-calculator/rice-bran-oil-soap/">Rice Bran Oil</a></li><li><a href="/tools/soap-calculator/sesame-oil-soap/">Sesame Oil</a></li><li><a href="/tools/soap-calculator/soybean-oil-soap/">Soybean Oil</a></li><li><a href="/tools/soap-calculator/corn-oil-soap/">Corn Oil</a></li><li><a href="/tools/soap-calculator/peanut-oil-soap/">Peanut Oil</a></li><li><a href="/tools/soap-calculator/jojoba-oil-soap/">Jojoba Oil</a></li><li><a href="/tools/soap-calculator/neem-oil-soap/">Neem Oil</a></li><li><a href="/tools/soap-calculator/hazelnut-oil-soap/">Hazelnut Oil</a></li><li><a href="/tools/soap-calculator/macadamia-oil-soap/">Macadamia Nut Oil</a></li><li><a href="/tools/soap-calculator/argan-oil-soap/">Argan Oil</a></li><li><a href="/tools/soap-calculator/walnut-oil-soap/">Walnut Oil</a></li><li><a href="/tools/soap-calculator/pumpkin-seed-oil-soap/">Pumpkin Seed Oil</a></li><li><a href="/tools/soap-calculator/kukui-nut-oil-soap/">Kukui Nut Oil</a></li></ul><h3>Liquid soap (KOH)</h3><ul class="links"><li><a href="/tools/soap-calculator/liquid-soap/olive/">Olive Oil liquid soap</a></li><li><a href="/tools/soap-calculator/liquid-soap/coconut-76/">Coconut Oil (76°) liquid soap</a></li><li><a href="/tools/soap-calculator/liquid-soap/castor/">Castor Oil liquid soap</a></li><li><a href="/tools/soap-calculator/liquid-soap/sunflower/">Sunflower Oil liquid soap</a></li><li><a href="/tools/soap-calculator/liquid-soap/canola/">Canola Oil liquid soap</a></li><li><a href="/tools/soap-calculator/liquid-soap/avocado/">Avocado Oil liquid soap</a></li><li><a href="/tools/soap-calculator/liquid-soap/sweet-almond/">Sweet Almond Oil liquid soap</a></li><li><a href="/tools/soap-calculator/liquid-soap/hemp/">Hemp Seed Oil liquid soap</a></li><li><a href="/tools/soap-calculator/liquid-soap/rice-bran/">Rice Bran Oil liquid soap</a></li><li><a href="/tools/soap-calculator/liquid-soap/safflower/">Safflower Oil liquid soap</a></li><li><a href="/tools/soap-calculator/liquid-soap/sesame/">Sesame Oil liquid soap</a></li><li><a href="/tools/soap-calculator/liquid-soap/babassu/">Babassu Oil liquid soap</a></li><li><a href="/tools/soap-calculator/liquid-soap/palm-kernel/">Palm Kernel Oil liquid soap</a></li><li><a href="/tools/soap-calculator/liquid-soap/soybean/">Soybean Oil liquid soap</a></li><li><a href="/tools/soap-calculator/liquid-soap/jojoba/">Jojoba Oil liquid soap</a></li><li><a href="/tools/soap-calculator/liquid-soap/grapeseed/">Grapeseed Oil liquid soap</a></li><li><a href="/tools/soap-calculator/liquid-soap/apricot-kernel/">Apricot Kernel Oil liquid soap</a></li><li><a href="/tools/soap-calculator/liquid-soap/tallow-beef/">Beef Tallow liquid soap</a></li><li><a href="/tools/soap-calculator/liquid-soap/shea/">Shea Butter liquid soap</a></li><li><a href="/tools/soap-calculator/liquid-soap/cocoa-butter/">Cocoa Butter liquid soap</a></li></ul><h3>Blend recipes</h3><ul class="links"><li><a href="/tools/soap-calculator/olive-coconut-castor-blend/">Olive Coconut Castor blend</a></li><li><a href="/tools/soap-calculator/bastile-olive-coconut-blend/">Bastille (Olive and Coconut) blend</a></li><li><a href="/tools/soap-calculator/shea-olive-coconut-blend/">Shea Olive Coconut blend</a></li><li><a href="/tools/soap-calculator/tallow-coconut-olive-blend/">Tallow Coconut Olive blend</a></li><li><a href="/tools/soap-calculator/vegan-palm-free-blend/">Vegan Palm-Free blend</a></li><li><a href="/tools/soap-calculator/classic-balanced-blend/">Classic Balanced blend</a></li><li><a href="/tools/soap-calculator/palm-olive-coconut-blend/">Palm Olive Coconut blend</a></li><li><a href="/tools/soap-calculator/cocoa-butter-olive-coconut-blend/">Cocoa Butter Olive Coconut blend</a></li><li><a href="/tools/soap-calculator/avocado-olive-coconut-blend/">Avocado Olive Coconut blend</a></li><li><a href="/tools/soap-calculator/lard-coconut-blend/">Lard and Coconut blend</a></li><li><a href="/tools/soap-calculator/castile-style-blend/">Castile Style blend</a></li><li><a href="/tools/soap-calculator/shampoo-bar-high-coconut-blend/">High-Coconut Shampoo Bar blend</a></li><li><a href="/tools/soap-calculator/hemp-olive-coconut-blend/">Hemp Olive Coconut blend</a></li><li><a href="/tools/soap-calculator/mango-butter-olive-coconut-blend/">Mango Butter Olive Coconut blend</a></li><li><a href="/tools/soap-calculator/mango-shea-palm-blend/">Mango Shea Palm blend</a></li><li><a href="/tools/soap-calculator/babassu-olive-shea-blend/">Babassu Olive Shea blend</a></li><li><a href="/tools/soap-calculator/babassu-palm-free-facial-blend/">Babassu Facial Bar blend</a></li><li><a href="/tools/soap-calculator/rice-bran-coconut-palm-blend/">Rice Bran Coconut Palm blend</a></li><li><a href="/tools/soap-calculator/sweet-almond-castor-blend/">Sweet Almond Castor blend</a></li><li><a href="/tools/soap-calculator/argan-olive-coconut-blend/">Argan Olive Coconut blend</a></li><li><a href="/tools/soap-calculator/kokum-olive-coconut-blend/">Kokum Olive Coconut blend</a></li><li><a href="/tools/soap-calculator/pure-tallow-blend/">100% Tallow blend</a></li><li><a href="/tools/soap-calculator/lard-tallow-coconut-blend/">Lard Tallow Coconut blend</a></li><li><a href="/tools/soap-calculator/lard-olive-castor-blend/">Lard Olive Castor blend</a></li><li><a href="/tools/soap-calculator/canola-palm-coconut-blend/">Canola Palm Coconut blend</a></li></ul><h3>Coconut superfat guides</h3><ul class="links"><li><a href="/tools/soap-calculator/superfat-2-percent/">2% superfat</a></li><li><a href="/tools/soap-calculator/superfat-5-percent/">5% superfat</a></li><li><a href="/tools/soap-calculator/superfat-8-percent/">8% superfat</a></li><li><a href="/tools/soap-calculator/superfat-10-percent/">10% superfat</a></li><li><a href="/tools/soap-calculator/superfat-20-percent/">20% superfat</a></li></ul></section><section class="sect" aria-labelledby="faq-h" id="faq"><h2 id="faq-h">Questions and answers</h2><div class="faq-item"><h3 class="q">How does the soap calculator work out lye?</h3><p class="a">It multiplies each oil weight by its SAP value, adds the results, then takes off your superfat percentage. KOH uses the NaOH figure times 1.40272, divided by purity.</p></div><div class="faq-item"><h3 class="q">What superfat should I use?</h3><p class="a">Five percent is a common starting point for mixed-oil bars. Liquid soap usually sits at 0 to 3%, and 100% coconut bars often use about 20%.</p></div><div class="faq-item"><h3 class="q">Why is the lye weight rounded down?</h3><p class="a">Rounding down means the display never asks for more lye than the calculation gives, so the superfat is not eroded by rounding.</p></div><div class="faq-item"><h3 class="q">How much water should I use?</h3><p class="a">38% of oil weight is a traditional default. A 2:1 water to lye ratio uses less water and often unmolds sooner.</p></div><div class="faq-item"><h3 class="q">Can I use volume instead of weight?</h3><p class="a">No. Soap must be made by weight. Cups and spoons are not accurate enough for lye.</p></div><div class="faq-item"><h3 class="q">Why do other calculators give slightly different numbers?</h3><p class="a">SAP values differ between charts and between batches of oil. Use your supplier’s value when you have it, and keep a margin of superfat.</p></div></section><section class="sect" aria-labelledby="app-h"><div class="banner"><h2 id="app-h">Keep every batch, lye math and cure day in Saponora</h2><p>Saponora is TheKnack’s soap-making log for iPhone, with lye math and a cure tracker.</p><p><a href="/saponora/">About Saponora</a> <a href="https://apps.apple.com/app/id6798702739">View Saponora in the App Store</a></p></div></section><section class="sect" aria-labelledby="safety-h"><div class="safety"><h2 id="safety-h">Lye safety</h2><ul><li>Lye (NaOH or KOH) is caustic and can blind and burn. Wear goggles and gloves.</li><li>Add lye to water, never water to lye.</li><li>Work in a ventilated space and keep children and pets away.</li><li>Double-check every amount with a second calculator and your supplier’s SAP value.</li></ul></div></section></div></div>
+</main>
+<footer class="foot"><div class="wrap foot-in"><div class="foot-brand"><a class="wordmark" href="/" aria-label="TheKnack, home"><svg viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4v28M27 4 9.500 19.500 27 32"/></svg><span>TheKnack</span></a><p>Independent app, game and web product studio.</p></div>
+<div><h2>Products</h2><ul><li><a href="/#apps">All apps</a></li><li><a href="/tools/">Web tools</a></li><li><a href="/#studio">Extensions and games</a></li></ul></div>
+<div><h2>Studio</h2><ul><li><a href="/about/">About</a></li><li><a href="https://apps.apple.com/developer/id1885204934">App Store developer page</a></li></ul></div>
+<div><h2>Contact</h2><ul><li><a href="mailto:support@theknackapps.com">support@theknackapps.com</a></li></ul></div>
+<p class="foot-note"><span>This site sets no cookies and runs no analytics.</span><span>© 2026 TheKnack</span></p></div></footer>
+</body>
+</html>
