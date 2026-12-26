@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-26T17:53:11Z",
+  "updated_at": "2026-12-26T17:57:17Z",
   "studio": {
     "name": "TheKnack",
     "url": "https://theknackapps.com/",
@@ -4317,7 +4317,7 @@
       "app_store_category": "",
       "app_languages": "",
       "version": "1.0",
-      "price": "Free to download. TV Valet Pro: $4.99 per month or $39.99 per year. No Lifetime purchase.",
+      "price": "Free to download. TV Valet Pro: $4.99 per month with a 3-day free trial, or $39.99 per year with a 7-day free trial. No Lifetime purchase.",
       "download_price": "",
       "offline": "",
       "account": "",
@@ -4394,7 +4394,7 @@
         },
         {
           "question": "How much does TV Valet Pro cost?",
-          "answer": "TV Valet Pro costs $4.99 per month or $39.99 per year. Both are auto-renewing subscriptions through the App Store, which shows the price in your local currency before you confirm."
+          "answer": "TV Valet Pro costs $4.99 per month or $39.99 per year. The annual plan starts with a 7-day free trial, and the monthly plan starts with a 3-day free trial. Both are auto-renewing subscriptions through the App Store, which shows the price in your local currency before you confirm."
         },
         {
           "question": "Is there a Lifetime purchase?",

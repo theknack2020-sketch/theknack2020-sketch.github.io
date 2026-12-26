@@ -661,7 +661,7 @@ TV Valet turns your iPhone or iPad into a universal remote for LG webOS, Samsung
 - Platforms: iPhone and iPad
 - Requires: iOS 26.0 or later; iPadOS 26.0 or later on iPad
 - Current version: 1.0
-- Price: Free to download. TV Valet Pro: $4.99 per month or $39.99 per year. No Lifetime purchase.
+- Price: Free to download. TV Valet Pro: $4.99 per month with a 3-day free trial, or $39.99 per year with a 7-day free trial. No Lifetime purchase.
 - Data collected: None. No telemetry, no analytics, no ads, no accounts and no third-party tracking.
 - Legal and support: privacy policy: https://theknackapps.com/tv-valet/privacy-policy.html; support: https://theknackapps.com/tv-valet/support.html; terms: https://theknackapps.com/tv-valet/terms-of-use.html
 - Localized pages: es https://theknackapps.com/es/tv-valet/, de https://theknackapps.com/de/tv-valet/, fr https://theknackapps.com/fr/tv-valet/, ja https://theknackapps.com/ja/tv-valet/, pt https://theknackapps.com/pt/tv-valet/, tr https://theknackapps.com/tr/tv-valet/, zh https://theknackapps.com/zh/tv-valet/, ar https://theknackapps.com/ar/tv-valet/, ru https://theknackapps.com/ru/tv-valet/, ko https://theknackapps.com/ko/tv-valet/, it https://theknackapps.com/it/tv-valet/, id https://theknackapps.com/id/tv-valet/, nl https://theknackapps.com/nl/tv-valet/, pl https://theknackapps.com/pl/tv-valet/
@@ -680,7 +680,7 @@ Questions and answers:
 - Q: Which TVs does TV Valet work with?
   A: LG webOS, Samsung Tizen, Google TV / Android TV and Philips JointSpace / Titan TVs. A built-in Demo TV lets you try the remote without a real television.
 - Q: How much does TV Valet Pro cost?
-  A: TV Valet Pro costs $4.99 per month or $39.99 per year. Both are auto-renewing subscriptions through the App Store, which shows the price in your local currency before you confirm.
+  A: TV Valet Pro costs $4.99 per month or $39.99 per year. The annual plan starts with a 7-day free trial, and the monthly plan starts with a 3-day free trial. Both are auto-renewing subscriptions through the App Store, which shows the price in your local currency before you confirm.
 - Q: Is there a Lifetime purchase?
   A: No. TV Valet Pro is offered only as a monthly or annual subscription.
 - Q: What is free, and what needs Pro?
