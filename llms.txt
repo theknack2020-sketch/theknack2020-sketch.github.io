@@ -274,11 +274,11 @@ Keeps gift ideas for the people in your life and shows how ready you are for eac
 - Data collected: None. The App Store privacy label says Data Not Collected.
 - Where to get it: https://apps.apple.com/app/id6789179574
 
-### [Caliper: Level, Ruler & Angle — with a quick sound check](https://theknackapps.com/caliper/)
+### [Caliper 2.0: Level, Ruler & Angle — titanium & amber glass](https://theknackapps.com/caliper/)
 
-Caliper is a bubble level, an on-screen ruler, an angle finder and a quick sound check in one app for iPhone.
+Caliper 2.0 is a pocket precision toolbox for iPhone, rebuilt in brushed titanium and glowing amber glass: a 1-Axis, Bullseye and Surface spirit level, a dual-jaw Vernier caliper and ruler, a Touch Protractor and an energy-averaged dB sound meter, with guided Jobs and CSV or PDF log export. Free to download. Caliper Pro: $4.99 per month or $39.99 per year, with a 7-day free trial.
 
-A bubble level, an on-screen ruler, an angle finder and a quick sound check in one app.
+A spirit level, Vernier caliper and ruler, Touch Protractor and sound meter, rebuilt in titanium and amber glass.
 
 - Made by: TheKnack
 - Works on: iPhone
