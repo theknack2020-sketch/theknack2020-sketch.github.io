@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>石けん・苛性ソーダ計算機（NaOH・KOH） | TheKnack</title>
+<meta name="description" content="固形・液体の手作り石けんに使える無料の計算機。複数オイルのレシピ、ディスカウント率、水、香料、特性スコアに対応し、レシピカードも印刷できます。">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://theknackapps.com/ja/tools/soap-calculator/">
+<link rel="alternate" hreflang="en" href="https://theknackapps.com/tools/soap-calculator/">
+<link rel="alternate" hreflang="es" href="https://theknackapps.com/es/tools/soap-calculator/">
+<link rel="alternate" hreflang="de" href="https://theknackapps.com/de/tools/soap-calculator/">
+<link rel="alternate" hreflang="fr" href="https://theknackapps.com/fr/tools/soap-calculator/">
+<link rel="alternate" hreflang="ja" href="https://theknackapps.com/ja/tools/soap-calculator/">
+<link rel="alternate" hreflang="pt" href="https://theknackapps.com/pt/tools/soap-calculator/">
+<link rel="alternate" hreflang="tr" href="https://theknackapps.com/tr/tools/soap-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://theknackapps.com/tools/soap-calculator/">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0a0b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TheKnack">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:title" content="石けん・苛性ソーダ計算機（NaOH・KOH） | TheKnack">
+<meta property="og:description" content="固形・液体の手作り石けんに使える無料の計算機。複数オイルのレシピ、ディスカウント率、水、香料、特性スコアに対応し、レシピカードも印刷できます。">
+<meta property="og:url" content="https://theknackapps.com/ja/tools/soap-calculator/">
+<meta property="og:image" content="https://theknackapps.com/assets/og/saponora-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Saponora: Soap Making Log">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="石けん・苛性ソーダ計算機（NaOH・KOH） | TheKnack">
+<meta name="twitter:image" content="https://theknackapps.com/assets/og/saponora-1200x630.jpg">
+<meta name="twitter:description" content="固形・液体の手作り石けんに使える無料の計算機。複数オイルのレシピ、ディスカウント率、水、香料、特性スコアに対応し、レシピカードも印刷できます。">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/brand/theknack-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<link rel="stylesheet" href="/assets/tools.css">
+<script src="/assets/i18n/soap-calc-ja.js" defer></script>
+<script src="/assets/soap-calc.js" defer></script>
+<style>:root{--h:#8f7a58}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://theknackapps.com/ja/tools/soap-calculator/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "TheKnack",
+     "item": "https://theknackapps.com/ja/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ツール",
+     "item": "https://theknackapps.com/ja/tools/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "石けん計算機",
+     "item": "https://theknackapps.com/ja/tools/soap-calculator/"
+    }
+   ]
+  },
+  {
+   "@type": "WebApplication",
+   "@id": "https://theknackapps.com/ja/tools/soap-calculator/#app",
+   "name": "石けん・苛性ソーダ計算機",
+   "url": "https://theknackapps.com/ja/tools/soap-calculator/",
+   "description": "固形・液体の手作り石けんに使える無料の計算機。複数オイルのレシピ、ディスカウント率、水、香料、特性スコアに対応し、レシピカードも印刷できます。",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "inLanguage": "ja"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://theknackapps.com/ja/tools/soap-calculator/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "この計算機は、アルカリの量をどうやって求めていますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "各オイルの重さにけん化価を掛けて合計し、そこからディスカウント率の分を差し引きます。KOHは、NaOHの値に1.40272を掛け、純度で割って求めます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ディスカウント率はどれくらいがよいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "複数のオイルを使う固形石けんなら、5%が一般的な出発点です。液体石けんは通常0〜3%、ココナッツオイル100%の固形石けんでは20%前後がよく使われます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "アルカリの量を切り捨てるのはなぜですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "切り捨てれば、計算値を超える量のアルカリが表示されることはなく、端数処理でディスカウントが削られることもないからです。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "水はどれくらい使えばよいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "昔からの標準はオイルの重さの38%です。水とアルカリを2:1にすると水が少なくなり、早く型出しできることが多くなります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "重さの代わりに体積で量ってもよいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "いいえ。石けんは必ず重さで量ってください。カップやスプーンでは、アルカリを正確に量れません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ほかの計算機と数値が少し違うのはなぜですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "けん化価は、資料によっても、オイルのロットによっても異なります。購入元の数値があればそれを使い、ディスカウントで余裕を持たせてください。"
+     }
+    }
+   ],
+   "inLanguage": "ja"
+  }
+ ]
+}
+</script>
+</head>
+<body class="room short" data-calc>
+<a class="skip" href="#main">本文へスキップ</a>
+<header class="bar"><div class="wrap bar-in"><a class="wordmark" href="/ja/" aria-label="TheKnack ホーム"><svg viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4v28M27 4 9.500 19.500 27 32"/></svg><span>TheKnack</span></a><nav aria-label="サイトメニュー"><ul><li><a href="/ja/#apps">アプリ</a></li><li><a href="/ja/tools/" aria-current="true">ツール</a></li><li><a href="/ja/#studio">スタジオ</a></li><li><a href="/ja/about/">概要</a></li></ul></nav><details class="lang"><summary aria-label="言語: 日本語"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="7.25"/><path d="M2.750 10h14.500M10 2.750c2.100 2 3.100 4.400 3.100 7.250S12.100 15.250 10 17.250C7.900 15.250 6.900 12.850 6.900 10S7.900 4.750 10 2.750Z"/></svg><span aria-hidden="true">JA</span></summary><ul aria-label="言語"><li><a href="/tools/soap-calculator/" lang="en" hreflang="en"><span>English</span><small aria-hidden="true">EN</small></a></li><li><a href="/es/tools/soap-calculator/" lang="es" hreflang="es"><span>Español</span><small aria-hidden="true">ES</small></a></li><li><a href="/de/tools/soap-calculator/" lang="de" hreflang="de"><span>Deutsch</span><small aria-hidden="true">DE</small></a></li><li><a href="/fr/tools/soap-calculator/" lang="fr" hreflang="fr"><span>Français</span><small aria-hidden="true">FR</small></a></li><li><a href="/ja/tools/soap-calculator/" lang="ja" hreflang="ja" aria-current="true"><span>日本語</span><small aria-hidden="true">JA</small></a></li><li><a href="/pt/tools/soap-calculator/" lang="pt-PT" hreflang="pt-PT"><span>Português</span><small aria-hidden="true">PT</small></a></li><li><a href="/tr/tools/soap-calculator/" lang="tr" hreflang="tr"><span>Türkçe</span><small aria-hidden="true">TR</small></a></li></ul></details></div></header>
+<main id="main">
+<header class="door"><nav class="crumbs" aria-label="パンくずリスト"><ol><li><a href="/ja/">TheKnack</a></li><li><a href="/ja/tools/">ツール</a></li><li aria-current="page">石けん計算機</li></ol></nav><h1 style="--lw:10">石けん・苛性ソーダ計算機</h1><p class="lede">最大12種類のオイルでレシピを組み立て、固形石けんや液体石けんに必要なアルカリ、水、香料の量を、グラム、オンス、ポンドで計算できます。</p><p class="cta"><a class="btn" href="#calculator"><span>計算を始める</span></a><a class="btn" href="#sap"><span>けん化価一覧</span></a></p></header><div class="room-body"><div class="room-main"><section class="sect" aria-labelledby="calculator-h" id="calculator"><h2 id="calculator-h">あなたのレシピ</h2><noscript><p class="msg">この計算機を動かすにはJavaScriptが必要です。ページ内の早見表はJavaScriptなしでもご覧いただけます。</p></noscript>
+<script type="application/json" id="soap-preset">{"total":1000,"unit":"g","lye":"NaOH","purity":90,"superfat":5,"waterMode":"percent","waterValue":38,"frag":3,"rows":[{"oil":"olive","pct":50},{"oil":"coconut-76","pct":30},{"oil":"shea","pct":20}]}</script>
+<div id="soap-app" class="calc" hidden><form id="soap-form" novalidate>
+<fieldset><legend>オイル</legend>
+<div class="toggle" role="radiogroup" aria-label="オイルの入力方法"><label><input type="radio" name="mode" value="percent" id="mode-percent"> 割合で入力</label><label><input type="radio" name="mode" value="weight" id="mode-weight"> 重さで入力</label></div>
+<div class="form-grid"><label for="f-unit">単位<select id="f-unit"><option value="g">グラム</option><option value="oz">オンス</option><option value="lb">ポンド</option></select></label><label for="f-total"><span id="f-total-label">オイルの総重量</span><input id="f-total" type="number" min="0" step="any" inputmode="decimal"></label></div>
+<div id="oil-rows"></div><button type="button" class="calc-btn" id="add-oil">オイルを追加</button></fieldset>
+<fieldset><legend>アルカリ</legend><div class="toggle" role="radiogroup" aria-label="アルカリの種類"><label><input type="radio" name="lye" value="NaOH" id="lye-NaOH"> NaOH（固形石けん）</label><label><input type="radio" name="lye" value="KOH" id="lye-KOH"> KOH（液体石けん）</label></div>
+<div id="purity-set" class="toggle" role="radiogroup" aria-label="KOHの純度"><label><input type="radio" name="purity" value="90" id="purity-90"> KOH 純度90%</label><label><input type="radio" name="purity" value="100" id="purity-100"> KOH 純度100%</label></div></fieldset>
+<fieldset><legend>ディスカウント率、水、香料</legend><div class="form-grid">
+<label for="f-sf">ディスカウント率（スーパーファット）%（0–20）<input id="f-sf" type="number" min="0" max="20" step="0.5" inputmode="decimal"></label>
+<label for="f-sf-range">ディスカウント率のスライダー<input id="f-sf-range" type="range" min="0" max="20" step="0.5"></label>
+<label for="f-water-mode">水の計算方法<select id="f-water-mode"><option value="percent">オイルに対する%</option><option value="ratio">水とアルカリの比率</option><option value="concentration">アルカリ濃度</option></select></label>
+<label for="f-water"><span id="f-water-label">水</span><input id="f-water" type="number" min="0" step="any" inputmode="decimal"></label>
+<label for="f-frag">香料（オイルに対する%）<input id="f-frag" type="number" min="0" max="15" step="0.5" inputmode="decimal"></label></div>
+<p>香料や精油は、購入元が示す最大使用率を守ってください。IFRAの制限が適用されます。香りによってはトレースが早まります。</p></fieldset>
+</form>
+<div id="soap-messages" role="status" aria-live="polite"></div>
+<div id="soap-results"></div>
+<p>アルカリの量は常に切り捨てで表示します。オイルの数値は一般的な平均値で、ロットや購入元によって異なります。</p></div></section><section class="sect recipe-sect" id="recipe" aria-labelledby="recipe-h" hidden><h2 id="recipe-h">印刷用レシピカード</h2><div class="recipe-card" id="recipe-card"></div><button type="button" class="calc-btn" id="print-recipe">レシピカードを印刷</button></section><section class="sect" aria-labelledby="how-h" id="how"><h2 id="how-h">計算のしくみ</h2><p>オイルにはそれぞれけん化価（SAP）があります。オイル1グラムを石けんに変えるのに必要な水酸化ナトリウムのグラム数です。この計算機は、オイルの重さとけん化価を掛けて合計し、オイルが少し残るようにディスカウントの分を差し引きます。</p><p>液体石けんでは、1.40272を掛けてKOHの純度で割り、水酸化カリウムの量に換算します。水の量は、オイルに対する割合、アルカリとの比率、アルカリ濃度のいずれかで設定します。</p><p>特性スコアは、脂肪酸の加重平均です。INSは、KOHのけん化価（mg/g）からヨウ素価を引いて求めているため、ほかの表と異なることがあります。</p></section><section class="sect" aria-labelledby="lye-safety-h" id="lye-safety"><h2 id="lye-safety-h">混ぜる前に</h2><p>すべてデジタルスケールで計量してください。容器は耐熱プラスチックかステンレス製にし、アルミニウムは絶対に使わないでください。飛び散ったときの対処も決めておきます。皮膚や目に付いたら、大量の流水で15分以上洗い流し、医療機関を受診してください。目に入ったときや飲み込んだときは、直ちに受診してください。</p></section><section class="sect" aria-labelledby="example-h" id="example"><h2 id="example-h">初期レシピの計算例</h2><div class="scroll"><table class="grid"><caption>1000 g：オリーブ50%、ココナッツ76° 30%、シア20%、ディスカウント率5%</caption><thead><tr><th scope="col">材料</th><th scope="col">重さ</th></tr></thead><tbody><tr><th scope="row">オリーブオイル</th><td>500.0 g</td></tr><tr><th scope="row">ココナッツオイル76°</th><td>300.0 g</td></tr><tr><th scope="row">シアバター</th><td>200.0 g</td></tr><tr><th scope="row">NaOH</th><td>140.6 g</td></tr><tr><th scope="row">水（オイルの38%）</th><td>380.0 g</td></tr></tbody></table></div></section><section class="sect" aria-labelledby="sap-h" id="sap"><h2 id="sap-h">全オイルのけん化価一覧</h2><p>オイル1 gあたりに必要なアルカリのグラム数です（ディスカウントなし）。一般的な平均値なので、購入元の数値を優先してください。</p><div class="scroll"><table class="grid"><caption>けん化価</caption><thead><tr><th scope="col">オイル</th><th scope="col">NaOH</th><th scope="col">KOH 100%</th><th scope="col">KOH 90%</th></tr></thead><tbody><tr><th scope="row">オリーブオイル</th><td>0.135</td><td>0.1894</td><td>0.2104</td></tr><tr><th scope="row">オリーブポマースオイル</th><td>0.134</td><td>0.1880</td><td>0.2088</td></tr><tr><th scope="row">ココナッツオイル76°</th><td>0.183</td><td>0.2567</td><td>0.2852</td></tr><tr><th scope="row">ココナッツオイル92°</th><td>0.183</td><td>0.2567</td><td>0.2852</td></tr><tr><th scope="row">分別ココナッツオイル</th><td>0.232</td><td>0.3254</td><td>0.3616</td></tr><tr><th scope="row">パーム油</th><td>0.142</td><td>0.1992</td><td>0.2213</td></tr><tr><th scope="row">パーム核油</th><td>0.156</td><td>0.2188</td><td>0.2431</td></tr><tr><th scope="row">ババスオイル</th><td>0.175</td><td>0.2455</td><td>0.2728</td></tr><tr><th scope="row">ひまし油</th><td>0.128</td><td>0.1795</td><td>0.1995</td></tr><tr><th scope="row">シアバター</th><td>0.128</td><td>0.1795</td><td>0.1995</td></tr><tr><th scope="row">ココアバター</th><td>0.138</td><td>0.1936</td><td>0.2151</td></tr><tr><th scope="row">マンゴーバター</th><td>0.136</td><td>0.1908</td><td>0.2120</td></tr><tr><th scope="row">コクムバター</th><td>0.135</td><td>0.1894</td><td>0.2104</td></tr><tr><th scope="row">牛脂</th><td>0.143</td><td>0.2006</td><td>0.2229</td></tr><tr><th scope="row">ラード（豚脂）</th><td>0.141</td><td>0.1978</td><td>0.2198</td></tr><tr><th scope="row">アボカドオイル</th><td>0.133</td><td>0.1866</td><td>0.2073</td></tr><tr><th scope="row">スイートアーモンドオイル</th><td>0.139</td><td>0.1950</td><td>0.2166</td></tr><tr><th scope="row">アプリコットカーネルオイル</th><td>0.135</td><td>0.1894</td><td>0.2104</td></tr><tr><th scope="row">ひまわり油</th><td>0.135</td><td>0.1894</td><td>0.2104</td></tr><tr><th scope="row">ひまわり油（ハイオレック）</th><td>0.135</td><td>0.1894</td><td>0.2104</td></tr><tr><th scope="row">紅花油</th><td>0.137</td><td>0.1922</td><td>0.2135</td></tr><tr><th scope="row">ハイオレック紅花油</th><td>0.135</td><td>0.1894</td><td>0.2104</td></tr><tr><th scope="row">キャノーラ油</th><td>0.125</td><td>0.1753</td><td>0.1948</td></tr><tr><th scope="row">グレープシードオイル</th><td>0.129</td><td>0.1810</td><td>0.2011</td></tr><tr><th scope="row">ヘンプシードオイル</th><td>0.138</td><td>0.1936</td><td>0.2151</td></tr><tr><th scope="row">米油</th><td>0.128</td><td>0.1795</td><td>0.1995</td></tr><tr><th scope="row">ごま油</th><td>0.133</td><td>0.1866</td><td>0.2073</td></tr><tr><th scope="row">大豆油</th><td>0.136</td><td>0.1908</td><td>0.2120</td></tr><tr><th scope="row">コーン油</th><td>0.137</td><td>0.1922</td><td>0.2135</td></tr><tr><th scope="row">ピーナッツオイル</th><td>0.137</td><td>0.1922</td><td>0.2135</td></tr><tr><th scope="row">綿実油</th><td>0.138</td><td>0.1936</td><td>0.2151</td></tr><tr><th scope="row">ホホバオイル</th><td>0.066</td><td>0.0926</td><td>0.1029</td></tr><tr><th scope="row">メドウフォームオイル</th><td>0.120</td><td>0.1683</td><td>0.1870</td></tr><tr><th scope="row">ニームオイル</th><td>0.138</td><td>0.1936</td><td>0.2151</td></tr><tr><th scope="row">ヘーゼルナッツオイル</th><td>0.136</td><td>0.1908</td><td>0.2120</td></tr><tr><th scope="row">マカダミアナッツオイル</th><td>0.139</td><td>0.1950</td><td>0.2166</td></tr><tr><th scope="row">アルガンオイル</th><td>0.136</td><td>0.1908</td><td>0.2120</td></tr><tr><th scope="row">くるみ油</th><td>0.135</td><td>0.1894</td><td>0.2104</td></tr><tr><th scope="row">パンプキンシードオイル</th><td>0.139</td><td>0.1950</td><td>0.2166</td></tr><tr><th scope="row">ククイナッツオイル</th><td>0.135</td><td>0.1894</td><td>0.2104</td></tr><tr><th scope="row">亜麻仁油</th><td>0.135</td><td>0.1894</td><td>0.2104</td></tr><tr><th scope="row">タマヌオイル</th><td>0.143</td><td>0.2006</td><td>0.2229</td></tr><tr><th scope="row">月見草オイル</th><td>0.135</td><td>0.1894</td><td>0.2104</td></tr><tr><th scope="row">ボリジオイル</th><td>0.136</td><td>0.1908</td><td>0.2120</td></tr><tr><th scope="row">ローズヒップオイル</th><td>0.133</td><td>0.1866</td><td>0.2073</td></tr><tr><th scope="row">カメリナオイル</th><td>0.130</td><td>0.1824</td><td>0.2026</td></tr><tr><th scope="row">エミューオイル</th><td>0.136</td><td>0.1908</td><td>0.2120</td></tr><tr><th scope="row">ラノリン</th><td>0.076</td><td>0.1066</td><td>0.1185</td></tr><tr><th scope="row">ミツロウ</th><td>0.067</td><td>0.0940</td><td>0.1044</td></tr><tr><th scope="row">ローレルオイル</th><td>0.141</td><td>0.1978</td><td>0.2198</td></tr></tbody></table></div></section><section class="sect" aria-labelledby="directory-h" id="directory"><h2 id="directory-h">すべての石けん計算機</h2><h3>単品オイルの石けん</h3><ul class="links"><li><a href="/ja/tools/soap-calculator/olive-oil-soap/">オリーブオイル</a></li><li><a href="/ja/tools/soap-calculator/coconut-oil-soap/">ココナッツオイル（76°）</a></li><li><a href="/ja/tools/soap-calculator/coconut-oil-92-soap/">ココナッツオイル（92°）</a></li><li><a href="/ja/tools/soap-calculator/palm-oil-soap/">パーム油</a></li><li><a href="/ja/tools/soap-calculator/palm-kernel-oil-soap/">パーム核油</a></li><li><a href="/ja/tools/soap-calculator/babassu-oil-soap/">ババスオイル</a></li><li><a href="/ja/tools/soap-calculator/castor-oil-soap/">ひまし油</a></li><li><a href="/ja/tools/soap-calculator/shea-butter-soap/">シアバター</a></li><li><a href="/ja/tools/soap-calculator/cocoa-butter-soap/">ココアバター</a></li><li><a href="/ja/tools/soap-calculator/mango-butter-soap/">マンゴーバター</a></li><li><a href="/ja/tools/soap-calculator/kokum-butter-soap/">コクムバター</a></li><li><a href="/ja/tools/soap-calculator/beef-tallow-soap/">牛脂</a></li><li><a href="/ja/tools/soap-calculator/lard-soap/">ラード</a></li><li><a href="/ja/tools/soap-calculator/avocado-oil-soap/">アボカドオイル</a></li><li><a href="/ja/tools/soap-calculator/sweet-almond-oil-soap/">スイートアーモンドオイル</a></li><li><a href="/ja/tools/soap-calculator/apricot-kernel-oil-soap/">アプリコットカーネルオイル</a></li><li><a href="/ja/tools/soap-calculator/sunflower-oil-soap/">ひまわり油</a></li><li><a href="/ja/tools/soap-calculator/high-oleic-sunflower-oil-soap/">ハイオレックひまわり油</a></li><li><a href="/ja/tools/soap-calculator/safflower-oil-soap/">紅花油</a></li><li><a href="/ja/tools/soap-calculator/canola-oil-soap/">キャノーラ油</a></li><li><a href="/ja/tools/soap-calculator/grapeseed-oil-soap/">グレープシードオイル</a></li><li><a href="/ja/tools/soap-calculator/hemp-seed-oil-soap/">ヘンプシードオイル</a></li><li><a href="/ja/tools/soap-calculator/rice-bran-oil-soap/">米油</a></li><li><a href="/ja/tools/soap-calculator/sesame-oil-soap/">ごま油</a></li><li><a href="/ja/tools/soap-calculator/soybean-oil-soap/">大豆油</a></li><li><a href="/ja/tools/soap-calculator/corn-oil-soap/">コーン油</a></li><li><a href="/ja/tools/soap-calculator/peanut-oil-soap/">ピーナッツオイル</a></li><li><a href="/ja/tools/soap-calculator/jojoba-oil-soap/">ホホバオイル</a></li><li><a href="/ja/tools/soap-calculator/neem-oil-soap/">ニームオイル</a></li><li><a href="/ja/tools/soap-calculator/hazelnut-oil-soap/">ヘーゼルナッツオイル</a></li><li><a href="/ja/tools/soap-calculator/macadamia-oil-soap/">マカダミアナッツオイル</a></li><li><a href="/ja/tools/soap-calculator/argan-oil-soap/">アルガンオイル</a></li><li><a href="/ja/tools/soap-calculator/walnut-oil-soap/">くるみ油</a></li><li><a href="/ja/tools/soap-calculator/pumpkin-seed-oil-soap/">パンプキンシードオイル</a></li><li><a href="/ja/tools/soap-calculator/kukui-nut-oil-soap/">ククイナッツオイル</a></li></ul><h3>液体石けん（KOH）</h3><ul class="links"><li><a href="/ja/tools/soap-calculator/liquid-soap/olive/">オリーブオイルの液体石けん</a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/coconut-76/">ココナッツオイル（76°）の液体石けん</a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/castor/">ひまし油の液体石けん</a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/sunflower/">ひまわり油の液体石けん</a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/canola/">キャノーラ油の液体石けん</a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/avocado/">アボカドオイルの液体石けん</a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/sweet-almond/">スイートアーモンドオイルの液体石けん</a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/hemp/">ヘンプシードオイルの液体石けん</a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/rice-bran/">米油の液体石けん</a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/safflower/">紅花油の液体石けん</a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/sesame/">ごま油の液体石けん</a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/babassu/">ババスオイルの液体石けん</a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/palm-kernel/">パーム核油の液体石けん</a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/soybean/">大豆油の液体石けん</a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/jojoba/">ホホバオイルの液体石けん</a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/grapeseed/">グレープシードオイルの液体石けん</a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/apricot-kernel/">アプリコットカーネルオイルの液体石けん</a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/tallow-beef/">牛脂の液体石けん</a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/shea/">シアバターの液体石けん</a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/cocoa-butter/">ココアバターの液体石けん</a></li></ul><h3>ブレンドレシピ</h3><ul class="links"><li><a href="/ja/tools/soap-calculator/olive-coconut-castor-blend/">オリーブ・ココナッツ・ひまし油ブレンド</a></li><li><a href="/ja/tools/soap-calculator/bastile-olive-coconut-blend/">バスティール（オリーブ＆ココナッツ）ブレンド</a></li><li><a href="/ja/tools/soap-calculator/shea-olive-coconut-blend/">シア・オリーブ・ココナッツブレンド</a></li><li><a href="/ja/tools/soap-calculator/tallow-coconut-olive-blend/">牛脂・ココナッツ・オリーブブレンド</a></li><li><a href="/ja/tools/soap-calculator/vegan-palm-free-blend/">ビーガン・パームフリーブレンド</a></li><li><a href="/ja/tools/soap-calculator/classic-balanced-blend/">クラシックバランスブレンド</a></li><li><a href="/ja/tools/soap-calculator/palm-olive-coconut-blend/">パーム・オリーブ・ココナッツブレンド</a></li><li><a href="/ja/tools/soap-calculator/cocoa-butter-olive-coconut-blend/">ココアバター・オリーブ・ココナッツブレンド</a></li><li><a href="/ja/tools/soap-calculator/avocado-olive-coconut-blend/">アボカド・オリーブ・ココナッツブレンド</a></li><li><a href="/ja/tools/soap-calculator/lard-coconut-blend/">ラード＆ココナッツブレンド</a></li><li><a href="/ja/tools/soap-calculator/castile-style-blend/">カスティール風ブレンド</a></li><li><a href="/ja/tools/soap-calculator/shampoo-bar-high-coconut-blend/">ココナッツ高配合シャンプーバーブレンド</a></li><li><a href="/ja/tools/soap-calculator/hemp-olive-coconut-blend/">ヘンプ・オリーブ・ココナッツブレンド</a></li><li><a href="/ja/tools/soap-calculator/mango-butter-olive-coconut-blend/">マンゴーバター・オリーブ・ココナッツブレンド</a></li><li><a href="/ja/tools/soap-calculator/mango-shea-palm-blend/">マンゴー・シア・パームブレンド</a></li><li><a href="/ja/tools/soap-calculator/babassu-olive-shea-blend/">ババス・オリーブ・シアブレンド</a></li><li><a href="/ja/tools/soap-calculator/babassu-palm-free-facial-blend/">ババスのフェイシャルバーブレンド</a></li><li><a href="/ja/tools/soap-calculator/rice-bran-coconut-palm-blend/">米油・ココナッツ・パームブレンド</a></li><li><a href="/ja/tools/soap-calculator/sweet-almond-castor-blend/">スイートアーモンド・ひまし油ブレンド</a></li><li><a href="/ja/tools/soap-calculator/argan-olive-coconut-blend/">アルガン・オリーブ・ココナッツブレンド</a></li><li><a href="/ja/tools/soap-calculator/kokum-olive-coconut-blend/">コクム・オリーブ・ココナッツブレンド</a></li><li><a href="/ja/tools/soap-calculator/pure-tallow-blend/">牛脂100%ブレンド</a></li><li><a href="/ja/tools/soap-calculator/lard-tallow-coconut-blend/">ラード・牛脂・ココナッツブレンド</a></li><li><a href="/ja/tools/soap-calculator/lard-olive-castor-blend/">ラード・オリーブ・ひまし油ブレンド</a></li><li><a href="/ja/tools/soap-calculator/canola-palm-coconut-blend/">キャノーラ・パーム・ココナッツブレンド</a></li></ul><h3>ココナッツ石けんのディスカウント率ガイド</h3><ul class="links"><li><a href="/ja/tools/soap-calculator/superfat-2-percent/">ディスカウント率2%</a></li><li><a href="/ja/tools/soap-calculator/superfat-5-percent/">ディスカウント率5%</a></li><li><a href="/ja/tools/soap-calculator/superfat-8-percent/">ディスカウント率8%</a></li><li><a href="/ja/tools/soap-calculator/superfat-10-percent/">ディスカウント率10%</a></li><li><a href="/ja/tools/soap-calculator/superfat-20-percent/">ディスカウント率20%</a></li></ul></section><section class="sect" aria-labelledby="faq-h" id="faq"><h2 id="faq-h">よくある質問</h2><div class="faq-item"><h3 class="q">この計算機は、アルカリの量をどうやって求めていますか？</h3><p class="a">各オイルの重さにけん化価を掛けて合計し、そこからディスカウント率の分を差し引きます。KOHは、NaOHの値に1.40272を掛け、純度で割って求めます。</p></div><div class="faq-item"><h3 class="q">ディスカウント率はどれくらいがよいですか？</h3><p class="a">複数のオイルを使う固形石けんなら、5%が一般的な出発点です。液体石けんは通常0〜3%、ココナッツオイル100%の固形石けんでは20%前後がよく使われます。</p></div><div class="faq-item"><h3 class="q">アルカリの量を切り捨てるのはなぜですか？</h3><p class="a">切り捨てれば、計算値を超える量のアルカリが表示されることはなく、端数処理でディスカウントが削られることもないからです。</p></div><div class="faq-item"><h3 class="q">水はどれくらい使えばよいですか？</h3><p class="a">昔からの標準はオイルの重さの38%です。水とアルカリを2:1にすると水が少なくなり、早く型出しできることが多くなります。</p></div><div class="faq-item"><h3 class="q">重さの代わりに体積で量ってもよいですか？</h3><p class="a">いいえ。石けんは必ず重さで量ってください。カップやスプーンでは、アルカリを正確に量れません。</p></div><div class="faq-item"><h3 class="q">ほかの計算機と数値が少し違うのはなぜですか？</h3><p class="a">けん化価は、資料によっても、オイルのロットによっても異なります。購入元の数値があればそれを使い、ディスカウントで余裕を持たせてください。</p></div></section><section class="sect" aria-labelledby="app-h"><div class="banner"><h2 id="app-h">仕込みも、苛性ソーダの計算も、熟成の日数も、Saponoraに</h2><p>Saponoraは、苛性ソーダの計算と熟成トラッカーを備えた、TheKnackのiPhone用石けんづくり記録アプリです。</p><p><a href="/ja/saponora/">Saponoraについて</a> <a href="https://apps.apple.com/jp/app/id6798702739">App StoreでSaponoraを見る</a></p></div></section><section class="sect" aria-labelledby="safety-h"><div class="safety"><h2 id="safety-h">アルカリの安全な扱い</h2><ul><li>アルカリ（NaOH・KOH）は腐食性が強く、失明ややけどの原因になります。保護ゴーグルと手袋を着用してください。</li><li>必ず水にアルカリを加えてください。アルカリに水を注いではいけません。</li><li>換気のよい場所で作業し、子どもやペットを近づけないでください。</li><li>すべての分量を、別の計算機と購入元のけん化価（SAP）でも必ず確認してください。</li></ul></div></section></div></div>
+</main>
+<footer class="foot"><div class="wrap foot-in"><div class="foot-brand"><a class="wordmark" href="/ja/" aria-label="TheKnack ホーム"><svg viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4v28M27 4 9.500 19.500 27 32"/></svg><span>TheKnack</span></a><p>アプリ、ゲーム、Webプロダクトの独立系スタジオ。</p></div>
+<div><h2>プロダクト</h2><ul><li><a href="/ja/#apps">すべてのアプリ</a></li><li><a href="/ja/tools/">Webツール</a></li><li><a href="/ja/#studio">拡張機能とゲーム</a></li></ul></div>
+<div><h2>スタジオ</h2><ul><li><a href="/ja/about/">概要</a></li><li><a href="https://apps.apple.com/jp/developer/id1885204934">App Storeデベロッパページ</a></li></ul></div>
+<div><h2>お問い合わせ</h2><ul><li><a href="mailto:support@theknackapps.com">support@theknackapps.com</a></li></ul></div>
+<p class="foot-note"><span>このサイトはCookieを設定せず、アクセス解析も行いません。</span><span>© 2026 TheKnack</span></p></div></footer>
+</body>
+</html>

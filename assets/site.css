@@ -77,6 +77,57 @@ button { font: inherit; color: inherit; }
 }
 @media (max-width: 23rem) { .wordmark svg { display: none; } .bar nav a { padding-inline: .3rem; } }
 
+/* language menu: a plain <details>, so it opens without script */
+.bar nav { margin-inline-start: auto; }
+.lang { position: relative; flex: none; margin-inline: .5rem -.5rem; }
+.lang summary {
+  display: inline-flex; align-items: center; justify-content: center; gap: .375rem; min-block-size: 2.5rem; min-inline-size: 2.5rem; padding-inline: .625rem; border-radius: 999px; cursor: pointer; list-style: none;
+  color: var(--ink2); font-size: .8125rem; font-weight: 500; letter-spacing: .02em; line-height: 1; transition: color .18s, background .18s;
+}
+.lang summary::-webkit-details-marker { display: none; }
+.lang summary svg { inline-size: 1.125rem; block-size: 1.125rem; flex: none; }
+.lang summary:hover, .lang[open] summary { color: var(--ink); background: rgba(255, 255, 255, .07); }
+.bar .lang ul {
+  position: absolute; inset-block-start: calc(100% + .5rem); inset-inline-end: 0; display: grid; gap: 0; inline-size: 13rem; margin: 0; padding: .375rem;
+  background: #17171a; border: 1px solid var(--line2); border-radius: 1rem; box-shadow: 0 1.5rem 3.5rem rgba(0, 0, 0, .6);
+}
+.lang li a { display: flex; align-items: center; justify-content: space-between; min-block-size: 2.5rem; padding-inline: .75rem; border-radius: .625rem; color: var(--ink2); font-size: .9375rem; font-weight: 500; text-decoration: none; }
+.lang li a:hover, .lang li a:focus-visible { background: rgba(255, 255, 255, .07); color: var(--ink); }
+.lang li a[aria-current] { color: var(--ink); }
+.lang small { color: var(--ink3); font-size: .75rem; letter-spacing: .04em; }
+.lang li a[aria-current] small { color: var(--ink); }
+@media (max-width: 40rem) {
+  .bar-in { gap: .25rem; }
+  .lang { margin-inline: 0 -.625rem; }
+  .lang summary { padding-inline: .5rem; } .lang summary span { display: none; }
+}
+
+/* ------------------------------------------------------------ localized pages */
+.bar nav a { white-space: nowrap; }
+html:not(:lang(en)) .hero h1 { font-size: clamp(2.5rem, 1.45rem + 4vw, 4.375rem); line-height: 1.05; letter-spacing: -.045em; max-inline-size: 14ch; }
+html:not(:lang(en)) .hero .lede { max-inline-size: 31rem; }
+html:not(:lang(en)) .stats dd { font-size: clamp(1.0625rem, .85rem + .8vw, 1.4375rem); letter-spacing: -.025em; }
+html:not(:lang(en)) .stats dl > div { justify-content: flex-end; }
+html:lang(ja) .hero h1 { font-size: clamp(2.25rem, 1.4rem + 3.4vw, 3.875rem); line-height: 1.3; letter-spacing: 0; max-inline-size: 12em; }
+html:lang(ja) :is(.stats dd, .door h1 .sub) { letter-spacing: 0; }
+/* longer menu words: on a phone the mark stands alone (its link keeps the full name for screen readers) */
+@media (max-width: 30rem) {
+  html:not(:lang(en)) .bar .wordmark { min-inline-size: 2.5rem; } html:not(:lang(en)) .bar .wordmark span { display: none; }
+  html:not(:lang(en)) .bar .wordmark svg { display: block; inline-size: 1.375rem; block-size: 1.375rem; }
+}
+@media (max-width: 23rem) { html:not(:lang(en)) .bar nav a { padding-inline: .375rem; font-size: .8125rem; } }
+@media (max-width: 30rem) { html:lang(tr) .bar nav a { padding-inline: .25rem; } }
+@media (max-width: 23rem) { html:lang(tr) .bar nav li:nth-child(3) { display: none; } }
+@media (max-width: 21rem) { .bar nav li:nth-child(3) { display: none; } } /* Studio is also in the foot */
+:lang(ja) { --sans: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Noto Sans CJK JP", "Yu Gothic UI", "Yu Gothic", Meiryo, system-ui, sans-serif; }
+html:lang(ja) body { line-height: 1.8; line-break: strict; overflow-wrap: anywhere; }
+html:lang(ja) :is(h1, h2, h3, .lede, .big, .btn, .stats dd) { letter-spacing: 0; } html:lang(ja) :is(h1, h2, h3, .btn, .stats dd, .hero .lede) { word-break: auto-phrase; }
+html:lang(ja) h1 { line-height: 1.24; } html:lang(ja) h2 { line-height: 1.32; } html:lang(ja) h3 { line-height: 1.5; }
+html:lang(ja) :is(.bar nav a, .foot h2) { letter-spacing: 0; }
+html:is(:lang(de), :lang(tr), :lang(fr), :lang(es), :lang(pt)) h1 { line-height: 1.07; }
+html:is(:lang(de), :lang(tr), :lang(fr), :lang(es), :lang(pt)) :is(h1, h2, h3, th, .btn) { hyphens: manual; }
+@media (max-width: 40rem) { html:is(:lang(de), :lang(tr)) :is(h1, h2) { hyphens: auto; hyphenate-limit-chars: 14 6 6; } }
+
 /* ------------------------------------------------------------ foot */
 .foot { flex: none; border-block-start: 1px solid var(--line); margin-block-start: var(--gap-sect); padding-block: clamp(3rem, 6vw, 4.5rem) 2.5rem; font-size: .9375rem; }
 .foot-in { display: grid; gap: 2.5rem 2rem; }
@@ -480,6 +531,6 @@ button { font: inherit; color: inherit; }
 @media (forced-colors: active) { .finder:focus-within { outline: 2px solid CanvasText; } .pills button[aria-pressed="true"] { outline: 2px solid CanvasText; } }
 @media print {
   :root { --bg: #fff; --s1: #fff; --s2: #f3f3f3; --s3: #eee; --ink: #000; --ink2: #222; --ink3: #444; --accent: #000; --line: #ccc; --line2: #999; color-scheme: light; }
-  .bar, .foot ul, .foot h2, .skip, .ask, .wall, .cta, .toc, .shots-block, .poster, .door-art, .tabs, .acts, .web-art, .feat-art { display: none !important; }
+  .bar, .lang, .foot ul, .foot h2, .skip, .ask, .wall, .cta, .toc, .shots-block, .poster, .door-art, .tabs, .acts, .web-art, .feat-art { display: none !important; }
   .app, .faq-item, tr { break-inside: avoid; } .door, .hero, .app { background: none; }
 }

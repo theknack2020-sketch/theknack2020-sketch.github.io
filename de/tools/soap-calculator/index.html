@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Seifen- &amp; Laugenrechner (NaOH und KOH) | TheKnack</title>
+<meta name="description" content="Kostenloser Seifenrechner für feste und flüssige Seife: Rezepte mit mehreren Ölen, Überfettung, Wasser, Duft, Eigenschaftswerte und Rezeptkarte zum Drucken.">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://theknackapps.com/de/tools/soap-calculator/">
+<link rel="alternate" hreflang="en" href="https://theknackapps.com/tools/soap-calculator/">
+<link rel="alternate" hreflang="es" href="https://theknackapps.com/es/tools/soap-calculator/">
+<link rel="alternate" hreflang="de" href="https://theknackapps.com/de/tools/soap-calculator/">
+<link rel="alternate" hreflang="fr" href="https://theknackapps.com/fr/tools/soap-calculator/">
+<link rel="alternate" hreflang="ja" href="https://theknackapps.com/ja/tools/soap-calculator/">
+<link rel="alternate" hreflang="pt" href="https://theknackapps.com/pt/tools/soap-calculator/">
+<link rel="alternate" hreflang="tr" href="https://theknackapps.com/tr/tools/soap-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://theknackapps.com/tools/soap-calculator/">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0a0b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TheKnack">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:title" content="Seifen- &amp; Laugenrechner (NaOH und KOH) | TheKnack">
+<meta property="og:description" content="Kostenloser Seifenrechner für feste und flüssige Seife: Rezepte mit mehreren Ölen, Überfettung, Wasser, Duft, Eigenschaftswerte und Rezeptkarte zum Drucken.">
+<meta property="og:url" content="https://theknackapps.com/de/tools/soap-calculator/">
+<meta property="og:image" content="https://theknackapps.com/assets/og/saponora-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Saponora: Soap Making Log">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Seifen- &amp; Laugenrechner (NaOH und KOH) | TheKnack">
+<meta name="twitter:image" content="https://theknackapps.com/assets/og/saponora-1200x630.jpg">
+<meta name="twitter:description" content="Kostenloser Seifenrechner für feste und flüssige Seife: Rezepte mit mehreren Ölen, Überfettung, Wasser, Duft, Eigenschaftswerte und Rezeptkarte zum Drucken.">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/brand/theknack-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<link rel="stylesheet" href="/assets/tools.css">
+<script src="/assets/i18n/soap-calc-de.js" defer></script>
+<script src="/assets/soap-calc.js" defer></script>
+<style>:root{--h:#8f7a58}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://theknackapps.com/de/tools/soap-calculator/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "TheKnack",
+     "item": "https://theknackapps.com/de/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Tools",
+     "item": "https://theknackapps.com/de/tools/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Seifenrechner",
+     "item": "https://theknackapps.com/de/tools/soap-calculator/"
+    }
+   ]
+  },
+  {
+   "@type": "WebApplication",
+   "@id": "https://theknackapps.com/de/tools/soap-calculator/#app",
+   "name": "Seifen- und Laugenrechner",
+   "url": "https://theknackapps.com/de/tools/soap-calculator/",
+   "description": "Kostenloser Seifenrechner für feste und flüssige Seife: Rezepte mit mehreren Ölen, Überfettung, Wasser, Duft, Eigenschaftswerte und Rezeptkarte zum Drucken.",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "inLanguage": "de"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://theknackapps.com/de/tools/soap-calculator/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Wie berechnet der Seifenrechner die Laugenmenge?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Er multipliziert das Gewicht jedes Öls mit seinem SAP-Wert, addiert die Ergebnisse und zieht die Überfettung ab. Für KOH wird der NaOH-Wert mit 1,40272 multipliziert und durch die Reinheit geteilt."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Welche Überfettung soll ich wählen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Fünf Prozent sind ein üblicher Ausgangspunkt für feste Seifen aus mehreren Ölen. Flüssigseife liegt meist bei 0 bis 3 %, Seife aus 100 % Kokosöl oft bei etwa 20 %."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Warum wird die Laugenmenge abgerundet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "So zeigt der Rechner nie mehr NaOH oder KOH an, als die Berechnung ergibt, und das Runden zehrt nicht an der Überfettung."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Wie viel Wasser soll ich nehmen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Traditionell sind es 38 % der Fettmenge. Ein Verhältnis von 2:1 (Wasser zu NaOH) braucht weniger Wasser, und die Seife lässt sich oft früher ausformen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kann ich nach Volumen statt nach Gewicht messen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nein. Seife muss nach Gewicht hergestellt werden. Tassen und Löffel sind für NaOH und KOH nicht genau genug."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Warum zeigen andere Rechner etwas andere Zahlen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SAP-Werte unterscheiden sich je nach Tabelle und Ölcharge. Nimm den Wert deines Lieferanten, wenn du ihn hast, und plane eine Überfettung als Reserve ein."
+     }
+    }
+   ],
+   "inLanguage": "de"
+  }
+ ]
+}
+</script>
+</head>
+<body class="room short" data-calc>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="bar"><div class="wrap bar-in"><a class="wordmark" href="/de/" aria-label="TheKnack, Startseite"><svg viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4v28M27 4 9.500 19.500 27 32"/></svg><span>TheKnack</span></a><nav aria-label="Website"><ul><li><a href="/de/#apps">Apps</a></li><li><a href="/de/tools/" aria-current="true">Tools</a></li><li><a href="/de/#studio">Studio</a></li><li><a href="/de/about/">Über uns</a></li></ul></nav><details class="lang"><summary aria-label="Sprache: Deutsch"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="7.25"/><path d="M2.750 10h14.500M10 2.750c2.100 2 3.100 4.400 3.100 7.250S12.100 15.250 10 17.250C7.900 15.250 6.900 12.850 6.900 10S7.900 4.750 10 2.750Z"/></svg><span aria-hidden="true">DE</span></summary><ul aria-label="Sprache"><li><a href="/tools/soap-calculator/" lang="en" hreflang="en"><span>English</span><small aria-hidden="true">EN</small></a></li><li><a href="/es/tools/soap-calculator/" lang="es" hreflang="es"><span>Español</span><small aria-hidden="true">ES</small></a></li><li><a href="/de/tools/soap-calculator/" lang="de" hreflang="de" aria-current="true"><span>Deutsch</span><small aria-hidden="true">DE</small></a></li><li><a href="/fr/tools/soap-calculator/" lang="fr" hreflang="fr"><span>Français</span><small aria-hidden="true">FR</small></a></li><li><a href="/ja/tools/soap-calculator/" lang="ja" hreflang="ja"><span>日本語</span><small aria-hidden="true">JA</small></a></li><li><a href="/pt/tools/soap-calculator/" lang="pt-PT" hreflang="pt-PT"><span>Português</span><small aria-hidden="true">PT</small></a></li><li><a href="/tr/tools/soap-calculator/" lang="tr" hreflang="tr"><span>Türkçe</span><small aria-hidden="true">TR</small></a></li></ul></details></div></header>
+<main id="main">
+<header class="door"><nav class="crumbs" aria-label="Navigationspfad"><ol><li><a href="/de/">TheKnack</a></li><li><a href="/de/tools/">Tools</a></li><li aria-current="page">Seifenrechner</li></ol></nav><h1 style="--lw:10">Seifen- und Laugenrechner</h1><p class="lede">Stelle ein Rezept aus bis zu zwölf Ölen zusammen und erhalte die Mengen an NaOH oder KOH, Wasser und Duft für feste oder flüssige Seife, in Gramm, Unzen oder Pfund (lb).</p><p class="cta"><a class="btn" href="#calculator"><span>Berechnung starten</span></a><a class="btn" href="#sap"><span>SAP-Tabelle</span></a></p></header><div class="room-body"><div class="room-main"><section class="sect" aria-labelledby="calculator-h" id="calculator"><h2 id="calculator-h">Dein Rezept</h2><noscript><p class="msg">Der interaktive Rechner braucht JavaScript. Die Tabellen auf dieser Seite funktionieren auch ohne.</p></noscript>
+<script type="application/json" id="soap-preset">{"total":1000,"unit":"g","lye":"NaOH","purity":90,"superfat":5,"waterMode":"percent","waterValue":38,"frag":3,"rows":[{"oil":"olive","pct":50},{"oil":"coconut-76","pct":30},{"oil":"shea","pct":20}]}</script>
+<div id="soap-app" class="calc" hidden><form id="soap-form" novalidate>
+<fieldset><legend>Öle und Fette</legend>
+<div class="toggle" role="radiogroup" aria-label="Öle eingeben nach"><label><input type="radio" name="mode" value="percent" id="mode-percent"> In Prozent</label><label><input type="radio" name="mode" value="weight" id="mode-weight"> Nach Gewicht</label></div>
+<div class="form-grid"><label for="f-unit">Einheit<select id="f-unit"><option value="g">Gramm</option><option value="oz">Unzen</option><option value="lb">Pfund (lb)</option></select></label><label for="f-total"><span id="f-total-label">Gesamtfettmenge</span><input id="f-total" type="number" min="0" step="any" inputmode="decimal"></label></div>
+<div id="oil-rows"></div><button type="button" class="calc-btn" id="add-oil">Öl hinzufügen</button></fieldset>
+<fieldset><legend>Lauge</legend><div class="toggle" role="radiogroup" aria-label="Laugenart"><label><input type="radio" name="lye" value="NaOH" id="lye-NaOH"> NaOH (feste Seife)</label><label><input type="radio" name="lye" value="KOH" id="lye-KOH"> KOH (Flüssigseife)</label></div>
+<div id="purity-set" class="toggle" role="radiogroup" aria-label="KOH-Reinheit"><label><input type="radio" name="purity" value="90" id="purity-90"> KOH, 90 % rein</label><label><input type="radio" name="purity" value="100" id="purity-100"> KOH, 100 % rein</label></div></fieldset>
+<fieldset><legend>Überfettung, Wasser und Duft</legend><div class="form-grid">
+<label for="f-sf">Überfettung in % (0–20)<input id="f-sf" type="number" min="0" max="20" step="0.5" inputmode="decimal"></label>
+<label for="f-sf-range">Regler für die Überfettung<input id="f-sf-range" type="range" min="0" max="20" step="0.5"></label>
+<label for="f-water-mode">Wassermenge berechnen als<select id="f-water-mode"><option value="percent">% der Fettmenge</option><option value="ratio">Verhältnis Wasser : NaOH/KOH</option><option value="concentration">Laugenkonzentration</option></select></label>
+<label for="f-water"><span id="f-water-label">Wasser</span><input id="f-water" type="number" min="0" step="any" inputmode="decimal"></label>
+<label for="f-frag">Duft in % der Fettmenge<input id="f-frag" type="number" min="0" max="15" step="0.5" inputmode="decimal"></label></div>
+<p>Halte dich an die maximale Einsatzmenge, die der Lieferant deines Duft- oder ätherischen Öls angibt; es gelten die IFRA-Grenzwerte, und manche Düfte beschleunigen das Andicken.</p></fieldset>
+</form>
+<div id="soap-messages" role="status" aria-live="polite"></div>
+<div id="soap-results"></div>
+<p>NaOH- und KOH-Mengen werden immer abgerundet. Die Ölwerte sind typische Durchschnitte und schwanken je nach Charge und Lieferant.</p></div></section><section class="sect recipe-sect" id="recipe" aria-labelledby="recipe-h" hidden><h2 id="recipe-h">Rezeptkarte zum Ausdrucken</h2><div class="recipe-card" id="recipe-card"></div><button type="button" class="calc-btn" id="print-recipe">Rezeptkarte drucken</button></section><section class="sect" aria-labelledby="how-h" id="how"><h2 id="how-h">So funktioniert es</h2><p>Jedes Öl hat einen Verseifungswert (SAP-Wert): die Menge Natriumhydroxid in Gramm, die ein Gramm davon in Seife verwandelt. Der Rechner addiert Ölgewicht mal SAP-Wert und zieht dann die Überfettung ab, damit etwas Öl übrig bleibt.</p><p>Für Flüssigseife rechnet er auf Kaliumhydroxid um: mal 1,40272, geteilt durch die Reinheit deines KOH. Die Wassermenge legst du als Anteil der Fettmenge, als Verhältnis zu NaOH/KOH oder als Laugenkonzentration fest.</p><p>Die Eigenschaftswerte sind gewichtete Durchschnitte der Fettsäuren. INS wird als Verseifungszahl für KOH (mg pro g) minus Jodzahl berechnet und kann daher von anderen Tabellen abweichen.</p></section><section class="sect" aria-labelledby="lye-safety-h" id="lye-safety"><h2 id="lye-safety-h">Bevor du mischst</h2><p>Wiege alles mit einer Digitalwaage ab. Verwende hitzebeständigen Kunststoff oder Edelstahl, niemals Aluminium. Überlege dir vorher, was du bei Spritzern tust: Spüle Haut oder Augen mindestens 15 Minuten lang mit reichlich fließendem Wasser und hol ärztliche Hilfe, bei Augenkontakt oder Verschlucken sofort.</p></section><section class="sect" aria-labelledby="example-h" id="example"><h2 id="example-h">Standardrezept, fertig berechnet</h2><div class="scroll"><table class="grid"><caption>1000 g: 50 % Olivenöl, 30 % Kokosöl 76°, 20 % Sheabutter, 5 % Überfettung</caption><thead><tr><th scope="col">Zutat</th><th scope="col">Gewicht</th></tr></thead><tbody><tr><th scope="row">Olivenöl</th><td>500,0 g</td></tr><tr><th scope="row">Kokosöl 76°</th><td>300,0 g</td></tr><tr><th scope="row">Sheabutter</th><td>200,0 g</td></tr><tr><th scope="row">NaOH</th><td>140,6 g</td></tr><tr><th scope="row">Wasser (38 % der Fettmenge)</th><td>380,0 g</td></tr></tbody></table></div></section><section class="sect" aria-labelledby="sap-h" id="sap"><h2 id="sap-h">SAP-Tabelle für alle Öle</h2><p>Gramm NaOH oder KOH pro Gramm Öl, ohne Überfettung. Typische Durchschnittswerte; der Wert deines Lieferanten hat Vorrang.</p><div class="scroll"><table class="grid"><caption>Verseifungswerte</caption><thead><tr><th scope="col">Öl</th><th scope="col">NaOH</th><th scope="col">KOH 100 %</th><th scope="col">KOH 90 %</th></tr></thead><tbody><tr><th scope="row">Olivenöl</th><td>0,135</td><td>0,1894</td><td>0,2104</td></tr><tr><th scope="row">Oliventresteröl</th><td>0,134</td><td>0,1880</td><td>0,2088</td></tr><tr><th scope="row">Kokosöl 76°</th><td>0,183</td><td>0,2567</td><td>0,2852</td></tr><tr><th scope="row">Kokosöl 92°</th><td>0,183</td><td>0,2567</td><td>0,2852</td></tr><tr><th scope="row">Kokosöl, fraktioniert</th><td>0,232</td><td>0,3254</td><td>0,3616</td></tr><tr><th scope="row">Palmöl</th><td>0,142</td><td>0,1992</td><td>0,2213</td></tr><tr><th scope="row">Palmkernöl</th><td>0,156</td><td>0,2188</td><td>0,2431</td></tr><tr><th scope="row">Babassuöl</th><td>0,175</td><td>0,2455</td><td>0,2728</td></tr><tr><th scope="row">Rizinusöl</th><td>0,128</td><td>0,1795</td><td>0,1995</td></tr><tr><th scope="row">Sheabutter</th><td>0,128</td><td>0,1795</td><td>0,1995</td></tr><tr><th scope="row">Kakaobutter</th><td>0,138</td><td>0,1936</td><td>0,2151</td></tr><tr><th scope="row">Mangobutter</th><td>0,136</td><td>0,1908</td><td>0,2120</td></tr><tr><th scope="row">Kokumbutter</th><td>0,135</td><td>0,1894</td><td>0,2104</td></tr><tr><th scope="row">Rindertalg</th><td>0,143</td><td>0,2006</td><td>0,2229</td></tr><tr><th scope="row">Schmalz (Schwein)</th><td>0,141</td><td>0,1978</td><td>0,2198</td></tr><tr><th scope="row">Avocadoöl</th><td>0,133</td><td>0,1866</td><td>0,2073</td></tr><tr><th scope="row">Mandelöl (süß)</th><td>0,139</td><td>0,1950</td><td>0,2166</td></tr><tr><th scope="row">Aprikosenkernöl</th><td>0,135</td><td>0,1894</td><td>0,2104</td></tr><tr><th scope="row">Sonnenblumenöl</th><td>0,135</td><td>0,1894</td><td>0,2104</td></tr><tr><th scope="row">Sonnenblumenöl, High Oleic</th><td>0,135</td><td>0,1894</td><td>0,2104</td></tr><tr><th scope="row">Distelöl</th><td>0,137</td><td>0,1922</td><td>0,2135</td></tr><tr><th scope="row">High-Oleic-Distelöl</th><td>0,135</td><td>0,1894</td><td>0,2104</td></tr><tr><th scope="row">Rapsöl</th><td>0,125</td><td>0,1753</td><td>0,1948</td></tr><tr><th scope="row">Traubenkernöl</th><td>0,129</td><td>0,1810</td><td>0,2011</td></tr><tr><th scope="row">Hanföl</th><td>0,138</td><td>0,1936</td><td>0,2151</td></tr><tr><th scope="row">Reiskeimöl</th><td>0,128</td><td>0,1795</td><td>0,1995</td></tr><tr><th scope="row">Sesamöl</th><td>0,133</td><td>0,1866</td><td>0,2073</td></tr><tr><th scope="row">Sojaöl</th><td>0,136</td><td>0,1908</td><td>0,2120</td></tr><tr><th scope="row">Maiskeimöl</th><td>0,137</td><td>0,1922</td><td>0,2135</td></tr><tr><th scope="row">Erdnussöl</th><td>0,137</td><td>0,1922</td><td>0,2135</td></tr><tr><th scope="row">Baumwollsaatöl</th><td>0,138</td><td>0,1936</td><td>0,2151</td></tr><tr><th scope="row">Jojobaöl</th><td>0,066</td><td>0,0926</td><td>0,1029</td></tr><tr><th scope="row">Wiesenschaumkrautöl</th><td>0,120</td><td>0,1683</td><td>0,1870</td></tr><tr><th scope="row">Neemöl</th><td>0,138</td><td>0,1936</td><td>0,2151</td></tr><tr><th scope="row">Haselnussöl</th><td>0,136</td><td>0,1908</td><td>0,2120</td></tr><tr><th scope="row">Macadamianussöl</th><td>0,139</td><td>0,1950</td><td>0,2166</td></tr><tr><th scope="row">Arganöl</th><td>0,136</td><td>0,1908</td><td>0,2120</td></tr><tr><th scope="row">Walnussöl</th><td>0,135</td><td>0,1894</td><td>0,2104</td></tr><tr><th scope="row">Kürbiskernöl</th><td>0,139</td><td>0,1950</td><td>0,2166</td></tr><tr><th scope="row">Kukuinussöl</th><td>0,135</td><td>0,1894</td><td>0,2104</td></tr><tr><th scope="row">Leinöl</th><td>0,135</td><td>0,1894</td><td>0,2104</td></tr><tr><th scope="row">Tamanuöl</th><td>0,143</td><td>0,2006</td><td>0,2229</td></tr><tr><th scope="row">Nachtkerzenöl</th><td>0,135</td><td>0,1894</td><td>0,2104</td></tr><tr><th scope="row">Borretschöl</th><td>0,136</td><td>0,1908</td><td>0,2120</td></tr><tr><th scope="row">Hagebuttenkernöl</th><td>0,133</td><td>0,1866</td><td>0,2073</td></tr><tr><th scope="row">Leindotteröl</th><td>0,130</td><td>0,1824</td><td>0,2026</td></tr><tr><th scope="row">Emuöl</th><td>0,136</td><td>0,1908</td><td>0,2120</td></tr><tr><th scope="row">Lanolin</th><td>0,076</td><td>0,1066</td><td>0,1185</td></tr><tr><th scope="row">Bienenwachs</th><td>0,067</td><td>0,0940</td><td>0,1044</td></tr><tr><th scope="row">Lorbeeröl</th><td>0,141</td><td>0,1978</td><td>0,2198</td></tr></tbody></table></div></section><section class="sect" aria-labelledby="directory-h" id="directory"><h2 id="directory-h">Alle Seifenrechner</h2><h3>Seife aus nur einem Öl</h3><ul class="links"><li><a href="/de/tools/soap-calculator/olive-oil-soap/">Olivenöl</a></li><li><a href="/de/tools/soap-calculator/coconut-oil-soap/">Kokosöl (76°)</a></li><li><a href="/de/tools/soap-calculator/coconut-oil-92-soap/">Kokosöl (92°)</a></li><li><a href="/de/tools/soap-calculator/palm-oil-soap/">Palmöl</a></li><li><a href="/de/tools/soap-calculator/palm-kernel-oil-soap/">Palmkernöl</a></li><li><a href="/de/tools/soap-calculator/babassu-oil-soap/">Babassuöl</a></li><li><a href="/de/tools/soap-calculator/castor-oil-soap/">Rizinusöl</a></li><li><a href="/de/tools/soap-calculator/shea-butter-soap/">Sheabutter</a></li><li><a href="/de/tools/soap-calculator/cocoa-butter-soap/">Kakaobutter</a></li><li><a href="/de/tools/soap-calculator/mango-butter-soap/">Mangobutter</a></li><li><a href="/de/tools/soap-calculator/kokum-butter-soap/">Kokumbutter</a></li><li><a href="/de/tools/soap-calculator/beef-tallow-soap/">Rindertalg</a></li><li><a href="/de/tools/soap-calculator/lard-soap/">Schweineschmalz</a></li><li><a href="/de/tools/soap-calculator/avocado-oil-soap/">Avocadoöl</a></li><li><a href="/de/tools/soap-calculator/sweet-almond-oil-soap/">Mandelöl (süß)</a></li><li><a href="/de/tools/soap-calculator/apricot-kernel-oil-soap/">Aprikosenkernöl</a></li><li><a href="/de/tools/soap-calculator/sunflower-oil-soap/">Sonnenblumenöl</a></li><li><a href="/de/tools/soap-calculator/high-oleic-sunflower-oil-soap/">High-Oleic-Sonnenblumenöl</a></li><li><a href="/de/tools/soap-calculator/safflower-oil-soap/">Distelöl</a></li><li><a href="/de/tools/soap-calculator/canola-oil-soap/">Rapsöl</a></li><li><a href="/de/tools/soap-calculator/grapeseed-oil-soap/">Traubenkernöl</a></li><li><a href="/de/tools/soap-calculator/hemp-seed-oil-soap/">Hanföl</a></li><li><a href="/de/tools/soap-calculator/rice-bran-oil-soap/">Reiskeimöl</a></li><li><a href="/de/tools/soap-calculator/sesame-oil-soap/">Sesamöl</a></li><li><a href="/de/tools/soap-calculator/soybean-oil-soap/">Sojaöl</a></li><li><a href="/de/tools/soap-calculator/corn-oil-soap/">Maiskeimöl</a></li><li><a href="/de/tools/soap-calculator/peanut-oil-soap/">Erdnussöl</a></li><li><a href="/de/tools/soap-calculator/jojoba-oil-soap/">Jojobaöl</a></li><li><a href="/de/tools/soap-calculator/neem-oil-soap/">Neemöl</a></li><li><a href="/de/tools/soap-calculator/hazelnut-oil-soap/">Haselnussöl</a></li><li><a href="/de/tools/soap-calculator/macadamia-oil-soap/">Macadamianussöl</a></li><li><a href="/de/tools/soap-calculator/argan-oil-soap/">Arganöl</a></li><li><a href="/de/tools/soap-calculator/walnut-oil-soap/">Walnussöl</a></li><li><a href="/de/tools/soap-calculator/pumpkin-seed-oil-soap/">Kürbiskernöl</a></li><li><a href="/de/tools/soap-calculator/kukui-nut-oil-soap/">Kukuinussöl</a></li></ul><h3>Flüssigseife (KOH)</h3><ul class="links"><li><a href="/de/tools/soap-calculator/liquid-soap/olive/">Flüssigseife aus Olivenöl</a></li><li><a href="/de/tools/soap-calculator/liquid-soap/coconut-76/">Flüssigseife aus Kokosöl (76°)</a></li><li><a href="/de/tools/soap-calculator/liquid-soap/castor/">Flüssigseife aus Rizinusöl</a></li><li><a href="/de/tools/soap-calculator/liquid-soap/sunflower/">Flüssigseife aus Sonnenblumenöl</a></li><li><a href="/de/tools/soap-calculator/liquid-soap/canola/">Flüssigseife aus Rapsöl</a></li><li><a href="/de/tools/soap-calculator/liquid-soap/avocado/">Flüssigseife aus Avocadoöl</a></li><li><a href="/de/tools/soap-calculator/liquid-soap/sweet-almond/">Flüssigseife aus Mandelöl</a></li><li><a href="/de/tools/soap-calculator/liquid-soap/hemp/">Flüssigseife aus Hanföl</a></li><li><a href="/de/tools/soap-calculator/liquid-soap/rice-bran/">Flüssigseife aus Reiskeimöl</a></li><li><a href="/de/tools/soap-calculator/liquid-soap/safflower/">Flüssigseife aus Distelöl</a></li><li><a href="/de/tools/soap-calculator/liquid-soap/sesame/">Flüssigseife aus Sesamöl</a></li><li><a href="/de/tools/soap-calculator/liquid-soap/babassu/">Flüssigseife aus Babassuöl</a></li><li><a href="/de/tools/soap-calculator/liquid-soap/palm-kernel/">Flüssigseife aus Palmkernöl</a></li><li><a href="/de/tools/soap-calculator/liquid-soap/soybean/">Flüssigseife aus Sojaöl</a></li><li><a href="/de/tools/soap-calculator/liquid-soap/jojoba/">Flüssigseife aus Jojobaöl</a></li><li><a href="/de/tools/soap-calculator/liquid-soap/grapeseed/">Flüssigseife aus Traubenkernöl</a></li><li><a href="/de/tools/soap-calculator/liquid-soap/apricot-kernel/">Flüssigseife aus Aprikosenkernöl</a></li><li><a href="/de/tools/soap-calculator/liquid-soap/tallow-beef/">Flüssigseife aus Rindertalg</a></li><li><a href="/de/tools/soap-calculator/liquid-soap/shea/">Flüssigseife aus Sheabutter</a></li><li><a href="/de/tools/soap-calculator/liquid-soap/cocoa-butter/">Flüssigseife aus Kakaobutter</a></li></ul><h3>Rezepte für Ölmischungen</h3><ul class="links"><li><a href="/de/tools/soap-calculator/olive-coconut-castor-blend/">Mischung „Olive-Kokos-Rizinus“</a></li><li><a href="/de/tools/soap-calculator/bastile-olive-coconut-blend/">Mischung „Bastille (Olive und Kokos)“</a></li><li><a href="/de/tools/soap-calculator/shea-olive-coconut-blend/">Mischung „Shea-Olive-Kokos“</a></li><li><a href="/de/tools/soap-calculator/tallow-coconut-olive-blend/">Mischung „Talg-Kokos-Olive“</a></li><li><a href="/de/tools/soap-calculator/vegan-palm-free-blend/">Mischung „Vegan ohne Palmöl“</a></li><li><a href="/de/tools/soap-calculator/classic-balanced-blend/">Mischung „Klassisch ausgewogen“</a></li><li><a href="/de/tools/soap-calculator/palm-olive-coconut-blend/">Mischung „Palm-Olive-Kokos“</a></li><li><a href="/de/tools/soap-calculator/cocoa-butter-olive-coconut-blend/">Mischung „Kakaobutter-Olive-Kokos“</a></li><li><a href="/de/tools/soap-calculator/avocado-olive-coconut-blend/">Mischung „Avocado-Olive-Kokos“</a></li><li><a href="/de/tools/soap-calculator/lard-coconut-blend/">Mischung „Schmalz und Kokos“</a></li><li><a href="/de/tools/soap-calculator/castile-style-blend/">Mischung „Kastilische Art“</a></li><li><a href="/de/tools/soap-calculator/shampoo-bar-high-coconut-blend/">Mischung „Haarseife mit viel Kokosöl“</a></li><li><a href="/de/tools/soap-calculator/hemp-olive-coconut-blend/">Mischung „Hanf-Olive-Kokos“</a></li><li><a href="/de/tools/soap-calculator/mango-butter-olive-coconut-blend/">Mischung „Mangobutter-Olive-Kokos“</a></li><li><a href="/de/tools/soap-calculator/mango-shea-palm-blend/">Mischung „Mango-Shea-Palm“</a></li><li><a href="/de/tools/soap-calculator/babassu-olive-shea-blend/">Mischung „Babassu-Olive-Shea“</a></li><li><a href="/de/tools/soap-calculator/babassu-palm-free-facial-blend/">Mischung „Babassu-Gesichtsseife“</a></li><li><a href="/de/tools/soap-calculator/rice-bran-coconut-palm-blend/">Mischung „Reiskeim-Kokos-Palm“</a></li><li><a href="/de/tools/soap-calculator/sweet-almond-castor-blend/">Mischung „Mandel-Rizinus“</a></li><li><a href="/de/tools/soap-calculator/argan-olive-coconut-blend/">Mischung „Argan-Olive-Kokos“</a></li><li><a href="/de/tools/soap-calculator/kokum-olive-coconut-blend/">Mischung „Kokum-Olive-Kokos“</a></li><li><a href="/de/tools/soap-calculator/pure-tallow-blend/">Mischung „100 % Talg“</a></li><li><a href="/de/tools/soap-calculator/lard-tallow-coconut-blend/">Mischung „Schmalz-Talg-Kokos“</a></li><li><a href="/de/tools/soap-calculator/lard-olive-castor-blend/">Mischung „Schmalz-Olive-Rizinus“</a></li><li><a href="/de/tools/soap-calculator/canola-palm-coconut-blend/">Mischung „Raps-Palm-Kokos“</a></li></ul><h3>Ratgeber zur Überfettung bei Kokosöl</h3><ul class="links"><li><a href="/de/tools/soap-calculator/superfat-2-percent/">2 % Überfettung</a></li><li><a href="/de/tools/soap-calculator/superfat-5-percent/">5 % Überfettung</a></li><li><a href="/de/tools/soap-calculator/superfat-8-percent/">8 % Überfettung</a></li><li><a href="/de/tools/soap-calculator/superfat-10-percent/">10 % Überfettung</a></li><li><a href="/de/tools/soap-calculator/superfat-20-percent/">20 % Überfettung</a></li></ul></section><section class="sect" aria-labelledby="faq-h" id="faq"><h2 id="faq-h">Fragen und Antworten</h2><div class="faq-item"><h3 class="q">Wie berechnet der Seifenrechner die Laugenmenge?</h3><p class="a">Er multipliziert das Gewicht jedes Öls mit seinem SAP-Wert, addiert die Ergebnisse und zieht die Überfettung ab. Für KOH wird der NaOH-Wert mit 1,40272 multipliziert und durch die Reinheit geteilt.</p></div><div class="faq-item"><h3 class="q">Welche Überfettung soll ich wählen?</h3><p class="a">Fünf Prozent sind ein üblicher Ausgangspunkt für feste Seifen aus mehreren Ölen. Flüssigseife liegt meist bei 0 bis 3 %, Seife aus 100 % Kokosöl oft bei etwa 20 %.</p></div><div class="faq-item"><h3 class="q">Warum wird die Laugenmenge abgerundet?</h3><p class="a">So zeigt der Rechner nie mehr NaOH oder KOH an, als die Berechnung ergibt, und das Runden zehrt nicht an der Überfettung.</p></div><div class="faq-item"><h3 class="q">Wie viel Wasser soll ich nehmen?</h3><p class="a">Traditionell sind es 38 % der Fettmenge. Ein Verhältnis von 2:1 (Wasser zu NaOH) braucht weniger Wasser, und die Seife lässt sich oft früher ausformen.</p></div><div class="faq-item"><h3 class="q">Kann ich nach Volumen statt nach Gewicht messen?</h3><p class="a">Nein. Seife muss nach Gewicht hergestellt werden. Tassen und Löffel sind für NaOH und KOH nicht genau genug.</p></div><div class="faq-item"><h3 class="q">Warum zeigen andere Rechner etwas andere Zahlen?</h3><p class="a">SAP-Werte unterscheiden sich je nach Tabelle und Ölcharge. Nimm den Wert deines Lieferanten, wenn du ihn hast, und plane eine Überfettung als Reserve ein.</p></div></section><section class="sect" aria-labelledby="app-h"><div class="banner"><h2 id="app-h">Jeder Ansatz, jede Laugenberechnung und jeder Reifetag in Saponora</h2><p>Saponora ist das Seifensieder-Logbuch von TheKnack für das iPhone, mit Laugenberechnung und Reifetracker.</p><p><a href="/de/saponora/">Mehr über Saponora</a> <a href="https://apps.apple.com/de/app/id6798702739">Saponora im App Store ansehen</a></p></div></section><section class="sect" aria-labelledby="safety-h"><div class="safety"><h2 id="safety-h">Sicherer Umgang mit Lauge</h2><ul><li>NaOH und KOH sind ätzend und können zu Erblindung und Verätzungen führen. Trage Schutzbrille und Handschuhe.</li><li>Gib immer das NaOH oder KOH ins Wasser, niemals Wasser auf das NaOH oder KOH.</li><li>Arbeite in einem gut belüfteten Raum und halte Kinder und Haustiere fern.</li><li>Prüfe jede Menge mit einem zweiten Rechner und dem SAP-Wert deines Lieferanten nach.</li></ul></div></section></div></div>
+</main>
+<footer class="foot"><div class="wrap foot-in"><div class="foot-brand"><a class="wordmark" href="/de/" aria-label="TheKnack, Startseite"><svg viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4v28M27 4 9.500 19.500 27 32"/></svg><span>TheKnack</span></a><p>Unabhängiges Studio für Apps, Spiele und Web-Produkte.</p></div>
+<div><h2>Produkte</h2><ul><li><a href="/de/#apps">Alle Apps</a></li><li><a href="/de/tools/">Web-Tools</a></li><li><a href="/de/#studio">Erweiterungen und Spiele</a></li></ul></div>
+<div><h2>Studio</h2><ul><li><a href="/de/about/">Über uns</a></li><li><a href="https://apps.apple.com/de/developer/id1885204934">Entwicklerseite im App Store</a></li></ul></div>
+<div><h2>Kontakt</h2><ul><li><a href="mailto:support@theknackapps.com">support@theknackapps.com</a></li></ul></div>
+<p class="foot-note"><span>Diese Website setzt keine Cookies und nutzt keine Analysedienste.</span><span>© 2026 TheKnack</span></p></div></footer>
+</body>
+</html>

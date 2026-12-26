@@ -1,5 +1,5 @@
 /* TheKnack: progressive enhancement only. Without this file every page reads in full: the home page lists all
-   32 apps by category and the screenshot strips scroll. Nothing here makes a network request or stores anything. */
+   32 apps by category and the screenshot strips scroll. Nothing here makes a network request; the only thing stored is an explicit language choice. */
 (function () {
   "use strict";
   var d = document;
@@ -12,6 +12,36 @@
     if (text) el.textContent = text;
     return el;
   }
+
+  /* English is inline; localized pages load /assets/i18n/site-<lang>.js first. */
+  var L = window.TK_I18N && window.TK_I18N.idle ? window.TK_I18N : null, cjk = !!L && L.lang === "ja";
+  function say(key, en, v) {
+    return (L ? L[key] : en).replace(/\{(\w)\}/g, function (m, k) { return v[k]; });
+  }
+
+  /* Remember an explicit language choice (including English) so automatic detection never overrides it. */
+  d.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest("details.lang a[hreflang]") : null;
+    if (!a) return;
+    var lang = (a.getAttribute("hreflang") || "").toLowerCase().split("-")[0];
+    if (["en", "es", "de", "fr", "ja", "pt", "tr"].indexOf(lang) < 0) return;
+    try { localStorage.setItem("theknack_lang", lang); } catch (err) {}
+  }, true);
+
+  /* ------------------------------------------------------------ language menu */
+  all("details.lang").forEach(function (m) {
+    var top = m.querySelector("summary");
+    d.addEventListener("click", function (e) { if (m.open && !m.contains(e.target)) m.open = false; });
+    m.addEventListener("focusout", function (e) { if (m.open && e.relatedTarget && !m.contains(e.relatedTarget)) m.open = false; });
+    m.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && m.open) { m.open = false; top.focus(); return; }
+      var step = { ArrowDown: 1, ArrowUp: -1 }[e.key];
+      if (!step) return;
+      e.preventDefault(); m.open = true;
+      var a = all("a", m), i = a.indexOf(d.activeElement);
+      a[i < 0 ? (step > 0 ? 0 : a.length - 1) : (i + step + a.length) % a.length].focus();
+    });
+  });
 
   /* ------------------------------------------------------------ the finder (home page) */
   var ask = d.getElementById("ask");
@@ -36,8 +66,13 @@
       }
       return { s: out, map: map };
     }
+    /* Japanese has no spaces: a query matches anywhere in the text, so every position starts a "word". */
     function words(text) {
       var f = fold(text), out = [], re = /[\p{L}\p{N}]+/gu, m;
+      if (cjk) {
+        for (var i = 0; i < f.s.length; i++) out.push({ w: f.s.slice(i), at: i });
+        return { f: f, words: out };
+      }
       while ((m = re.exec(f.s))) {
         out.push({ w: m[0], at: m.index });
         /* "WrenchLog" is also "Wrench" and "Log". */
@@ -63,7 +98,13 @@
     /* How many characters of word w the question word q matches (0: none). The start of a word counts from 3 letters. */
     function hit(q, w) {
       if (q === w) return w.length;
+      if (cjk) return w.lastIndexOf(q, 0) === 0 ? q.length : 0;
       if (q.length > 2 && w.lastIndexOf(q, 0) === 0) return q.length;
+      if (L) {
+        /* Other languages inflect at the end of the word: a long shared beginning counts. */
+        var c = 0; while (c < q.length && c < w.length && q[c] === w[c]) c++;
+        return c > 3 && c >= q.length - 2 && c >= w.length - 3 ? c : 0;
+      }
       var a = stems(q), b = stems(w);
       return a.some(function (s) { return b.indexOf(s) !== -1; }) ? w.length : 0;
     }
@@ -116,8 +157,8 @@
     }
     function apply() {
       var raw = input.value.trim(), seen = {};
-      var typed = fold(raw).s.split(/[^\p{L}\p{N}]+/u).filter(function (q) { return q.length > 1 && !seen[q] && (seen[q] = 1); });
-      var qs = typed.filter(function (q) { return !FILLER[q]; });
+      var typed = fold(raw).s.split(/[^\p{L}\p{N}]+/u).filter(function (q) { return (q.length > 1 || cjk && q) && !seen[q] && (seen[q] = 1); });
+      var qs = typed.filter(function (q) { return L || !FILLER[q]; });
       var active = qs.length > 0 || group !== "all";
       var pool = items.filter(function (it) { return group === "all" || it.group === group; });
       var shown = pool;
@@ -137,11 +178,13 @@
       panel.hidden = !active;
       list.hidden = !shown.length;
       none.hidden = shown.length > 0;
-      var n = shown.length, where = group === "all" ? "" : " in " + label();
-      if (!active) status.textContent = "Search all apps, games and web tools by task, hobby or name.";
-      else if (qs.length) status.textContent = (n === 1 ? "1 result" : n + " results") + " for \u201c" + raw + "\u201d" + where;
-      else status.textContent = group === "web" ? n + " web tools and products" : n + " apps" + where;
-      if (!n) none.querySelector("h3").textContent = "Nothing matches \u201c" + raw + "\u201d" + where;
+      var n = shown.length, v = { n: n, q: raw, g: label() }, some = group !== "all";
+      if (!active) status.textContent = say("idle", "Search all apps, games and web tools by task, hobby or name.", v);
+      else if (qs.length) status.textContent = n === 1
+        ? say(some ? "oneIn" : "one", "1 result for \u201c{q}\u201d" + (some ? " in {g}" : ""), v)
+        : say(some ? "manyIn" : "many", "{n} results for \u201c{q}\u201d" + (some ? " in {g}" : ""), v);
+      else status.textContent = group === "web" ? say("web", "{n} web tools and products", v) : say("apps", "{n} apps in {g}", v);
+      if (!n) none.querySelector("h3").textContent = say(some ? "noneIn" : "none", "Nothing matches \u201c{q}\u201d" + (some ? " in {g}" : ""), v);
       pills.forEach(function (p) { p.setAttribute("aria-pressed", String(p.getAttribute("data-f") === group)); });
       clear.hidden = !input.value;
     }
