@@ -638,6 +638,46 @@ WrenchLog is a car maintenance log for iPhone and iPad with a VIN decoder and sa
 - Legal and support: privacy policy: https://theknackapps.com/wrenchlog/privacy/; support: https://theknackapps.com/wrenchlog/support/; terms: https://theknackapps.com/wrenchlog/terms/
 - Localized pages: es https://theknackapps.com/es/wrenchlog/, de https://theknackapps.com/de/wrenchlog/, fr https://theknackapps.com/fr/wrenchlog/, ja https://theknackapps.com/ja/wrenchlog/, pt https://theknackapps.com/pt/wrenchlog/, tr https://theknackapps.com/tr/wrenchlog/, zh https://theknackapps.com/zh/wrenchlog/, ar https://theknackapps.com/ar/wrenchlog/, ru https://theknackapps.com/ru/wrenchlog/, ko https://theknackapps.com/ko/wrenchlog/, it https://theknackapps.com/it/wrenchlog/, id https://theknackapps.com/id/wrenchlog/, nl https://theknackapps.com/nl/wrenchlog/, pl https://theknackapps.com/pl/wrenchlog/
 
+#### TV Valet: Universal Remote
+
+TV Valet turns your iPhone or iPad into a universal remote for LG webOS, Samsung Tizen, Google TV, Android TV and Philips TVs. It finds your TV on your own Wi-Fi and talks to it directly over the local network, with no cloud relay in between. The v2 overhaul dresses every screen in obsidian and machined titanium with amber light, adds a brushed silver Light mode, and brings the remote to your Home Screen, Lock Screen, widgets, Shortcuts and Siri.
+
+- Page: https://theknackapps.com/tv-valet/
+- Category on theknackapps.com: Everyday tools
+- App Store: https://apps.apple.com/app/id6843641898
+- Platforms: iPhone and iPad
+- Requires: iOS 26.0 or later; iPadOS 26.0 or later on iPad
+- Supported TVs: LG webOS, Samsung Tizen, Google TV / Android TV, Philips JointSpace / Titan, plus a built-in Demo TV
+- Connection: Local Wi-Fi network only, discovered with Bonjour. No cloud relay.
+- Current version: 1.0
+- Price: Free to download. TV Valet Pro: $4.99 per month or $39.99 per year, auto-renewing subscriptions. No Lifetime purchase.
+- Data collected: None. No telemetry, no analytics, no ads, no accounts and no third-party tracking.
+- Legal and support: privacy policy: https://theknackapps.com/tv-valet/privacy-policy.html; support: https://theknackapps.com/tv-valet/support.html; terms: https://theknackapps.com/tv-valet/terms-of-use.html
+- Localized pages: es https://theknackapps.com/es/tv-valet/, de https://theknackapps.com/de/tv-valet/, fr https://theknackapps.com/fr/tv-valet/, ja https://theknackapps.com/ja/tv-valet/, pt https://theknackapps.com/pt/tv-valet/, tr https://theknackapps.com/tr/tv-valet/, zh https://theknackapps.com/zh/tv-valet/, ar https://theknackapps.com/ar/tv-valet/, ru https://theknackapps.com/ru/tv-valet/, ko https://theknackapps.com/ko/tv-valet/, it https://theknackapps.com/it/tv-valet/, id https://theknackapps.com/id/tv-valet/, nl https://theknackapps.com/nl/tv-valet/, pl https://theknackapps.com/pl/tv-valet/
+
+Features:
+
+- What's new in v2: A new Obsidian & Titanium look, matched to the new app icon: a machined dial for the directional pad, with an amber active state, and keys, cards and rows as plates of the same material. Dark mode by default, with a brushed silver Light mode; choose Auto, Light or Dark in Settings. Home Screen and Lock Screen widgets, a Lock Screen remote, and Shortcuts and Siri intents for power, volume, mute, keys and apps. More dependable connections: a TV that gets a new address from the router is found again, presses are no longer lost in dead connections, and a dropped connection is noticed and reconnected. Clearer pairing and wake-up: a Samsung that wakes up is no longer shown as asleep, a TV that forgot the phone asks to be paired again, and Wake is offered only where it can work. The yearly plan is shown first, marked “Best value” with the saving worked out from the App Store’s own prices. No ads, no account, no tracking: control stays on your local network.
+
+Questions and answers:
+
+- Q: Which TVs does TV Valet work with?
+  A: LG webOS, Samsung Tizen, Google TV / Android TV and Philips JointSpace / Titan TVs. A built-in Demo TV lets you try the remote without a real television.
+- Q: How much does TV Valet Pro cost?
+  A: TV Valet Pro costs $4.99 per month or $39.99 per year. Both are auto-renewing subscriptions through the App Store, which shows the price in your local currency before you confirm.
+- Q: Is there a Lifetime purchase?
+  A: No. TV Valet Pro is offered only as a monthly or annual subscription.
+- Q: What is free, and what needs Pro?
+  A: Finding, adding and pairing TVs is free for everyone. Using the remote, including the widgets, the Lock Screen remote, Shortcuts and Siri, needs TV Valet Pro.
+- Q: Does TV Valet need the internet or a cloud account?
+  A: No. TV Valet controls your TV directly over your local Wi-Fi network, with no cloud relay and no account. Your iPhone or iPad and the TV only need to be on the same Wi-Fi.
+- Q: Is my data private?
+  A: Yes. TV Valet has zero telemetry, zero analytics, zero ads, zero accounts and zero third-party tracking. Nothing about your TVs or your presses leaves your local network.
+- Q: Can I use TV Valet in Light mode?
+  A: Yes. TV Valet opens in Dark mode by default; choose Auto, Light or Dark in Settings. Light mode is brushed silver.
+- Q: How do I cancel my subscription?
+  A: Open Settings on your iPhone or iPad, tap your name, then Subscriptions, and choose TV Valet. You can also use Manage subscription in the TV Valet settings.
+
 ### Family & pets
 
 #### Dayrow: Visual Schedule
@@ -1035,6 +1075,7 @@ English (en) is at the root. Other prefixes: /es/, /de/, /fr/, /ja/, /pt/, /tr/,
 - Shrinkora: Video Compressor: en https://theknackapps.com/shrinkora/ | es https://theknackapps.com/es/shrinkora/ | de https://theknackapps.com/de/shrinkora/ | fr https://theknackapps.com/fr/shrinkora/ | ja https://theknackapps.com/ja/shrinkora/ | pt https://theknackapps.com/pt/shrinkora/ | tr https://theknackapps.com/tr/shrinkora/ | zh https://theknackapps.com/zh/shrinkora/ | ar https://theknackapps.com/ar/shrinkora/ | ru https://theknackapps.com/ru/shrinkora/ | ko https://theknackapps.com/ko/shrinkora/ | it https://theknackapps.com/it/shrinkora/ | id https://theknackapps.com/id/shrinkora/ | nl https://theknackapps.com/nl/shrinkora/ | pl https://theknackapps.com/pl/shrinkora/
 - Tidora: Clean Photos by Month: en https://theknackapps.com/tidora/ | es https://theknackapps.com/es/tidora/ | de https://theknackapps.com/de/tidora/ | fr https://theknackapps.com/fr/tidora/ | ja https://theknackapps.com/ja/tidora/ | pt https://theknackapps.com/pt/tidora/ | tr https://theknackapps.com/tr/tidora/ | zh https://theknackapps.com/zh/tidora/ | ar https://theknackapps.com/ar/tidora/ | ru https://theknackapps.com/ru/tidora/ | ko https://theknackapps.com/ko/tidora/ | it https://theknackapps.com/it/tidora/ | id https://theknackapps.com/id/tidora/ | nl https://theknackapps.com/nl/tidora/ | pl https://theknackapps.com/pl/tidora/
 - WrenchLog: Car Maintenance Log: en https://theknackapps.com/wrenchlog/ | es https://theknackapps.com/es/wrenchlog/ | de https://theknackapps.com/de/wrenchlog/ | fr https://theknackapps.com/fr/wrenchlog/ | ja https://theknackapps.com/ja/wrenchlog/ | pt https://theknackapps.com/pt/wrenchlog/ | tr https://theknackapps.com/tr/wrenchlog/ | zh https://theknackapps.com/zh/wrenchlog/ | ar https://theknackapps.com/ar/wrenchlog/ | ru https://theknackapps.com/ru/wrenchlog/ | ko https://theknackapps.com/ko/wrenchlog/ | it https://theknackapps.com/it/wrenchlog/ | id https://theknackapps.com/id/wrenchlog/ | nl https://theknackapps.com/nl/wrenchlog/ | pl https://theknackapps.com/pl/wrenchlog/
+- TV Valet: Universal Remote: en https://theknackapps.com/tv-valet/ | es https://theknackapps.com/es/tv-valet/ | de https://theknackapps.com/de/tv-valet/ | fr https://theknackapps.com/fr/tv-valet/ | ja https://theknackapps.com/ja/tv-valet/ | pt https://theknackapps.com/pt/tv-valet/ | tr https://theknackapps.com/tr/tv-valet/ | zh https://theknackapps.com/zh/tv-valet/ | ar https://theknackapps.com/ar/tv-valet/ | ru https://theknackapps.com/ru/tv-valet/ | ko https://theknackapps.com/ko/tv-valet/ | it https://theknackapps.com/it/tv-valet/ | id https://theknackapps.com/id/tv-valet/ | nl https://theknackapps.com/nl/tv-valet/ | pl https://theknackapps.com/pl/tv-valet/
 - Dayrow: Visual Schedule: en https://theknackapps.com/dayrow/ | es https://theknackapps.com/es/dayrow/ | de https://theknackapps.com/de/dayrow/ | fr https://theknackapps.com/fr/dayrow/ | ja https://theknackapps.com/ja/dayrow/ | pt https://theknackapps.com/pt/dayrow/ | tr https://theknackapps.com/tr/dayrow/ | zh https://theknackapps.com/zh/dayrow/ | ar https://theknackapps.com/ar/dayrow/ | ru https://theknackapps.com/ru/dayrow/ | ko https://theknackapps.com/ko/dayrow/ | it https://theknackapps.com/it/dayrow/ | id https://theknackapps.com/id/dayrow/ | nl https://theknackapps.com/nl/dayrow/ | pl https://theknackapps.com/pl/dayrow/
 - Vettie: Pet Vaccine Reminder: en https://theknackapps.com/vettie/ | es https://theknackapps.com/es/vettie/ | de https://theknackapps.com/de/vettie/ | fr https://theknackapps.com/fr/vettie/ | ja https://theknackapps.com/ja/vettie/ | pt https://theknackapps.com/pt/vettie/ | tr https://theknackapps.com/tr/vettie/ | zh https://theknackapps.com/zh/vettie/ | ar https://theknackapps.com/ar/vettie/ | ru https://theknackapps.com/ru/vettie/ | ko https://theknackapps.com/ko/vettie/ | it https://theknackapps.com/it/vettie/ | id https://theknackapps.com/id/vettie/ | nl https://theknackapps.com/nl/vettie/ | pl https://theknackapps.com/pl/vettie/
 - Citora: City Travel Log: en https://theknackapps.com/citora/ | es https://theknackapps.com/es/citora/ | de https://theknackapps.com/de/citora/ | fr https://theknackapps.com/fr/citora/ | ja https://theknackapps.com/ja/citora/ | pt https://theknackapps.com/pt/citora/ | tr https://theknackapps.com/tr/citora/ | zh https://theknackapps.com/zh/citora/ | ar https://theknackapps.com/ar/citora/ | ru https://theknackapps.com/ru/citora/ | ko https://theknackapps.com/ko/citora/ | it https://theknackapps.com/it/citora/ | id https://theknackapps.com/id/citora/ | nl https://theknackapps.com/nl/citora/ | pl https://theknackapps.com/pl/citora/

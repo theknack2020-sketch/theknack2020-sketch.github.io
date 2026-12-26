@@ -14,7 +14,7 @@ TheKnack (theknackapps.com) publishes small, focused apps for iPhone and iPad, f
 - [FanWake: Flash & Light Alarm](https://theknackapps.com/fanwake/): An alarm clock whose screen flashes between two colors you pick, with an optional flashlight. App Store: https://apps.apple.com/app/id6760596100
 - [Caliper: Level, Ruler & Angle](https://theknackapps.com/caliper/): A spirit level, Vernier caliper and ruler, Touch Protractor and sound meter, rebuilt in titanium and amber glass. Caliper Pro: $4.99/month or $39.99/year, 7-day free trial. App Store: https://apps.apple.com/app/id6794116622
 
-## All 32 iOS apps by category
+## All 33 iOS apps by category
 
 ### Faith & reading
 
@@ -53,6 +53,7 @@ TheKnack (theknackapps.com) publishes small, focused apps for iPhone and iPad, f
 - [Shrinkora: Video Compressor](https://theknackapps.com/shrinkora/): Compresses a video on your iPhone so it fits the size limit of where you are sending it.
 - [Tidora: Clean Photos by Month](https://theknackapps.com/tidora/): Clears the camera roll one month at a time: swipe to keep or delete, then confirm.
 - [WrenchLog: Car Maintenance Log](https://theknackapps.com/wrenchlog/): A car maintenance log with a VIN decoder and safety recall checks against the NHTSA database.
+- [TV Valet: Universal Remote](https://theknackapps.com/tv-valet/): A universal remote for LG, Samsung, Google TV, Android TV and Philips TVs over your own Wi-Fi, in obsidian and machined titanium. TV Valet Pro: $4.99/month or $39.99/year. App Store: https://apps.apple.com/app/id6843641898
 
 ### Family & pets
 

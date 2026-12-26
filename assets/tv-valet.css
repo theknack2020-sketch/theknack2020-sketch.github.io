@@ -1,0 +1,31 @@
+/* TV Valet product page: obsidian & machined titanium with amber light */
+.tv-v2 { --amber: #f0a24a; --amber-soft: rgba(240, 162, 74, .14); --amber-line: rgba(240, 162, 74, .38); }
+.tv-v2 .app-icon { box-shadow: 0 0 0 1px rgba(255, 255, 255, .14), 0 24px 48px -18px rgba(0, 0, 0, .85), 0 0 60px -18px rgba(240, 162, 74, .45); }
+.tv-v2 .cal-badge { display: inline-flex; align-items: center; gap: .45rem; padding: .2rem .7rem; border-radius: 999px; border: 1px solid var(--amber-line); background: var(--amber-soft); color: #f6bd7a !important; font-weight: 600; font-size: .875rem; letter-spacing: .01em; }
+.tv-v2 .cal-badge::before { content: ""; inline-size: .45rem; block-size: .45rem; border-radius: 50%; background: var(--amber); box-shadow: 0 0 10px 2px rgba(240, 162, 74, .7); }
+.tv-chips { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; margin: 1.25rem 0 0; padding: 0; }
+.tv-chips li { padding: .32rem .8rem; border-radius: 999px; border: 1px solid var(--line2); background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.015)); color: var(--ink2); font-size: .9rem; font-weight: 520; letter-spacing: .005em; }
+.tv-chips li:last-child { border-color: var(--amber-line); color: #f6bd7a; }
+.tv-design { display: grid; gap: clamp(1rem, 2.5vw, 1.75rem); margin-block-start: 1.25rem; }
+.tv-design figure { margin: 0; }
+.tv-design img { inline-size: 100%; block-size: auto; border-radius: 1.25rem; border: 1px solid var(--line2); box-shadow: 0 30px 70px -40px #000; }
+.tv-design figcaption { margin-block-start: .6rem; color: var(--ink3); font-size: .9375rem; }
+.tv-platforms { display: grid; gap: .9rem; grid-template-columns: minmax(0, 1fr); margin-block: 1.25rem 1rem; }
+@media (min-width: 40rem) { .tv-platforms { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 68rem) { .tv-platforms { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.tv-platform { position: relative; display: flex; flex-direction: column; gap: .3rem; padding: 1.1rem 1.15rem 1.1rem 1.3rem; border-radius: 1.1rem; border: 1px solid var(--line2); background: linear-gradient(180deg, #1b1e25, #121419); overflow: hidden; }
+.tv-platform::before { content: ""; position: absolute; inset-block: 0; inset-inline-start: 0; inline-size: 3px; background: linear-gradient(180deg, #f7b463, #b8702a); opacity: .85; }
+.tv-platform b { font-weight: 640; color: var(--ink); letter-spacing: -.005em; }
+.tv-platform span { color: var(--ink3); font-size: .9375rem; line-height: 1.45; }
+.tv-v2 .cal-plans { display: grid; gap: 1.25rem; grid-template-columns: minmax(0, 1fr); margin-block: 1.5rem 1.25rem; }
+@media (min-width: 40rem) { .tv-v2 .cal-plans { grid-template-columns: repeat(2, minmax(0, 22rem)); } }
+.tv-v2 .cal-plan { position: relative; padding: 1.6rem 1.5rem 1.5rem; border-radius: 1.35rem; border: 1px solid var(--line2); background: linear-gradient(180deg, #1b1e25, #121419); }
+.tv-v2 .cal-plan.best { border-color: var(--amber-line); background: linear-gradient(180deg, rgba(240, 162, 74, .10), #121419 62%); box-shadow: 0 30px 70px -42px rgba(240, 162, 74, .55); }
+.tv-v2 .cal-plan .tag { position: absolute; top: -.8rem; inset-inline-end: 1.25rem; padding: .18rem .7rem; border-radius: 999px; background: linear-gradient(180deg, #f7b463, #e08a2e); color: #1a1006; font-size: .8rem; font-weight: 700; letter-spacing: .02em; }
+.tv-v2 .cal-plan h3 { margin: 0 0 .7rem; font-size: 1rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink2); }
+.tv-v2 .cal-price { display: flex; align-items: baseline; gap: .5rem; margin: 0 0 .9rem; }
+.tv-v2 .cal-price b { font-size: clamp(2.25rem, 1.8rem + 1.6vw, 2.9rem); letter-spacing: -.04em; font-weight: 680; line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums; }
+.tv-v2 .cal-price span { color: var(--ink3); font-size: .95rem; }
+.tv-v2 .cal-trial { display: inline-block; margin: 0; padding: .2rem .65rem; border-radius: 999px; border: 1px solid var(--line2); color: var(--ink2); font-size: .875rem; }
+.tv-v2 .cal-plan.best .cal-trial { border-color: var(--amber-line); color: #f6bd7a; }
+.tv-v2 .sect .note { color: var(--ink3); font-size: .95rem; }
