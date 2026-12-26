@@ -69,3 +69,7 @@
   [data-calc] .room-body, [data-calc] .recipe-sect { padding: 0; }
   [data-calc] .recipe-card { border: 0; padding: 0; color: #000; }
 }
+
+/* Arabic: the select arrow sits on the left, and numbers in inputs stay left-to-right */
+[dir="rtl"] .calc select { background-position: left .875rem center; }
+[dir="rtl"] .calc input[type="range"] { direction: rtl; }

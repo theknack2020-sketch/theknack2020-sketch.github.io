@@ -14,7 +14,7 @@
   }
 
   /* English is inline; localized pages load /assets/i18n/site-<lang>.js first. */
-  var L = window.TK_I18N && window.TK_I18N.idle ? window.TK_I18N : null, cjk = !!L && L.lang === "ja";
+  var L = window.TK_I18N && window.TK_I18N.idle ? window.TK_I18N : null, cjk = !!L && (L.lang === "ja" || L.lang === "zh");
   function say(key, en, v) {
     return (L ? L[key] : en).replace(/\{(\w)\}/g, function (m, k) { return v[k]; });
   }
@@ -24,7 +24,7 @@
     var a = e.target && e.target.closest ? e.target.closest("details.lang a[hreflang]") : null;
     if (!a) return;
     var lang = (a.getAttribute("hreflang") || "").toLowerCase().split("-")[0];
-    if (["en", "es", "de", "fr", "ja", "pt", "tr"].indexOf(lang) < 0) return;
+    if (["en", "es", "de", "fr", "ja", "pt", "tr", "zh", "ar", "ru", "ko", "it", "id", "nl", "pl"].indexOf(lang) < 0) return;
     try { localStorage.setItem("theknack_lang", lang); } catch (err) {}
   }, true);
 
@@ -239,7 +239,7 @@
     var b = [["prev", -1, "left"], ["next", 1, "right"]].map(function (p) {
       var el = make("button", { type: "button", "aria-label": strip.getAttribute("data-" + p[0]) || p[0] });
       el.appendChild(make("span", { "class": "chev " + p[2], "aria-hidden": "true" }));
-      el.addEventListener("click", function () { strip.scrollBy({ left: p[1] * strip.clientWidth * .8, behavior: motion() }); });
+      el.addEventListener("click", function () { strip.scrollBy({ left: p[1] * strip.clientWidth * .8 * (getComputedStyle(strip).direction === 'rtl' ? -1 : 1), behavior: motion() }); });
       nav.appendChild(el);
       return el;
     });
@@ -247,8 +247,9 @@
       var max = strip.scrollWidth - strip.clientWidth, fits = max < 9;
       if (fits) strip.removeAttribute("tabindex"); else strip.setAttribute("tabindex", "0");
       nav.hidden = fits;
-      b[0].disabled = strip.scrollLeft <= 2;
-      b[1].disabled = strip.scrollLeft >= max - 2;
+      var at = Math.abs(strip.scrollLeft); /* right-to-left pages count scrollLeft down from 0 */
+      b[0].disabled = at <= 2;
+      b[1].disabled = at >= max - 2;
     }
     if (head) head.appendChild(nav);
     strip.addEventListener("scroll", state, { passive: true });

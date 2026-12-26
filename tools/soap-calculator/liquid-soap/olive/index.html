@@ -14,6 +14,14 @@
 <link rel="alternate" hreflang="ja" href="https://theknackapps.com/ja/tools/soap-calculator/liquid-soap/olive/">
 <link rel="alternate" hreflang="pt" href="https://theknackapps.com/pt/tools/soap-calculator/liquid-soap/olive/">
 <link rel="alternate" hreflang="tr" href="https://theknackapps.com/tr/tools/soap-calculator/liquid-soap/olive/">
+<link rel="alternate" hreflang="zh" href="https://theknackapps.com/zh/tools/soap-calculator/liquid-soap/olive/">
+<link rel="alternate" hreflang="ar" href="https://theknackapps.com/ar/tools/soap-calculator/liquid-soap/olive/">
+<link rel="alternate" hreflang="ru" href="https://theknackapps.com/ru/tools/soap-calculator/liquid-soap/olive/">
+<link rel="alternate" hreflang="ko" href="https://theknackapps.com/ko/tools/soap-calculator/liquid-soap/olive/">
+<link rel="alternate" hreflang="it" href="https://theknackapps.com/it/tools/soap-calculator/liquid-soap/olive/">
+<link rel="alternate" hreflang="id" href="https://theknackapps.com/id/tools/soap-calculator/liquid-soap/olive/">
+<link rel="alternate" hreflang="nl" href="https://theknackapps.com/nl/tools/soap-calculator/liquid-soap/olive/">
+<link rel="alternate" hreflang="pl" href="https://theknackapps.com/pl/tools/soap-calculator/liquid-soap/olive/">
 <link rel="alternate" hreflang="x-default" href="https://theknackapps.com/tools/soap-calculator/liquid-soap/olive/">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0a0a0b">
@@ -26,6 +34,14 @@
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="pt_PT">
 <meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
 <meta property="og:title" content="Olive Oil Liquid Soap Calculator (KOH) | TheKnack">
 <meta property="og:description" content="KOH calculator for Olive Oil liquid soap: SAP 0.1894 (pure), 0.2104 at 90%, solved 500 g and 1 lb batches.">
 <meta property="og:url" content="https://theknackapps.com/tools/soap-calculator/liquid-soap/olive/">
@@ -131,20 +147,23 @@
 <script id="tk-lang">(function(){try{
 var q=location.search;if(/[?&]noredirect=1(&|$)/.test(q))return;
 var ua=navigator.userAgent||"";if(/Googlebot|Bingbot|Slurp|DuckDuckBot|Baiduspider|Yandex|Applebot|facebookexternalhit|Twitterbot|LinkedInBot|GPTBot|ClaudeBot|PerplexityBot/i.test(ua))return;
-var S=["es","de","fr","ja","pt","tr"],want=null,saved=null;
+var S=["es","de","fr","ja","pt","tr","zh","ar","ru","ko","it","id","nl","pl"],want=null,saved=null;
 try{saved=localStorage.getItem("theknack_lang")}catch(e){}
 if(saved&&(saved==="en"||S.indexOf(saved)>-1)){want=saved}
 else{var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];
-for(var i=0;i<L.length;i++){var p=String(L[i]||"").toLowerCase().split("-")[0];if(p==="en")break;if(S.indexOf(p)>-1){want=p;break}}}
+for(var i=0;i<L.length;i++){var t=String(L[i]||"").toLowerCase().replace(/_/g,"-").split("-"),p=t[0];
+if(p==="in")p="id";if(p==="nb"||p==="nn")p="no";
+if(p==="zh"&&(t.indexOf("hant")>-1||t.indexOf("tw")>-1||t.indexOf("hk")>-1||t.indexOf("mo")>-1))p="zh-hant";
+if(p==="en")break;if(S.indexOf(p)>-1){want=p;break}}}
 if(!want||want==="en")return;
-var a=document.querySelector('link[rel="alternate"][hreflang="'+want+'"]');if(!a)return;
+var a=document.querySelector('link[rel="alternate"][hreflang="'+want+'"]')||document.querySelector('link[rel="alternate"][hreflang^="'+want+'-"]');if(!a)return;
 var u=new URL(a.getAttribute("href"),location.href);if(u.pathname===location.pathname)return;
 location.replace(u.pathname+q+location.hash);
 }catch(e){}})();</script>
 </head>
 <body class="room short" data-calc>
 <a class="skip" href="#main">Skip to content</a>
-<header class="bar"><div class="wrap bar-in"><a class="wordmark" href="/" aria-label="TheKnack, home"><svg viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4v28M27 4 9.500 19.500 27 32"/></svg><span>TheKnack</span></a><nav aria-label="Site"><ul><li><a href="/#apps">Apps</a></li><li><a href="/tools/" aria-current="true">Tools</a></li><li><a href="/#studio">Studio</a></li><li><a href="/about/">About</a></li></ul></nav><details class="lang"><summary aria-label="Language: English"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="7.25"/><path d="M2.750 10h14.500M10 2.750c2.100 2 3.100 4.400 3.100 7.250S12.100 15.250 10 17.250C7.900 15.250 6.900 12.850 6.900 10S7.900 4.750 10 2.750Z"/></svg><span aria-hidden="true">EN</span></summary><ul aria-label="Language"><li><a href="/tools/soap-calculator/liquid-soap/olive/" lang="en" hreflang="en" aria-current="true"><span>English</span><small aria-hidden="true">EN</small></a></li><li><a href="/es/tools/soap-calculator/liquid-soap/olive/" lang="es" hreflang="es"><span>Español</span><small aria-hidden="true">ES</small></a></li><li><a href="/de/tools/soap-calculator/liquid-soap/olive/" lang="de" hreflang="de"><span>Deutsch</span><small aria-hidden="true">DE</small></a></li><li><a href="/fr/tools/soap-calculator/liquid-soap/olive/" lang="fr" hreflang="fr"><span>Français</span><small aria-hidden="true">FR</small></a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/olive/" lang="ja" hreflang="ja"><span>日本語</span><small aria-hidden="true">JA</small></a></li><li><a href="/pt/tools/soap-calculator/liquid-soap/olive/" lang="pt-PT" hreflang="pt-PT"><span>Português</span><small aria-hidden="true">PT</small></a></li><li><a href="/tr/tools/soap-calculator/liquid-soap/olive/" lang="tr" hreflang="tr"><span>Türkçe</span><small aria-hidden="true">TR</small></a></li></ul></details></div></header>
+<header class="bar"><div class="wrap bar-in"><a class="wordmark" href="/" aria-label="TheKnack, home"><svg viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4v28M27 4 9.500 19.500 27 32"/></svg><span>TheKnack</span></a><nav aria-label="Site"><ul><li><a href="/#apps">Apps</a></li><li><a href="/tools/" aria-current="true">Tools</a></li><li><a href="/#studio">Studio</a></li><li><a href="/about/">About</a></li></ul></nav><details class="lang"><summary aria-label="Language: English"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="7.25"/><path d="M2.750 10h14.500M10 2.750c2.100 2 3.100 4.400 3.100 7.250S12.100 15.250 10 17.250C7.900 15.250 6.900 12.850 6.900 10S7.900 4.750 10 2.750Z"/></svg><span aria-hidden="true">EN</span></summary><ul aria-label="Language"><li><a href="/tools/soap-calculator/liquid-soap/olive/" lang="en" hreflang="en" aria-current="true"><span>English</span><small aria-hidden="true">EN</small></a></li><li><a href="/es/tools/soap-calculator/liquid-soap/olive/" lang="es" hreflang="es"><span>Español</span><small aria-hidden="true">ES</small></a></li><li><a href="/de/tools/soap-calculator/liquid-soap/olive/" lang="de" hreflang="de"><span>Deutsch</span><small aria-hidden="true">DE</small></a></li><li><a href="/fr/tools/soap-calculator/liquid-soap/olive/" lang="fr" hreflang="fr"><span>Français</span><small aria-hidden="true">FR</small></a></li><li><a href="/ja/tools/soap-calculator/liquid-soap/olive/" lang="ja" hreflang="ja"><span>日本語</span><small aria-hidden="true">JA</small></a></li><li><a href="/pt/tools/soap-calculator/liquid-soap/olive/" lang="pt-PT" hreflang="pt"><span>Português</span><small aria-hidden="true">PT</small></a></li><li><a href="/tr/tools/soap-calculator/liquid-soap/olive/" lang="tr" hreflang="tr"><span>Türkçe</span><small aria-hidden="true">TR</small></a></li><li><a href="/zh/tools/soap-calculator/liquid-soap/olive/" lang="zh-Hans" hreflang="zh"><span>简体中文</span><small aria-hidden="true">ZH</small></a></li><li><a href="/ar/tools/soap-calculator/liquid-soap/olive/" lang="ar" hreflang="ar"><span>العربية</span><small aria-hidden="true">AR</small></a></li><li><a href="/ru/tools/soap-calculator/liquid-soap/olive/" lang="ru" hreflang="ru"><span>Русский</span><small aria-hidden="true">RU</small></a></li><li><a href="/ko/tools/soap-calculator/liquid-soap/olive/" lang="ko" hreflang="ko"><span>한국어</span><small aria-hidden="true">KO</small></a></li><li><a href="/it/tools/soap-calculator/liquid-soap/olive/" lang="it" hreflang="it"><span>Italiano</span><small aria-hidden="true">IT</small></a></li><li><a href="/id/tools/soap-calculator/liquid-soap/olive/" lang="id" hreflang="id"><span>Bahasa Indonesia</span><small aria-hidden="true">ID</small></a></li><li><a href="/nl/tools/soap-calculator/liquid-soap/olive/" lang="nl" hreflang="nl"><span>Nederlands</span><small aria-hidden="true">NL</small></a></li><li><a href="/pl/tools/soap-calculator/liquid-soap/olive/" lang="pl" hreflang="pl"><span>Polski</span><small aria-hidden="true">PL</small></a></li></ul></details></div></header>
 <main id="main">
 <header class="door"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">TheKnack</a></li><li><a href="/tools/">Tools</a></li><li><a href="/tools/soap-calculator/">Soap Calculator</a></li><li aria-current="page">Olive Oil liquid soap</li></ol></nav><h1 style="--lw:10">Olive Oil Liquid Soap Calculator</h1><p class="lede">Olive oil paste gives a mild, golden liquid soap with low, creamy foam.</p><p class="cta"><a class="btn" href="#calculator"><span>Calculate KOH</span></a><a class="btn" href="#solved"><span>See solved batches</span></a></p></header><div class="room-body"><div class="room-main"><section class="sect" aria-labelledby="facts-h" id="facts"><h2 id="facts-h">KOH SAP values</h2><table class="facts"><caption class="vh">Olive Oil KOH values</caption><tbody><tr><th scope="row">KOH, 100% pure</th><td>0.1894 g per g of oil</td></tr><tr><th scope="row">KOH, 90% pure</th><td>0.2104 g per g of oil</td></tr><tr><th scope="row">NaOH (for reference)</th><td>0.135 g per g of oil</td></tr><tr><th scope="row">Preset</th><td>90% KOH, 2% superfat, water 3:1 to lye</td></tr></tbody></table></section><section class="sect" aria-labelledby="using-h" id="using"><h2 id="using-h">Making Olive Oil liquid soap</h2><p>Cook or rest the paste fully; olive can be slow to reach trace, so stick-blend in short bursts.</p><p>Liquid soap is usually kept at 0 to 3% superfat, because spare oil can cloud or separate after dilution. Weigh KOH flakes quickly; they absorb moisture.</p></section><section class="sect" aria-labelledby="calculator-h" id="calculator"><h2 id="calculator-h">Olive Oil KOH calculator</h2><noscript><p class="msg">The interactive calculator needs JavaScript. The reference tables on this page work without it.</p></noscript>
 <script type="application/json" id="soap-preset">{"total":500,"unit":"g","lye":"KOH","purity":90,"superfat":2,"waterMode":"ratio","waterValue":3,"frag":0,"rows":[{"oil":"olive","pct":100}]}</script>

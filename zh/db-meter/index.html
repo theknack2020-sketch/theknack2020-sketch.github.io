@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>dB Meter 分贝仪：用 iPhone 测噪音</title>
+<meta name="description" content="适用于 iPhone 和 iPad 的声级计：分贝及最小值、LEQ 和最大值，锁屏测量，以及每日 NIOSH 噪声剂量。">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://theknackapps.com/zh/db-meter/">
+<link rel="alternate" hreflang="en" href="https://theknackapps.com/db-meter/">
+<link rel="alternate" hreflang="es" href="https://theknackapps.com/es/db-meter/">
+<link rel="alternate" hreflang="de" href="https://theknackapps.com/de/db-meter/">
+<link rel="alternate" hreflang="fr" href="https://theknackapps.com/fr/db-meter/">
+<link rel="alternate" hreflang="ja" href="https://theknackapps.com/ja/db-meter/">
+<link rel="alternate" hreflang="pt" href="https://theknackapps.com/pt/db-meter/">
+<link rel="alternate" hreflang="tr" href="https://theknackapps.com/tr/db-meter/">
+<link rel="alternate" hreflang="zh" href="https://theknackapps.com/zh/db-meter/">
+<link rel="alternate" hreflang="ar" href="https://theknackapps.com/ar/db-meter/">
+<link rel="alternate" hreflang="ru" href="https://theknackapps.com/ru/db-meter/">
+<link rel="alternate" hreflang="ko" href="https://theknackapps.com/ko/db-meter/">
+<link rel="alternate" hreflang="it" href="https://theknackapps.com/it/db-meter/">
+<link rel="alternate" hreflang="id" href="https://theknackapps.com/id/db-meter/">
+<link rel="alternate" hreflang="nl" href="https://theknackapps.com/nl/db-meter/">
+<link rel="alternate" hreflang="pl" href="https://theknackapps.com/pl/db-meter/">
+<link rel="alternate" hreflang="x-default" href="https://theknackapps.com/db-meter/">
+<meta name="apple-itunes-app" content="app-id=6760597296">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0a0b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TheKnack">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:title" content="dB Meter 分贝仪：用 iPhone 测噪音">
+<meta property="og:description" content="适用于 iPhone 和 iPad 的声级计：分贝及最小值、LEQ 和最大值，锁屏测量，以及每日 NIOSH 噪声剂量。">
+<meta property="og:url" content="https://theknackapps.com/zh/db-meter/">
+<meta property="og:image" content="https://theknackapps.com/assets/og/db-meter-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="dB Meter">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="dB Meter 分贝仪：用 iPhone 测噪音">
+<meta name="twitter:image" content="https://theknackapps.com/assets/og/db-meter-1200x630.jpg">
+<meta name="twitter:description" content="适用于 iPhone 和 iPad 的声级计：分贝及最小值、LEQ 和最大值，锁屏测量，以及每日 NIOSH 噪声剂量。">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/brand/theknack-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<style>:root{--h:#A86B00}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://theknackapps.com/#org",
+   "name": "TheKnack",
+   "description": "TheKnack 是独立的应用、游戏与网页产品工作室：30+ 款应用和游戏、免费网页工具与浏览器扩展。",
+   "url": "https://theknackapps.com/",
+   "logo": "https://theknackapps.com/assets/brand/theknack-512.png",
+   "sameAs": [
+    "https://apps.apple.com/cn/developer/id1885204934"
+   ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "support@theknackapps.com"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://theknackapps.com/zh/#website",
+   "url": "https://theknackapps.com/zh/",
+   "name": "TheKnack",
+   "alternateName": [
+    "theknackapps.com"
+   ],
+   "publisher": {
+    "@id": "https://theknackapps.com/zh/#org"
+   },
+   "inLanguage": "zh-Hans"
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://theknackapps.com/zh/db-meter/",
+   "url": "https://theknackapps.com/zh/db-meter/",
+   "name": "dB Meter 分贝仪：用 iPhone 测噪音",
+   "description": "适用于 iPhone 和 iPad 的声级计：分贝及最小值、LEQ 和最大值，锁屏测量，以及每日 NIOSH 噪声剂量。",
+   "isPartOf": {
+    "@id": "https://theknackapps.com/zh/#website"
+   },
+   "about": {
+    "@id": "https://theknackapps.com/zh/db-meter/#app"
+   },
+   "primaryImageOfPage": "https://theknackapps.com/assets/og/db-meter-1200x630.jpg",
+   "dateModified": "2026-12-07",
+   "inLanguage": "zh-Hans",
+   "breadcrumb": {
+    "@id": "https://theknackapps.com/zh/db-meter/#breadcrumb"
+   }
+  },
+  {
+   "@type": [
+    "SoftwareApplication",
+    "MobileApplication"
+   ],
+   "@id": "https://theknackapps.com/zh/db-meter/#app",
+   "name": "dB Meter: Decibel Sound Level",
+   "alternateName": [
+    "dB Meter"
+   ],
+   "description": "适用于 iPhone 和 iPad 的声级计：分贝及最小值、LEQ 和最大值，锁屏测量，以及每日 NIOSH 噪声剂量。",
+   "applicationCategory": "UtilitiesApplication",
+   "applicationSubCategory": "声级计",
+   "operatingSystem": "iOS 17.0 or later, iPadOS 17.0 or later",
+   "softwareVersion": "3.0.0",
+   "inLanguage": "en",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "url": "https://apps.apple.com/cn/app/id6760597296",
+    "availability": "https://schema.org/InStock"
+   },
+   "installUrl": "https://apps.apple.com/cn/app/id6760597296",
+   "downloadUrl": "https://apps.apple.com/cn/app/id6760597296",
+   "sameAs": [
+    "https://apps.apple.com/cn/app/id6760597296"
+   ],
+   "url": "https://theknackapps.com/zh/db-meter/",
+   "image": "https://theknackapps.com/assets/icons/db-meter-512.jpg",
+   "screenshot": [
+    "https://theknackapps.com/assets/screens/db-meter/01-600.webp",
+    "https://theknackapps.com/assets/screens/db-meter/03-600.webp",
+    "https://theknackapps.com/assets/screens/db-meter/04-600.webp",
+    "https://theknackapps.com/assets/screens/db-meter/05-600.webp"
+   ],
+   "featureList": [
+    "实时 dBA 读数，含最小值、LEQ 和最大值",
+    "校准，上下各最多 10 dB",
+    "今日噪声剂量",
+    "锁屏测量，最长 8 小时",
+    "最近 7 天历史记录",
+    "小组件、Siri 和控制中心控制项",
+    "5 个主题中的 2 个",
+    "dB Meter Pro：dBC 和 dBZ 计权",
+    "dB Meter Pro：剂量提醒和 NIOSH 详情",
+    "dB Meter Pro：图表",
+    "dB Meter Pro：全部历史记录",
+    "dB Meter Pro：CSV 导出",
+    "dB Meter Pro：音频片段",
+    "dB Meter Pro：全部 5 个主题"
+   ],
+   "publisher": {
+    "@id": "https://theknackapps.com/zh/#org"
+   },
+   "dateModified": "2026-11-18"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://theknackapps.com/zh/db-meter/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "TheKnack",
+     "item": "https://theknackapps.com/zh/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "应用",
+     "item": "https://theknackapps.com/zh/#apps"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "dB Meter",
+     "item": "https://theknackapps.com/zh/db-meter/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://theknackapps.com/zh/db-meter/#faq",
+   "isPartOf": {
+    "@id": "https://theknackapps.com/zh/db-meter/"
+   },
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "dB Meter 准吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "它给出的是估计值，不是经认证的测量结果：对所有 iPhone 和 iPad 机型使用同一固定换算。可对照经校准的声级计进行校准，上下各最多 10 dB，步长 0.5 dB，无需 dB Meter Pro；之后界面显示“Calibrated”及你的偏移量。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "锁屏后还能继续测量吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "能。你开始的测量在锁屏或切到其他应用时继续运行，最长 8 小时，无需 dB Meter Pro。点 Stop、满 8 小时，或来电、其他应用占用麦克风时结束并保存。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "能测每日噪声剂量吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "能。今日剂量在 Insights 标签页，无需 dB Meter Pro，按 NIOSH 公式计算：85 dBA 持续 8 小时为 100%，每响 3 dB 允许时间减半，低于 80 dBA 的声音不计。它只统计你测量的时间，因此是估计值，不是职业噪声剂量计读数。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "能测 dBA、dBC 和 dBZ 吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "所有人都用 dBA 测量；dBC 和 dBZ 随 dB Meter Pro 提供。无论界面显示哪种计权，噪声剂量始终用 dBA，测量摘要中的峰值始终为 C 计权。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "能记录邻居噪音吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "能。每次测量会保存日期、时长、LEQ、最小值和最大值，锁屏时一次可测最长 8 小时，dB Meter Pro 可将列表导出为 CSV。它不是经认证的测量，应用条款写明不得用作证据。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "它会录下或上传我的音频吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "它什么都不上传，测量只保存数字。只有用 dB Meter Pro 录制片段时才保存音频，片段仅在你自己的设备备份中或你分享时离开设备。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "没有 dB Meter Pro 能用什么？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "实时 dBA 读数（含最小值、LEQ 和最大值）、校准、今日噪声剂量、锁屏测量、最近 7 天历史、小组件、Siri、控制中心控制项和 5 个主题中的 2 个。dB Meter Pro 增加 dBC 和 dBZ、剂量提醒和 NIOSH 详情、图表、全部历史、CSV 导出、音频片段和全部 5 个主题。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Siri、小组件和控制中心能做什么？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "问“How loud is it with dB Meter”做 3 秒检测，说“Measure noise with dB Meter”开始测量，或问“What’s my noise dose in dB Meter”了解今日剂量。点按小组件或 iOS 18 及以上的控制中心控制项可打开 Meter；完成初始设置且允许麦克风时会自动开始测量。"
+     }
+    }
+   ],
+   "inLanguage": "zh-Hans"
+  }
+ ]
+}
+</script>
+</head>
+<body class="room full">
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar"><div class="wrap bar-in"><a class="wordmark" href="/zh/" aria-label="TheKnack 首页"><svg viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4v28M27 4 9.500 19.500 27 32"/></svg><span>TheKnack</span></a><nav aria-label="网站导航"><ul><li><a href="/zh/#apps" aria-current="true">应用</a></li><li><a href="/zh/tools/">工具</a></li><li><a href="/zh/#studio">工作室</a></li><li><a href="/zh/about/">关于</a></li></ul></nav><details class="lang"><summary aria-label="语言: 简体中文"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="7.25"/><path d="M2.750 10h14.500M10 2.750c2.100 2 3.100 4.400 3.100 7.250S12.100 15.250 10 17.250C7.900 15.250 6.900 12.850 6.900 10S7.900 4.750 10 2.750Z"/></svg><span aria-hidden="true">ZH</span></summary><ul aria-label="语言"><li><a href="/db-meter/" lang="en" hreflang="en"><span>English</span><small aria-hidden="true">EN</small></a></li><li><a href="/es/db-meter/" lang="es" hreflang="es"><span>Español</span><small aria-hidden="true">ES</small></a></li><li><a href="/de/db-meter/" lang="de" hreflang="de"><span>Deutsch</span><small aria-hidden="true">DE</small></a></li><li><a href="/fr/db-meter/" lang="fr" hreflang="fr"><span>Français</span><small aria-hidden="true">FR</small></a></li><li><a href="/ja/db-meter/" lang="ja" hreflang="ja"><span>日本語</span><small aria-hidden="true">JA</small></a></li><li><a href="/pt/db-meter/" lang="pt-PT" hreflang="pt"><span>Português</span><small aria-hidden="true">PT</small></a></li><li><a href="/tr/db-meter/" lang="tr" hreflang="tr"><span>Türkçe</span><small aria-hidden="true">TR</small></a></li><li><a href="/zh/db-meter/" lang="zh-Hans" hreflang="zh" aria-current="true"><span>简体中文</span><small aria-hidden="true">ZH</small></a></li><li><a href="/ar/db-meter/" lang="ar" hreflang="ar"><span>العربية</span><small aria-hidden="true">AR</small></a></li><li><a href="/ru/db-meter/" lang="ru" hreflang="ru"><span>Русский</span><small aria-hidden="true">RU</small></a></li><li><a href="/ko/db-meter/" lang="ko" hreflang="ko"><span>한국어</span><small aria-hidden="true">KO</small></a></li><li><a href="/it/db-meter/" lang="it" hreflang="it"><span>Italiano</span><small aria-hidden="true">IT</small></a></li><li><a href="/id/db-meter/" lang="id" hreflang="id"><span>Bahasa Indonesia</span><small aria-hidden="true">ID</small></a></li><li><a href="/nl/db-meter/" lang="nl" hreflang="nl"><span>Nederlands</span><small aria-hidden="true">NL</small></a></li><li><a href="/pl/db-meter/" lang="pl" hreflang="pl"><span>Polski</span><small aria-hidden="true">PL</small></a></li></ul></details></div></header>
+<main id="main">
+<header class="door"><nav class="crumbs" aria-label="面包屑导航"><ol><li><a href="/zh/">TheKnack</a></li><li><a href="/zh/#apps">应用</a></li><li aria-current="page">dB Meter</li></ol></nav><img class="app-icon" src="/assets/icons/db-meter-256.webp" width="112" height="112" alt="dB Meter 应用图标" decoding="async"><h1><span>dB Meter</span><span class="vh">: </span><span class="sub">Decibel Sound Level</span></h1><p class="app-meta"><span>版本 3.0.0</span> <span>开发者：<a href="/zh/about/">TheKnack</a></span></p><p class="lede">dB Meter 是适用于 iPhone 和 iPad 的声级计：以分贝显示周围声级，并给出最小值、能量平均值（LEQ）和最大值，每次测量保存在设备上。锁屏或切换应用后继续测量，最长 8 小时，并按 NIOSH 公式累计今日噪声剂量。读数是基于手机麦克风的估计值，并非经认证的测量。</p><p class="cta"><a class="btn" href="https://apps.apple.com/cn/app/id6760597296"><span>在 App Store 查看 dB Meter</span></a><a class="btn ghost" href="#support">支持与隐私</a></p><div class="door-art"><img src="/assets/art/db-meter-21x9-1080.webp" srcset="/assets/art/db-meter-21x9-1080.webp 1080w, /assets/art/db-meter-21x9-2080.webp 2080w, /assets/art/db-meter-21x9-3120.webp 3120w" sizes="(min-width: 80rem) 77.5rem, 100vw" width="1080" height="463" alt="dB Meter" fetchpriority="high" decoding="async"></div></header><section class="shots-block" aria-labelledby="shots"><div class="shots-head"><h2 id="shots">屏幕截图</h2></div><div class="shots" role="region" aria-label="dB Meter 的屏幕截图，左右滑动" data-prev="上一组截图" data-next="下一组截图"><ul class="shots-track"><li class="shot"><img src="/assets/screens/db-meter/01-600.webp" srcset="/assets/screens/db-meter/01-300.webp 300w, /assets/screens/db-meter/01-600.webp 600w" sizes="(max-width: 640px) 62vw, 264px" width="300" height="652" alt="iPhone 上的 dB Meter，App Store 截图第 1 张，共 4 张"></li><li class="shot"><img src="/assets/screens/db-meter/03-600.webp" srcset="/assets/screens/db-meter/03-300.webp 300w, /assets/screens/db-meter/03-600.webp 600w" sizes="(max-width: 640px) 62vw, 264px" width="300" height="652" alt="iPhone 上的 dB Meter，App Store 截图第 2 张，共 4 张"></li><li class="shot"><img src="/assets/screens/db-meter/04-600.webp" srcset="/assets/screens/db-meter/04-300.webp 300w, /assets/screens/db-meter/04-600.webp 600w" sizes="(max-width: 640px) 62vw, 264px" width="300" height="652" alt="iPhone 上的 dB Meter，App Store 截图第 3 张，共 4 张"></li><li class="shot"><img src="/assets/screens/db-meter/05-600.webp" srcset="/assets/screens/db-meter/05-300.webp 300w, /assets/screens/db-meter/05-600.webp 600w" sizes="(max-width: 640px) 62vw, 264px" width="300" height="652" alt="iPhone 上的 dB Meter，App Store 截图第 4 张，共 4 张" loading="lazy" decoding="async"></li></ul></div></section><div class="room-body"><nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">本页内容</h2><ul><li><a href="#facts">要点速览</a></li><li><a href="#for">适合谁</a></li><li><a href="#limits">它不是什么</a></li><li><a href="#does">它能做什么</a></li><li><a href="#included">已包含的内容，以及 dB Meter Pro 增加的内容</a></li><li><a href="#how">计算原理</a></li><li><a href="#privacy">隐私</a></li><li><a href="#faq">常见问题</a></li><li><a href="#new">更新内容</a></li><li><a href="#support">支持</a></li><li><a href="#more">更多日常工具</a></li></ul></nav><div class="room-main"><section class="sect" aria-labelledby="facts"><h2 id="facts">要点速览</h2><table class="facts"><caption class="vh">dB Meter: Decibel Sound Level，版本 3.0.0</caption><tbody><tr><th scope="row">开发者</th><td>TheKnack</td></tr><tr><th scope="row">支持设备</th><td>iPhone 和 iPad</td></tr><tr><th scope="row">系统要求</th><td>iOS 17.0 或更高版本；iPad 需 iPadOS 17.0 或更高版本</td></tr><tr><th scope="row">App Store 类别</th><td>工具</td></tr><tr><th scope="row">语言</th><td>英语</td></tr><tr><th scope="row">能否离线使用</th><td>可以。应用的所有功能都在设备上运行。购买或恢复 dB Meter Pro 以及系统评分请求通过 Apple 完成，网页只在你点按链接时打开。</td></tr><tr><th scope="row">是否需要账号</th><td>不需要。没有账号，也没有广告。</td></tr><tr><th scope="row">数据收集</th><td>未声明任何项目：应用的隐私清单中没有收集数据，也没有跟踪。</td></tr><tr><th scope="row">当前版本</th><td>3.0.0，2026年11月18日发布</td></tr><tr><th scope="row">价格</th><td>免费下载。“已包含”中列出的所有内容无需 dB Meter Pro 即可使用。dB Meter Pro 为可选项；其购买方式和以你的货币显示的价格，会在应用内和 App Store 上于你确认前展示。</td></tr><tr><th scope="row">测量时长</th><td>打开 dB Meter 或锁屏状态下，单次最长 8 小时。</td></tr><tr><th scope="row">获取方式</th><td>App Store 上架名称：<a href="https://apps.apple.com/cn/app/id6760597296">dB Meter: Decibel Sound Level</a>（ID 6760597296）</td></tr></tbody></table></section><section class="sect" aria-labelledby="for"><h2 id="for">适合谁</h2><ul class="ticks"><li>想知道房间、街道或演唱会此刻有多响的人。</li><li>想要带日期的噪音记录，即使锁屏持续数小时的人。</li><li>想按 NIOSH 公式估算今日噪声剂量的人。</li><li>有经校准的声级计、希望手机读数与之一致的人。</li></ul></section><section class="sect" aria-labelledby="limits"><h2 id="limits">它不是什么</h2><div class="limits"><ul class="dashes"><li>它不是经认证的声级计或噪声剂量计；应用条款写道：“dB Meter is not a medical device and not a certified sound level meter or noise dosimeter.”（dB Meter 不是医疗器械，也不是经认证的声级计或噪声剂量计。）</li><li>同一条款还写明，不得用它判断工作场所是否符合法定限值，也不得用作证据。</li><li>它对所有 iPhone 和 iPad 机型使用同一固定换算，因此未校准的读数可能与经校准的声级计不同。</li><li>测量满 8 小时结束，来电或其他应用占用麦克风也会结束；两种情况都会保存。</li></ul></div></section><section class="sect" aria-labelledby="does"><h2 id="does">它能做什么</h2><div class="does-grid"><div class="does-group"><h3>项目</h3><ul class="ticks"><li>一个大号分贝读数，用文字标出区间（Quiet 安静、Moderate 适中、Loud 响、Very Loud 很响、Dangerous 危险），并给出日常对照，如“Like a conversation or an office”（像交谈或办公室）。</li><li>下方是最小值、LEQ（能量平均值）和最大值，以及最近 60 秒的曲线图。</li><li>低于麦克风可听范围时显示“&lt;30”，输入过载时显示“OVER”。</li><li>首个读数到达前显示“--”和“Listening...”，而不是 0.0 dB；超过 2 秒仍无读数的测量不会保存，并提示“No sound detected. Check microphone access.”（未检测到声音，请检查麦克风权限）。</li><li>没有 dB Meter Pro 时读数为 dBA；dBC 和 dBZ 随 dB Meter Pro 提供。测量摘要中的峰值始终为 C 计权。</li><li>声级超过 85 dB 时轻触震动一次，回落到以下之前不再重复；受 Settings 中 Haptic Feedback 开关控制。</li></ul></div><div class="does-group"><h3>连续测量数小时</h3><ul class="ticks"><li>开始的测量在锁屏或切换应用时继续运行，最长 8 小时，无需 dB Meter Pro。</li><li>在 iPhone 上，锁定屏幕和灵动岛的实时活动显示声级，并有 Stop 按钮可停止并保存测量。</li><li>运行中每 10 秒写入一次摘要，因此即使 iOS 关闭了 dB Meter，下次打开时会保存截至当时的测量。</li></ul></div><div class="does-group"><h3>今日噪声剂量</h3><ul class="ticks"><li>Insights 上的剂量卡显示今天已用掉 NIOSH 每日限值的多少，无需 dB Meter Pro。</li><li>只统计你测量的时间（包括锁屏时），午夜重新计起。</li><li>使用 dB Meter Pro：实测 LAeq、8 小时 TWA、按 85 dBA 计的今日剩余时间，以及测量中达到今日剂量 50、80 和 100% 时的提醒，可选 Keep Measuring 或 Stop Measuring。</li><li>在 iPhone 上，dB Meter 处于后台时，该提醒显示在实时活动上；它不是通知。</li></ul></div><div class="does-group"><h3>留存记录</h3><ul class="ticks"><li>超过 2 秒的每次测量都会保存日期、时长、LEQ、最小值、最大值、计权和校准值。</li><li>可按声级、dB 数值或日期搜索 History；删除后 Undo 保留 8 秒（使用旁白或切换控制时为 15 秒）。</li><li>没有 dB Meter Pro 时可打开最近 7 天；更早的测量仍在设备上，处于锁定状态，也可删除。</li><li>使用 dB Meter Pro 时，History 可导出 CSV 文件，含 UTC 和本地时间日期、时长、LEQ、最小值、最大值、区间（dBA 时）、计权和校准值。</li><li>使用 dB Meter Pro 时，Meter 上的 Record Clip 或 Settings &gt; Recordings 会把音频片段以文件形式保存在设备上，设备锁定时由 iOS 锁定保护。</li></ul></div><div class="does-group"><h3>小组件、Siri 和控制中心</h3><ul class="ticks"><li>主屏幕和锁定屏幕小组件显示最近一次测量和今日剂量；点按打开 Meter，完成初始设置且允许麦克风时开始测量。</li><li>“How loud is it with dB Meter”测量约 3 秒，报出声级（dBA 时同时报区间），并把这次检测保存到 History。</li><li>“Measure noise with dB Meter”打开 Meter，若已完成初始设置则开始测量；如尚未请求过麦克风权限会先请求。若此前拒绝过麦克风，则不会开始。“What’s my noise dose in dB Meter”无需打开应用即可回答。</li><li>iOS 18 及以上，控制中心控制项打开 dB Meter；完成初始设置且允许麦克风时开始测量。</li></ul></div></div></section><section class="sect" aria-labelledby="included"><h2 id="included">已包含的内容，以及 dB Meter Pro 增加的内容</h2><table class="split"><thead><tr><th scope="col">下载即包含</th><th scope="col">dB Meter Pro 增加</th></tr></thead><tbody><tr><td data-label="下载即包含"><ul class="ticks"><li>实时 dBA 读数，含最小值、LEQ 和最大值</li><li>校准，上下各最多 10 dB</li><li>今日噪声剂量</li><li>锁屏测量，最长 8 小时</li><li>最近 7 天历史记录</li><li>小组件、Siri 和控制中心控制项</li><li>5 个主题中的 2 个</li></ul></td><td data-label="dB Meter Pro 增加"><ul class="ticks"><li>dBC 和 dBZ 计权</li><li>剂量提醒和 NIOSH 详情</li><li>图表</li><li>全部历史记录</li><li>CSV 导出</li><li>音频片段</li><li>全部 5 个主题</li></ul></td></tr></tbody></table><p class="note">如果 dB Meter Pro 到期，订阅期间所做的测量仍可打开和导出，录制的片段仍可播放。dB Meter Pro 页面最多自动弹出两次，第二次与第一次至少间隔 7 天。免费下载。“已包含”中列出的所有内容无需 dB Meter Pro 即可使用。dB Meter Pro 为可选项；其购买方式和以你的货币显示的价格，会在应用内和 App Store 上于你确认前展示。</p></section><section class="sect" aria-labelledby="how"><h2 id="how">计算原理</h2><ul class="ticks"><li>声级由麦克风信号按对所有设备一致的固定换算得出，采用 iOS 的测量音频模式；校准可使其上下偏移最多 10 dB，步长 0.5 dB。</li><li>A 和 C 计权滤波器按 IEC 61672-1 公式构建，10 kHz 以内与标准曲线误差约 0.1 dB 以内；dBZ 不加滤波。</li><li>读数使用 Fast（快）时间计权（125 毫秒）；LEQ 是整次测量的能量平均值，最小值和最大值为 Fast 声级。</li><li>剂量采用 NIOSH 公式：85 dBA 持续 8 小时为 100%，每响 3 dB 时间减半，按 A 计权 Slow（慢）声级计算，低于 80 dBA 不累加，与界面所选计权无关。</li><li>它是对你测量时间段的估计，不是职业噪声剂量计读数。</li></ul></section><section class="sect" aria-labelledby="privacy"><h2 id="privacy">隐私</h2><p class="statement">声音在设备上测量；dB Meter 没有账号、广告、统计分析和服务器。测量只保留数字，不保留声音；只有用 dB Meter Pro 录制片段时才保存音频。小组件从设备上仅 dB Meter 及其小组件共享的 App Group 读取最近一次测量和今日剂量的副本。应用隐私清单声明不收集数据、不做跟踪。</p></section><section class="sect" id="faq" aria-labelledby="faq-h"><h2 id="faq-h">常见问题</h2><div class="faq-item"><h3 class="q">dB Meter 准吗？</h3><p class="a">它给出的是估计值，不是经认证的测量结果：对所有 iPhone 和 iPad 机型使用同一固定换算。可对照经校准的声级计进行校准，上下各最多 10 dB，步长 0.5 dB，无需 dB Meter Pro；之后界面显示“Calibrated”及你的偏移量。</p></div><div class="faq-item"><h3 class="q">锁屏后还能继续测量吗？</h3><p class="a">能。你开始的测量在锁屏或切到其他应用时继续运行，最长 8 小时，无需 dB Meter Pro。点 Stop、满 8 小时，或来电、其他应用占用麦克风时结束并保存。</p></div><div class="faq-item"><h3 class="q">能测每日噪声剂量吗？</h3><p class="a">能。今日剂量在 Insights 标签页，无需 dB Meter Pro，按 NIOSH 公式计算：85 dBA 持续 8 小时为 100%，每响 3 dB 允许时间减半，低于 80 dBA 的声音不计。它只统计你测量的时间，因此是估计值，不是职业噪声剂量计读数。</p></div><div class="faq-item"><h3 class="q">能测 dBA、dBC 和 dBZ 吗？</h3><p class="a">所有人都用 dBA 测量；dBC 和 dBZ 随 dB Meter Pro 提供。无论界面显示哪种计权，噪声剂量始终用 dBA，测量摘要中的峰值始终为 C 计权。</p></div><div class="faq-item"><h3 class="q">能记录邻居噪音吗？</h3><p class="a">能。每次测量会保存日期、时长、LEQ、最小值和最大值，锁屏时一次可测最长 8 小时，dB Meter Pro 可将列表导出为 CSV。它不是经认证的测量，应用条款写明不得用作证据。</p></div><div class="faq-item"><h3 class="q">它会录下或上传我的音频吗？</h3><p class="a">它什么都不上传，测量只保存数字。只有用 dB Meter Pro 录制片段时才保存音频，片段仅在你自己的设备备份中或你分享时离开设备。</p></div><div class="faq-item"><h3 class="q">没有 dB Meter Pro 能用什么？</h3><p class="a">实时 dBA 读数（含最小值、LEQ 和最大值）、校准、今日噪声剂量、锁屏测量、最近 7 天历史、小组件、Siri、控制中心控制项和 5 个主题中的 2 个。dB Meter Pro 增加 dBC 和 dBZ、剂量提醒和 NIOSH 详情、图表、全部历史、CSV 导出、音频片段和全部 5 个主题。</p></div><div class="faq-item"><h3 class="q">Siri、小组件和控制中心能做什么？</h3><p class="a">问“How loud is it with dB Meter”做 3 秒检测，说“Measure noise with dB Meter”开始测量，或问“What’s my noise dose in dB Meter”了解今日剂量。点按小组件或 iOS 18 及以上的控制中心控制项可打开 Meter；完成初始设置且允许麦克风时会自动开始测量。</p></div></section><section class="sect" aria-labelledby="new"><h2 id="new">更新内容</h2><ul class="versions"><li><span class="ver">3.0.0</span><span class="when">2026年11月18日</span><span class="what">锁屏或切到其他应用时继续测量，最长 8 小时；iPhone 上实时活动带 Stop 按钮。校准和今日噪声剂量不再需要 dB Meter Pro，剂量现在按 A 计权 Slow 声级计算，低于 80 dBA 不累加。A、C 滤波器遵循 IEC 61672-1 曲线，平均值改为能量平均（LEQ）。新增：显示最近测量和今日剂量的小组件、控制中心控制项、Siri 的 How Loud Is It 和 Today’s Dose、按 dB 数值或日期（以及声级）搜索历史、删除后撤销、Meter 上的 Record Clip，以及 dB Meter Pro 的 50、80 和 100% 剂量提醒。</span></li></ul></section><section class="sect" aria-labelledby="support"><h2 id="support">支持</h2><p>关于 dB Meter 的问题：<a href="mailto:support@theknackapps.com">support@theknackapps.com</a></p><ul class="links"><li><a href="/dbmeter-privacy/support/" hreflang="en">支持</a></li><li><a href="/dbmeter-privacy/privacy/" hreflang="en">隐私政策</a></li><li><a href="/dbmeter-privacy/terms/" hreflang="en">使用条款</a></li></ul></section><section class="sect" aria-labelledby="more"><h2 id="more">更多日常工具</h2><ul class="apps"><li class="app" style="--h:#CB4642"><img class="icon" src="/assets/icons/fanwake-256.webp" width="60" height="60" alt="" loading="lazy" decoding="async"><div class="app-body"><h3><span>FanWake</span><span class="vh">: </span><span class="sub">Flash &amp; Light Alarm</span></h3><p class="say">屏幕在你选的两种颜色间闪烁的闹钟，还可开启手电筒。</p><p class="acts"><a class="go" href="/zh/fanwake/" aria-label="了解应用：FanWake">了解应用</a><a class="store" href="https://apps.apple.com/cn/app/id6760596100" aria-label="App Store：FanWake">App Store <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.500 8.500l7-7M3 1.500h5.500V7"/></svg></a></p></div></li><li class="app" style="--h:#B16332"><img class="icon" src="/assets/icons/caliper-256.webp" width="60" height="60" alt="" loading="lazy" decoding="async"><div class="app-body"><h3><span>Caliper</span><span class="vh">: </span><span class="sub">Level, Ruler &amp; Angle</span></h3><p class="say">水平仪、屏幕尺子、角度测量和快速声音检测，合在一个应用里。</p><p class="acts"><a class="go" href="/zh/caliper/" aria-label="了解应用：Caliper">了解应用</a><a class="store" href="https://apps.apple.com/cn/app/id6794116622" aria-label="App Store：Caliper">App Store <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.500 8.500l7-7M3 1.500h5.500V7"/></svg></a></p></div></li><li class="app" style="--h:#4780AB"><img class="icon" src="/assets/icons/ratora-256.webp" width="60" height="60" alt="" loading="lazy" decoding="async"><div class="app-body"><h3><span>Ratora</span></h3><p class="say">支持 14 类单位的换算器，边输入边显示结果。</p><p class="acts"><a class="go" href="/zh/ratora/" aria-label="了解应用：Ratora">了解应用</a><a class="store" href="https://apps.apple.com/cn/app/id6801280293" aria-label="App Store：Ratora">App Store <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.500 8.500l7-7M3 1.500h5.500V7"/></svg></a></p></div></li><li class="app" style="--h:#148C87"><img class="icon" src="/assets/icons/did-i-256.webp" width="60" height="60" alt="" loading="lazy" decoding="async"><div class="app-body"><h3><span>did I?</span><span class="vh"> - </span><span class="sub">Daily Check Reminder</span></h3><p class="say">点一下即可确认锁门等日常检查，并记录时间；开启定位时还会记录地点。</p><p class="acts"><a class="go" href="/zh/did-i/" aria-label="了解应用：did I?">了解应用</a><a class="store" href="https://apps.apple.com/cn/app/id6760625773" aria-label="App Store：did I?">App Store <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.500 8.500l7-7M3 1.500h5.500V7"/></svg></a></p></div></li><li class="app" style="--h:#BE5642"><img class="icon" src="/assets/icons/shrinkora-256.webp" width="60" height="60" alt="" loading="lazy" decoding="async"><div class="app-body"><h3><span>Shrinkora</span><span class="vh">: </span><span class="sub">Video Compressor</span></h3><p class="say">在 iPhone 上压缩视频，使其符合发送目的地的大小限制。</p><p class="acts"><a class="go" href="/zh/shrinkora/" aria-label="了解应用：Shrinkora">了解应用</a><a class="store" href="https://apps.apple.com/cn/app/id6794055483" aria-label="App Store：Shrinkora">App Store <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.500 8.500l7-7M3 1.500h5.500V7"/></svg></a></p></div></li><li class="app" style="--h:#5571DA"><img class="icon" src="/assets/icons/tidora-256.webp" width="60" height="60" alt="" loading="lazy" decoding="async"><div class="app-body"><h3><span>Tidora</span><span class="vh">: </span><span class="sub">Clean Photos by Month</span></h3><p class="say">按月清理相机胶卷：滑动选择保留或删除，然后确认。</p><p class="acts"><a class="go" href="/zh/tidora/" aria-label="了解应用：Tidora">了解应用</a><a class="store" href="https://apps.apple.com/cn/app/id6782422062" aria-label="App Store：Tidora">App Store <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.500 8.500l7-7M3 1.500h5.500V7"/></svg></a></p></div></li></ul><p class="back"><a href="/zh/#apps">浏览应用与游戏</a></p></section></div></div>
+</main>
+<footer class="foot"><div class="wrap foot-in"><div class="foot-brand"><a class="wordmark" href="/zh/" aria-label="TheKnack 首页"><svg viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4v28M27 4 9.500 19.500 27 32"/></svg><span>TheKnack</span></a><p>独立的应用、游戏与网页产品工作室。</p></div>
+<div><h2>产品</h2><ul><li><a href="/zh/#apps">全部应用</a></li><li><a href="/zh/tools/">网页工具</a></li><li><a href="/zh/#studio">扩展与游戏</a></li></ul></div>
+<div><h2>工作室</h2><ul><li><a href="/zh/about/">关于</a></li><li><a href="https://apps.apple.com/cn/developer/id1885204934">App Store 开发者页面</a></li></ul></div>
+<div><h2>联系我们</h2><ul><li><a href="mailto:support@theknackapps.com">support@theknackapps.com</a></li></ul></div>
+<p class="foot-note"><span>本网站不设置 cookie，也不做任何统计分析。</span><span>© 2026 TheKnack</span></p></div></footer>
+</body>
+</html>
