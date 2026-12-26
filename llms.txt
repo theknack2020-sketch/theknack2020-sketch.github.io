@@ -6,7 +6,7 @@
 
 - [Free web tools](https://theknackapps.com/tools/): 87 free soap-making calculators and guides, the web companion to the Saponora app. They run in the browser.
 - [Soap and Lye Calculator](https://theknackapps.com/tools/soap-calculator/): lye, water and fragrance weights for bar or liquid soap from up to twelve oils.
-- Cookieloom: a cookie manager and editor for Chrome that works on the device. Coming soon to the Chrome Web Store. [Privacy policy](https://theknackapps.com/cookieloom/privacy/)
+- Cookieloom: a cookie manager and editor for Chrome that works on the device. Coming soon to the Chrome Web Store. [Product page](https://theknackapps.com/cookieloom/) · [Privacy policy](https://theknackapps.com/cookieloom/privacy/)
 - ShelfSignal: an AI shopping readiness audit and benchmark for Shopify stores. Launching soon.
 - World Streetball: a 3v3 arcade street basketball web game with 32 cities. Coming soon.
 

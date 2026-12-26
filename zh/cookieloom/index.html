@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cookieloom：注重隐私的 Chrome Cookie 管理与编辑器（MV3）</title>
+<meta name="description" content="查看、编辑、导入、导出 cookie 并保存快照，支持分区（CHIPS）cookie。100% 本地运行，无跟踪。即将上架 Chrome 应用商店。">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://theknackapps.com/zh/cookieloom/">
+<link rel="alternate" hreflang="en" href="https://theknackapps.com/cookieloom/">
+<link rel="alternate" hreflang="es" href="https://theknackapps.com/es/cookieloom/">
+<link rel="alternate" hreflang="de" href="https://theknackapps.com/de/cookieloom/">
+<link rel="alternate" hreflang="fr" href="https://theknackapps.com/fr/cookieloom/">
+<link rel="alternate" hreflang="ja" href="https://theknackapps.com/ja/cookieloom/">
+<link rel="alternate" hreflang="pt" href="https://theknackapps.com/pt/cookieloom/">
+<link rel="alternate" hreflang="tr" href="https://theknackapps.com/tr/cookieloom/">
+<link rel="alternate" hreflang="zh" href="https://theknackapps.com/zh/cookieloom/">
+<link rel="alternate" hreflang="ar" href="https://theknackapps.com/ar/cookieloom/">
+<link rel="alternate" hreflang="ru" href="https://theknackapps.com/ru/cookieloom/">
+<link rel="alternate" hreflang="ko" href="https://theknackapps.com/ko/cookieloom/">
+<link rel="alternate" hreflang="it" href="https://theknackapps.com/it/cookieloom/">
+<link rel="alternate" hreflang="id" href="https://theknackapps.com/id/cookieloom/">
+<link rel="alternate" hreflang="nl" href="https://theknackapps.com/nl/cookieloom/">
+<link rel="alternate" hreflang="pl" href="https://theknackapps.com/pl/cookieloom/">
+<link rel="alternate" hreflang="x-default" href="https://theknackapps.com/cookieloom/">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0a0b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TheKnack">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:title" content="Cookieloom：注重隐私的 Chrome Cookie 管理与编辑器（MV3）">
+<meta property="og:description" content="查看、编辑、导入、导出 cookie 并保存快照，支持分区（CHIPS）cookie。100% 本地运行，无跟踪。即将上架 Chrome 应用商店。">
+<meta property="og:url" content="https://theknackapps.com/zh/cookieloom/">
+<meta property="og:image" content="https://theknackapps.com/assets/og/cookieloom-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cookieloom cookie 管理器展示某示例网站的 cookie，标题为“每个 cookie，每项属性。”">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cookieloom：注重隐私的 Chrome Cookie 管理与编辑器（MV3）">
+<meta name="twitter:description" content="查看、编辑、导入、导出 cookie 并保存快照，支持分区（CHIPS）cookie。100% 本地运行，无跟踪。即将上架 Chrome 应用商店。">
+<meta name="twitter:image" content="https://theknackapps.com/assets/og/cookieloom-1200x630.jpg">
+<meta name="twitter:image:alt" content="Cookieloom cookie 管理器展示某示例网站的 cookie，标题为“每个 cookie，每项属性。”">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/cookieloom/icon-128.png" type="image/png" sizes="128x128">
+<link rel="apple-touch-icon" href="/assets/cookieloom/icon-128.png">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/cookieloom/cookieloom.css">
+<script src="/assets/site.js" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://theknackapps.com/cookieloom/#app",
+   "name": "Cookieloom",
+   "alternateName": "Cookieloom – Cookie Manager & Editor (MV3)",
+   "url": "https://theknackapps.com/zh/cookieloom/",
+   "applicationCategory": "DeveloperApplication",
+   "applicationSubCategory": "Cookie manager",
+   "operatingSystem": "Chrome",
+   "browserRequirements": "Requires Google Chrome (Manifest V3)",
+   "description": "查看、编辑、导入、导出 cookie 并保存快照，支持分区（CHIPS）cookie。100% 本地运行，无跟踪。即将上架 Chrome 应用商店。",
+   "image": "https://theknackapps.com/assets/og/cookieloom-1200x630.jpg",
+   "inLanguage": "zh-Hans",
+   "publisher": {
+    "@type": "Organization",
+    "name": "TheKnack",
+    "url": "https://theknackapps.com/",
+    "email": "support@theknackapps.com"
+   },
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Cookieloom Free",
+     "price": "0",
+     "priceCurrency": "USD"
+    },
+    {
+     "@type": "Offer",
+     "name": "Cookieloom Pro",
+     "price": "9",
+     "priceCurrency": "USD",
+     "description": "一次付费，终身有效"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://theknackapps.com/zh/cookieloom/#faq",
+   "inLanguage": "zh-Hans",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Cookieloom 什么时候上架 Chrome 应用商店？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cookieloom 即将上架 Chrome 应用商店，目前尚未发布。上架后，本页面会提供商店链接。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "我的 cookie 会离开我的设备吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "不会。Cookieloom 完全在你的设备上运行，扩展绝不会传输你的 cookie。唯一的网络请求是通过 Polar.sh 进行的 Pro 许可证验证，且只发送你的许可证密钥。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Cookieloom 支持分区（CHIPS）cookie 吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "支持。分区 cookie 会带有“已分区”标签，你可以在编辑器中设置分区键的顶级站点和跨站祖先标志。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "支持哪些导入和导出格式？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "JSON（兼容常见 cookie 编辑器的导出结构）、Netscape cookies.txt 以及 Cookie 请求标头。Netscape 和标头格式会丢失 SameSite 或分区数据，因此若要无损导出，建议使用 JSON。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Cookieloom Pro 增加了哪些功能？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "每个域的快照数量不限（Free 版包含 1 个）、支持撤销的一键配置切换、应用快照前的差异预览，以及 Cookie Lock：当网站或脚本修改或删除受保护的 cookie 时，自动将其恢复。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Pro 版是订阅制吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "不是。Cookieloom Pro 是 $9 一次性买断的终身许可证。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "为什么 Cookieloom 需要访问所有网站？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "浏览器的 cookies API 仅对扩展已获授权的主机有效，而且 Cookie Lock 必须能在没有打开任何弹出窗口时恢复受保护的 cookie。Cookieloom 不注入任何内容脚本，也不读取页面内容。"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "TheKnack",
+     "item": "https://theknackapps.com/zh/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Cookieloom",
+     "item": "https://theknackapps.com/zh/cookieloom/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="ss cl">
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar"><div class="wrap bar-in">
+<a class="wordmark" href="/zh/" aria-label="TheKnack 首页"><svg viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4v28M27 4 9.500 19.500 27 32"/></svg><span>TheKnack</span></a>
+<nav aria-label="Cookieloom"><ul><li><a href="#features">功能</a></li><li><a href="#privacy">隐私</a></li><li><a href="#pricing">价格</a></li><li><a href="#faq">常见问题</a></li></ul></nav>
+<details class="lang"><summary aria-label="语言: 简体中文"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="7.25"/><path d="M2.750 10h14.500M10 2.750c2.100 2 3.100 4.400 3.100 7.250S12.100 15.250 10 17.250C7.900 15.250 6.900 12.850 6.900 10S7.900 4.750 10 2.750Z"/></svg><span aria-hidden="true">ZH</span></summary><ul aria-label="语言">
+<li><a href="/cookieloom/" lang="en" hreflang="en"><span>English</span><small aria-hidden="true">EN</small></a></li>
+<li><a href="/es/cookieloom/" lang="es" hreflang="es"><span>Español</span><small aria-hidden="true">ES</small></a></li>
+<li><a href="/de/cookieloom/" lang="de" hreflang="de"><span>Deutsch</span><small aria-hidden="true">DE</small></a></li>
+<li><a href="/fr/cookieloom/" lang="fr" hreflang="fr"><span>Français</span><small aria-hidden="true">FR</small></a></li>
+<li><a href="/ja/cookieloom/" lang="ja" hreflang="ja"><span>日本語</span><small aria-hidden="true">JA</small></a></li>
+<li><a href="/pt/cookieloom/" lang="pt-PT" hreflang="pt"><span>Português</span><small aria-hidden="true">PT</small></a></li>
+<li><a href="/tr/cookieloom/" lang="tr" hreflang="tr"><span>Türkçe</span><small aria-hidden="true">TR</small></a></li>
+<li><a href="/zh/cookieloom/" lang="zh-Hans" hreflang="zh" aria-current="true"><span>简体中文</span><small aria-hidden="true">ZH</small></a></li>
+<li><a href="/ar/cookieloom/" lang="ar" hreflang="ar"><span>العربية</span><small aria-hidden="true">AR</small></a></li>
+<li><a href="/ru/cookieloom/" lang="ru" hreflang="ru"><span>Русский</span><small aria-hidden="true">RU</small></a></li>
+<li><a href="/ko/cookieloom/" lang="ko" hreflang="ko"><span>한국어</span><small aria-hidden="true">KO</small></a></li>
+<li><a href="/it/cookieloom/" lang="it" hreflang="it"><span>Italiano</span><small aria-hidden="true">IT</small></a></li>
+<li><a href="/id/cookieloom/" lang="id" hreflang="id"><span>Bahasa Indonesia</span><small aria-hidden="true">ID</small></a></li>
+<li><a href="/nl/cookieloom/" lang="nl" hreflang="nl"><span>Nederlands</span><small aria-hidden="true">NL</small></a></li>
+<li><a href="/pl/cookieloom/" lang="pl" hreflang="pl"><span>Polski</span><small aria-hidden="true">PL</small></a></li>
+</ul></details></div></header>
+<main id="main">
+<section class="ss-hero" aria-labelledby="hero-h"><div class="wrap"><div class="ss-hero-text">
+<div class="ss-brand"><img src="/assets/cookieloom/icon-128.png" width="128" height="128" alt="" decoding="async"><div><b>Cookieloom</b><small>Cookie 管理与编辑器 · MV3</small></div></div>
+<p class="cl-badge-row"><span class="ss-badge">即将上架 Chrome 应用商店</span></p>
+<h1 id="hero-h" class="cl-hero-title">每个 cookie。 <em>每项属性。</em></h1>
+<p class="ss-lede">一款快速、现代的 cookie 管理器，面向开发者、QA 工程师，以及任何需要了解网站在浏览器中存了什么的人。查看、编辑、导入、导出 cookie 并保存快照，HttpOnly 和分区（CHIPS）cookie 也不例外。</p>
+<p class="ss-cta"><a class="btn ss-primary" href="#features">了解功能<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="btn ghost" href="/cookieloom/privacy/" hreflang="en">隐私政策</a></p>
+<p class="ss-note">Cookieloom 尚未上架 Chrome 应用商店。核心编辑器免费，Pro 版为 $9 一次性买断的终身许可证。</p>
+</div>
+<figure class="ss-shot"><div class="ss-frame"><img src="/assets/cookieloom/01-cookie-manager-1600.webp" srcset="/assets/cookieloom/01-cookie-manager-800.webp 800w, /assets/cookieloom/01-cookie-manager-1600.webp 1600w" sizes="(min-width: 64rem) 36rem, 100vw" width="1600" height="1000" alt="Cookieloom 列出 app.example.com 的 8 个 cookie，每个都带有作用域、路径、Secure、HttpOnly、SameSite、过期时间和“已分区”标签" fetchpriority="high" decoding="async"></div><figcaption>示例网站的 cookie 列表，图中为示例数据。</figcaption></figure>
+</div></section>
+<div class="ss-trust"><div class="wrap"><ul><li>100% 本地运行</li><li>无跟踪、无广告、无需账号</li><li>基于 Manifest V3 构建</li><li>支持分区（CHIPS）cookie</li></ul></div></div>
+<section class="ss-sect" id="features" aria-labelledby="feat-h"><div class="wrap">
+<div class="ss-head"><p class="ss-eyebrow">功能</p><h2 id="feat-h">查看、编辑、迁移 cookie，心里有数</h2><p class="ss-lede">检查和管理当前网站 cookie 所需的一切，任何改动生效前都有清晰的校验。</p></div>
+<div class="ss-feat"><div class="ss-feat-text"><span class="ss-num" dir="ltr">01</span><h3>当前网站的每个 cookie，每项属性</h3><p>Cookieloom 列出当前标签页所在网站的 cookie，包括域 cookie、子域 cookie 和分区（CHIPS）cookie。每个 cookie 的属性都以标签形式显示。</p><ul class="ss-list"><li>按名称、值和域即时搜索</li><li>筛选条件：会话、HttpOnly、Secure、受保护、已分区</li><li>以标签显示作用域、路径、标志、SameSite、过期时间和分区</li></ul></div>
+<figure class="ss-shot"><div class="ss-frame"><img src="/assets/cookieloom/01-cookie-manager-1600.webp" srcset="/assets/cookieloom/01-cookie-manager-800.webp 800w, /assets/cookieloom/01-cookie-manager-1600.webp 1600w" sizes="(min-width: 60rem) 40rem, 100vw" width="1600" height="1000" alt="Cookieloom 的 cookie 列表，带搜索框、筛选条件和属性标签" loading="lazy" decoding="async"></div></figure></div>
+<div class="ss-feat flip"><div class="ss-feat-text"><span class="ss-num" dir="ltr">02</span><h3>即时校验，放心编辑</h3><p>打开任意 cookie 即可编辑全部属性。Cookieloom 会在保存前检查规则，错误在编辑器里就能发现，而不是被浏览器悄无声息地拒绝。</p><ul class="ss-list"><li>名称、值、域、路径、过期时间、Secure、HttpOnly、SameSite 和仅限主机（host-only）</li><li>针对 SameSite=None、__Host- 和 __Secure- 规则给出清晰的校验提示</li><li>CHIPS 分区键：可设置顶级站点和跨站祖先标志</li><li>删除后可一键撤销</li></ul></div>
+<figure class="ss-shot"><div class="ss-frame"><img src="/assets/cookieloom/02-edit-and-inspect-1600.webp" srcset="/assets/cookieloom/02-edit-and-inspect-800.webp 800w, /assets/cookieloom/02-edit-and-inspect-1600.webp 1600w" sizes="(min-width: 60rem) 40rem, 100vw" width="1600" height="1000" alt="Cookieloom 的 cookie 编辑器显示校验提示“SameSite=None requires Secure.”" loading="lazy" decoding="async"></div></figure></div>
+<div class="ss-feat"><div class="ss-feat-text"><span class="ss-num" dir="ltr">03</span><h3>迁移 cookie，切换配置。</h3><p>支持以三种格式导入和导出 cookie，还可将网站的 cookie 保存为命名快照，方便日后切换回来。</p><ul class="ss-list"><li>JSON（兼容常见 cookie 编辑器的导出结构）、Netscape cookies.txt 以及 Cookie 请求标头</li><li>复制到剪贴板或下载为文件</li><li>导入预览：可导入数量、解析错误以及属于其他网站的 cookie</li><li>命名快照：将网站的 cookie 保存在本地，以后随时应用</li></ul></div>
+<figure class="ss-shot"><div class="ss-frame"><img src="/assets/cookieloom/03-export-import-snapshots-1600.webp" srcset="/assets/cookieloom/03-export-import-snapshots-800.webp 800w, /assets/cookieloom/03-export-import-snapshots-1600.webp 1600w" sizes="(min-width: 60rem) 40rem, 100vw" width="1600" height="1000" alt="Cookieloom 的导出面板、带预览的导入面板，以及包含命名配置的快照面板" loading="lazy" decoding="async"></div></figure></div>
+<div class="ss-feat flip"><div class="ss-feat-text"><span class="ss-num" dir="ltr">04</span><h3>深色浅色随心选，键盘操作无障碍。</h3><p>无论是紧凑的弹出窗口，还是宽敞的整页标签视图，Cookieloom 都能贴合你的工作方式。</p><ul class="ss-list"><li>深色与浅色主题，一键切换</li><li>支持键盘操作，每个控件都有清晰可见的焦点指示</li><li>弹出窗口或整页标签</li></ul></div>
+<figure class="ss-shot"><div class="ss-frame"><img src="/assets/cookieloom/04-dark-light-keyboard-1600.webp" srcset="/assets/cookieloom/04-dark-light-keyboard-800.webp 800w, /assets/cookieloom/04-dark-light-keyboard-1600.webp 1600w" sizes="(min-width: 60rem) 40rem, 100vw" width="1600" height="1000" alt="深色主题与浅色主题的 Cookieloom 并排展示" loading="lazy" decoding="async"></div></figure></div>
+</div></section>
+<section class="ss-sect" id="privacy" aria-labelledby="priv-h"><div class="wrap"><div class="cl-priv">
+<div>
+<div class="ss-head" style="margin-block-end:0"><p class="ss-eyebrow">隐私优先的设计</p><h2 id="priv-h">你的 cookie 只留在你的设备上。</h2><p class="ss-lede">无数据分析、无广告、无远程代码、无需账号。你的 cookie 绝不会离开你的设备。</p></div>
+<ul class="cl-points"><li><h3>数据不出浏览器</h3><p>Cookie、快照和设置均存储在浏览器本地。</p></li><li><h3>仅验证许可证</h3><p>唯一的网络请求是通过 Polar.sh 进行的 Pro 许可证验证，且只发送你的许可证密钥。</p></li><li><h3>无内容脚本</h3><p>Cookieloom 不注入任何内容脚本，也不读取页面内容。</p></li><li><h3>像对待密码一样对待导出文件</h3><p>导出的 cookie 可能包含会话令牌，请只分享给你信任的人。</p></li></ul>
+<a class="cl-textlink" href="/cookieloom/privacy/" hreflang="en">阅读 Cookieloom 隐私政策<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+</div>
+<figure class="ss-shot"><div class="ss-frame"><img src="/assets/cookieloom/05-private-and-pro-1600.webp" srcset="/assets/cookieloom/05-private-and-pro-800.webp 800w, /assets/cookieloom/05-private-and-pro-1600.webp 1600w" sizes="(min-width: 60rem) 30rem, 100vw" width="1600" height="1000" alt="Cookieloom 的“升级到 Pro”对话框，对比 Free 版与 Pro 版功能" loading="lazy" decoding="async"></div></figure>
+</div></div></section>
+<section class="ss-sect" id="pricing" aria-labelledby="price-h"><div class="wrap">
+<div class="ss-head"><p class="ss-eyebrow">价格</p><h2 id="price-h">基础功能免费，Pro 一次付费。</h2><p class="ss-lede">无需订阅。Cookieloom Pro 是一次性买断的终身许可证。</p></div>
+<div class="ss-plans cl-plans">
+<div class="ss-plan"><h3>Cookieloom Free</h3><p class="ss-price"><b dir="ltr">$0</b><span>免费</span></p><ul class="ss-list"><li>查看、编辑、搜索和删除 cookie</li><li>支持 3 种格式导入和导出</li><li>分区（CHIPS）cookie</li><li>每个域 1 个快照</li></ul><p class="cl-plan-status">即将上架 Chrome 应用商店</p></div>
+<div class="ss-plan best"><h3>Cookieloom Pro</h3><p class="ss-price"><b dir="ltr">$9</b><span>一次付费，终身有效</span></p><ul class="ss-list"><li>包含 Free 版全部功能</li><li>每个域的快照数量不限</li><li>一键切换配置，支持撤销</li><li>应用快照前预览差异</li><li>Cookie Lock：当网站或脚本修改或删除受保护的 cookie 时，自动将其恢复</li></ul><p class="cl-plan-status">即将上架 Chrome 应用商店</p></div>
+</div>
+<p class="ss-fine">Pro 版在扩展内通过 Polar.sh 结账页面购买和激活。价格由结账页面设定，可能以你的当地货币显示。</p>
+</div></section>
+<section class="ss-sect" id="faq" aria-labelledby="faq-h"><div class="wrap ss-faq-grid">
+<div class="ss-head"><p class="ss-eyebrow">常见问题</p><h2 id="faq-h">关于 Cookieloom 的问题</h2></div>
+<div class="ss-faq"><details open><summary>Cookieloom 什么时候上架 Chrome 应用商店？</summary><p>Cookieloom 即将上架 Chrome 应用商店，目前尚未发布。上架后，本页面会提供商店链接。</p></details><details><summary>我的 cookie 会离开我的设备吗？</summary><p>不会。Cookieloom 完全在你的设备上运行，扩展绝不会传输你的 cookie。唯一的网络请求是通过 Polar.sh 进行的 Pro 许可证验证，且只发送你的许可证密钥。</p></details><details><summary>Cookieloom 支持分区（CHIPS）cookie 吗？</summary><p>支持。分区 cookie 会带有“已分区”标签，你可以在编辑器中设置分区键的顶级站点和跨站祖先标志。</p></details><details><summary>支持哪些导入和导出格式？</summary><p>JSON（兼容常见 cookie 编辑器的导出结构）、Netscape cookies.txt 以及 Cookie 请求标头。Netscape 和标头格式会丢失 SameSite 或分区数据，因此若要无损导出，建议使用 JSON。</p></details><details><summary>Cookieloom Pro 增加了哪些功能？</summary><p>每个域的快照数量不限（Free 版包含 1 个）、支持撤销的一键配置切换、应用快照前的差异预览，以及 Cookie Lock：当网站或脚本修改或删除受保护的 cookie 时，自动将其恢复。</p></details><details><summary>Pro 版是订阅制吗？</summary><p>不是。Cookieloom Pro 是 $9 一次性买断的终身许可证。</p></details><details><summary>为什么 Cookieloom 需要访问所有网站？</summary><p>浏览器的 cookies API 仅对扩展已获授权的主机有效，而且 Cookie Lock 必须能在没有打开任何弹出窗口时恢复受保护的 cookie。Cookieloom 不注入任何内容脚本，也不读取页面内容。</p></details></div>
+</div></section>
+<section class="ss-final" aria-labelledby="final-h"><div class="wrap"><div class="ss-final-box">
+<img src="/assets/cookieloom/icon-128.png" width="128" height="128" alt="" decoding="async">
+<h2 id="final-h">让你的 cookie 始终属于你的 cookie 管理器</h2><p>Cookieloom 即将上架 Chrome 应用商店。有问题？欢迎来信。</p>
+<p class="ss-cta"><span class="cl-status">即将上架 Chrome 应用商店</span><a class="btn ghost" href="/cookieloom/privacy/" hreflang="en">隐私政策</a><a class="btn ghost" href="mailto:support@theknackapps.com">support@theknackapps.com</a></p>
+</div></div></section>
+</main>
+<footer class="foot"><div class="wrap foot-in">
+<div class="foot-brand"><a class="wordmark" href="/zh/" aria-label="TheKnack 首页"><svg viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4v28M27 4 9.500 19.500 27 32"/></svg><span>TheKnack</span></a><p>独立的应用、游戏和网络产品工作室。</p></div>
+<div><h2>Cookieloom</h2><ul><li><a href="/cookieloom/privacy/" hreflang="en">隐私政策</a></li><li><a href="mailto:support@theknackapps.com">支持</a></li></ul></div>
+<div><h2>工作室</h2><ul><li><a href="/zh/">TheKnack 首页</a></li><li><a href="/zh/#apps">全部应用</a></li><li><a href="/zh/tools/">网页工具</a></li><li><a href="/zh/about/">关于</a></li></ul></div>
+<div><h2>联系我们</h2><ul><li><a href="mailto:support@theknackapps.com">support@theknackapps.com</a></li></ul></div>
+<p class="foot-note"><span>本网站不设置任何 Cookie，也不运行任何分析统计。</span><span>© 2026 TheKnack</span></p></div></footer>
+</body>
+</html>
