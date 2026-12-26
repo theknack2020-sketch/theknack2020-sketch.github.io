@@ -2,3 +2,7 @@ User-agent: *
 Allow: /
 
 Sitemap: https://theknackapps.com/sitemap.xml
+
+# AI agents: concise index https://theknackapps.com/llms.txt
+# AI agents: full catalog https://theknackapps.com/llms-full.txt
+# AI agents: JSON catalog https://theknackapps.com/catalog.json
