@@ -53,7 +53,7 @@ TheKnack (theknackapps.com) publishes small, focused apps for iPhone and iPad, f
 - [Shrinkora: Video Compressor](https://theknackapps.com/shrinkora/): Compresses a video on your iPhone so it fits the size limit of where you are sending it.
 - [Tidora: Clean Photos by Month](https://theknackapps.com/tidora/): Clears the camera roll one month at a time: swipe to keep or delete, then confirm.
 - [WrenchLog: Car Maintenance Log](https://theknackapps.com/wrenchlog/): A car maintenance log with a VIN decoder and safety recall checks against the NHTSA database.
-- [TV Valet: Universal Remote](https://theknackapps.com/tv-valet/): A universal remote for LG, Samsung, Google TV, Android TV and Philips TVs over your own Wi-Fi, in obsidian and machined titanium. TV Valet Pro: $4.99/month or $39.99/year. App Store: https://apps.apple.com/app/id6843641898
+- [TV Valet: Universal Remote](https://theknackapps.com/tv-valet/): A universal remote for LG, Samsung, Google TV, Android TV and Philips TVs over your own Wi-Fi, in obsidian and machined titanium.
 
 ### Family & pets
 

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-26T16:53:39Z",
+  "updated_at": "2026-12-26T17:53:11Z",
   "studio": {
     "name": "TheKnack",
     "url": "https://theknackapps.com/",
@@ -2376,13 +2376,38 @@
         {
           "heading": "New in version 3.1",
           "paragraphs": [
-            "Version 3.1 adds four things to the reader and to its narration of all 86 books and 1,649 chapters."
+            "Version 3.1 adds four things to the reader and to its narration of all 86 books and 1,649 chapters.",
+            "All 86 books and 1,649 chapters are read aloud. From version 3.1, while the narration plays, a Live Activity shows the line being read on the Lock Screen and in the Dynamic Island, with play, pause and skip controls.",
+            "Two widgets for the Home Screen and the Lock Screen show a verse a day: one from the lost books, and one from the King James Bible. A tap opens the verse.",
+            "Where one book quotes or retells another, such as 1 Enoch and Jude, or Genesis and Jubilees, the two passages open side by side. Touch and hold the verse and choose Parallel Passages, or use the line at the end of the chapter.",
+            "Turn on iCloud Sync to keep bookmarks, highlights, notes, reading places and plan progress in step across your Apple devices, in your own iCloud. It is optional and can be switched off in Settings."
           ],
-          "items": [
-            "Audio narration on the Lock Screen and in the Dynamic Island: All 86 books and 1,649 chapters are read aloud. From version 3.1, while the narration plays, a Live Activity shows the line being read on the Lock Screen and in the Dynamic Island, with play, pause and skip controls.",
-            "Daily Verse widgets: Two widgets for the Home Screen and the Lock Screen show a verse a day: one from the lost books, and one from the King James Bible. A tap opens the verse.",
-            "41 canon-verified parallel study pairs: Where one book quotes or retells another, such as 1 Enoch and Jude, or Genesis and Jubilees, the two passages open side by side. Touch and hold the verse and choose Parallel Passages, or use the line at the end of the chapter.",
-            "Optional iCloud sync: Turn on iCloud Sync to keep bookmarks, highlights, notes, reading places and plan progress in step across your Apple devices, in your own iCloud. It is optional and can be switched off in Settings."
+          "items": [],
+          "subsections": [
+            {
+              "name": "Audio narration on the Lock Screen and in the Dynamic Island",
+              "points": [
+                "All 86 books and 1,649 chapters are read aloud. From version 3.1, while the narration plays, a Live Activity shows the line being read on the Lock Screen and in the Dynamic Island, with play, pause and skip controls."
+              ]
+            },
+            {
+              "name": "Daily Verse widgets",
+              "points": [
+                "Two widgets for the Home Screen and the Lock Screen show a verse a day: one from the lost books, and one from the King James Bible. A tap opens the verse."
+              ]
+            },
+            {
+              "name": "41 canon-verified parallel study pairs",
+              "points": [
+                "Where one book quotes or retells another, such as 1 Enoch and Jude, or Genesis and Jubilees, the two passages open side by side. Touch and hold the verse and choose Parallel Passages, or use the line at the end of the chapter."
+              ]
+            },
+            {
+              "name": "Optional iCloud sync",
+              "points": [
+                "Turn on iCloud Sync to keep bookmarks, highlights, notes, reading places and plan progress in step across your Apple devices, in your own iCloud. It is optional and can be switched off in Settings."
+              ]
+            }
           ]
         },
         {
@@ -4290,31 +4315,76 @@
       "platforms": "iPhone and iPad",
       "requires": "iOS 26.0 or later; iPadOS 26.0 or later on iPad",
       "app_store_category": "",
-      "app_languages": "English",
+      "app_languages": "",
       "version": "1.0",
-      "price": "Free to download. TV Valet Pro: $4.99 per month or $39.99 per year, auto-renewing subscriptions. No Lifetime purchase.",
-      "download_price": "Free",
+      "price": "Free to download. TV Valet Pro: $4.99 per month or $39.99 per year. No Lifetime purchase.",
+      "download_price": "",
       "offline": "",
       "account": "",
       "data_collected": "None. No telemetry, no analytics, no ads, no accounts and no third-party tracking.",
-      "extra_facts": {
-        "supported_tvs": "LG webOS, Samsung Tizen, Google TV / Android TV, Philips JointSpace / Titan, plus a built-in Demo TV",
-        "connection": "Local Wi-Fi network only, discovered with Bonjour. No cloud relay."
-      },
+      "extra_facts": {},
       "features": [
         {
-          "heading": "What's new in v2",
+          "heading": "Obsidian and machined titanium",
+          "paragraphs": [
+            "TV Valet v2 is finished like a precision instrument. The directional pad is a machined dial with fine knurling and an amber ring that lights up on the key you press; buttons, cards and rows are plates of the same titanium. Dark mode sits on deep obsidian, and Light mode is brushed silver. Every screen uses the same material: setup, the remote, apps, typing, the TV list, settings, plans, widgets and the Lock Screen remote."
+          ],
+          "items": [],
+          "subsections": []
+        },
+        {
+          "heading": "What it does",
           "paragraphs": [],
           "items": [
-            "A new Obsidian & Titanium look, matched to the new app icon: a machined dial for the directional pad, with an amber active state, and keys, cards and rows as plates of the same material.",
-            "Dark mode by default, with a brushed silver Light mode; choose Auto, Light or Dark in Settings.",
-            "Home Screen and Lock Screen widgets, a Lock Screen remote, and Shortcuts and Siri intents for power, volume, mute, keys and apps.",
-            "More dependable connections: a TV that gets a new address from the router is found again, presses are no longer lost in dead connections, and a dropped connection is noticed and reconnected.",
-            "Clearer pairing and wake-up: a Samsung that wakes up is no longer shown as asleep, a TV that forgot the phone asks to be paired again, and Wake is offered only where it can work.",
-            "The yearly plan is shown first, marked “Best value” with the saving worked out from the App Store’s own prices.",
-            "No ads, no account, no tracking: control stays on your local network."
+            "TV Valet searches your local network with Bonjour and lists the TVs that answer.",
+            "Pair by accepting the prompt on the TV or by typing the code the TV shows, depending on the TV.",
+            "No TV found? Enter the TV’s address by hand.",
+            "A short live test confirms the TV responds before you start.",
+            "The machined dial or a touchpad for arrows, OK, Back and Home.",
+            "Power, volume, mute, channels, inputs, playback and the TV’s color keys, where the TV supports them.",
+            "Type on the TV with the iPhone keyboard, and open the TV’s apps from a grid of tiles.",
+            "Group your TVs into rooms such as Living Room or Bedroom.",
+            "Home Screen widgets for volume, mute, play or pause and power.",
+            "A Lock Screen remote with volume, mute, play or pause and power.",
+            "Shortcuts and Siri intents to press a key, change the volume, mute, turn a TV on or off, or open an app on the TV.",
+            "A practice TV built into the app, so you can try the remote before pairing a real TV.",
+            "It sends nothing to your network."
           ],
-          "subsections": []
+          "subsections": [
+            {
+              "name": "Find and pair on your Wi-Fi",
+              "points": [
+                "TV Valet searches your local network with Bonjour and lists the TVs that answer.",
+                "Pair by accepting the prompt on the TV or by typing the code the TV shows, depending on the TV.",
+                "No TV found? Enter the TV’s address by hand.",
+                "A short live test confirms the TV responds before you start."
+              ]
+            },
+            {
+              "name": "The whole remote",
+              "points": [
+                "The machined dial or a touchpad for arrows, OK, Back and Home.",
+                "Power, volume, mute, channels, inputs, playback and the TV’s color keys, where the TV supports them.",
+                "Type on the TV with the iPhone keyboard, and open the TV’s apps from a grid of tiles.",
+                "Group your TVs into rooms such as Living Room or Bedroom."
+              ]
+            },
+            {
+              "name": "Widgets, Lock Screen, Shortcuts and Siri",
+              "points": [
+                "Home Screen widgets for volume, mute, play or pause and power.",
+                "A Lock Screen remote with volume, mute, play or pause and power.",
+                "Shortcuts and Siri intents to press a key, change the volume, mute, turn a TV on or off, or open an app on the TV."
+              ]
+            },
+            {
+              "name": "Demo TV",
+              "points": [
+                "A practice TV built into the app, so you can try the remote before pairing a real TV.",
+                "It sends nothing to your network."
+              ]
+            }
+          ]
         }
       ],
       "faq": [
