@@ -30,8 +30,8 @@ Ethiopian Bible: Lost Books is an English Bible reader for iPhone and iPad that 
 - Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad; macOS 14.0 or later on a Mac with an Apple M1 chip or later; visionOS 1.0 or later on Apple Vision
 - App Store category: Books (also listed under Reference)
 - App language: English
-- Current version: 3.0.0
-- Price: Free to download. Everything listed under Included works without the Full Library. The Full Library is optional; its purchase options and the price in your currency are shown in the app and on the App Store before you confirm.
+- Current version: 3.1.0
+- Price: Free to download. Everything listed under Included works without the Full Library. The Full Library is an optional subscription: $4.99 a month or $44.99 a year, with a 7-day free trial for readers who have not used one before. There is no Lifetime option for new sales; readers who bought the one-time Full Library unlock keep permanent access. The price in your currency is shown in the app and on the App Store before you confirm.
 - Works without a connection: Reading, yes: the whole library is on the device. Listening, once a book is downloaded; otherwise the narration streams.
 - Account needed: No. There is no account and no ads.
 - Data collected: None. The App Store privacy label says Data Not Collected.
@@ -41,6 +41,11 @@ Ethiopian Bible: Lost Books is an English Bible reader for iPhone and iPad that 
 
 Features:
 
+- New in version 3.1: Version 3.1 adds four things to the reader and to its narration of all 86 books and 1,649 chapters.
+  - Audio narration on the Lock Screen and in the Dynamic Island: All 86 books and 1,649 chapters are read aloud. From version 3.1, while the narration plays, a Live Activity shows the line being read on the Lock Screen and in the Dynamic Island, with play, pause and skip controls.
+  - Daily Verse widgets: Two widgets for the Home Screen and the Lock Screen show a verse a day: one from the lost books, and one from the King James Bible. A tap opens the verse.
+  - 41 canon-verified parallel study pairs: Where one book quotes or retells another, such as 1 Enoch and Jude, or Genesis and Jubilees, the two passages open side by side. Touch and hold the verse and choose Parallel Passages, or use the line at the end of the chapter.
+  - Optional iCloud sync: Turn on iCloud Sync to keep bookmarks, highlights, notes, reading places and plan progress in step across your Apple devices, in your own iCloud. It is optional and can be switched off in Settings.
 - Listen: every book read aloud
   - Running times
 - What it does
@@ -72,6 +77,14 @@ Questions and answers:
   A: Yes. 6,959 margin notes by the 1611 translators sit beside the Old Testament verses they explain, and their preface is included in full, without the Full Library.
 - Q: Is it the complete 88-book Ethiopian Bible?
   A: No. Some books of the Ethiopian canon have never been published in full in English, so the app does not claim 88 books; the Canon Map shows which books are in it, which are partial and which are missing.
+- Q: How much does the Full Library cost?
+  A: The Full Library is an optional subscription: $4.99 a month or $44.99 a year, with a 7-day free trial for readers who have not used one before. There is no Lifetime option for new sales. Readers who bought the one-time Full Library unlock keep permanent access.
+- Q: Does it sync with iCloud?
+  A: If you want it to. With iCloud Sync on, bookmarks, highlights, notes, reading places and plan progress stay in step across your Apple devices through your own iCloud, where we cannot see them. The switch is in Settings, and without iCloud everything still works and stays on the device.
+- Q: Are there widgets?
+  A: Yes, from version 3.1: two Daily Verse widgets for the Home Screen and the Lock Screen, one with a verse a day from the lost books and one from the King James Bible. A tap opens the verse.
+- Q: What are the parallel passages?
+  A: Version 3.1 adds 41 canon-verified parallel study pairs, such as 1 Enoch and Jude, and Genesis and Jubilees. Touch and hold a verse and choose Parallel Passages, or use the line at the end of the chapter, and the two passages open together.
 
 #### Septuagint LXX: Old Testament
 
