@@ -526,7 +526,7 @@ Questions and answers:
 
 #### Caliper: Level, Ruler & Angle
 
-Caliper 2.0 is a pocket precision toolbox for iPhone, rebuilt in brushed titanium and glowing amber glass. It brings together a 1-Axis, Bullseye and Surface spirit level, a dual-jaw Vernier caliper with a ruler you calibrate against a bank card, a Touch Protractor and an energy-averaged dB sound meter, with guided Jobs and a measurement log you can export as CSV or PDF. It opens in Dark mode by default, and a brushed aluminum Light mode is a tap away in Settings.
+Upcoming in 2.0.0. Caliper 2.0 is a pocket precision toolbox for iPhone, rebuilt in brushed titanium and glowing amber glass. It brings together a 1-Axis, Bullseye and Surface spirit level, a dual-jaw Vernier caliper with a ruler you calibrate against a bank card, a Touch Protractor and an energy-averaged dB sound meter, with guided Jobs and a measurement log you can export as CSV or PDF. It opens in Dark mode by default, and a brushed aluminum Light mode is a tap away in Settings.
 
 - Page: https://theknackapps.com/caliper/
 - Category on theknackapps.com: Everyday tools
@@ -545,12 +545,12 @@ Features:
 
 - Upcoming in 2.0.0 — A new titanium and amber glass design: Caliper 2.0 is rebuilt in brushed titanium and glowing amber glass, matched to the new app icon. Dark mode is the default, on an obsidian bench; Light mode uses brushed aluminum. Amber marks what is live or true: the vial glows when a reading is level. Large numerals, clear marks, and support for Increase Contrast, Reduce Motion and VoiceOver make every reading easy to see.
 - What it does
-  - Spirit level: Three faces: 1-Axis along any edge, Bullseye for flat surfaces, and Surface. A tone and haptic feedback at 0.0°, each with its own switch. Set a relative zero, or hold a reading to freeze it. The direction of the low side is now shown correctly.
-  - Ruler and Vernier caliper: An on-screen ruler in mm, cm or inches, with sixteenths of an inch. Dual-jaw caliper: move the two jaws around a small object and read the distance between them on the vernier scale. Calibrate the ruler against a bank card.
-  - Angle and Touch Protractor: Incline readout in degrees, percent, x:12 and mm/m, including roof pitch and grade. Angle finder with a reference zero. Touch Protractor: put the corner on the hub, then swing the arms with your fingers.
+  - Spirit level: Three faces: 1-Axis along any edge, (Upcoming in 2.0.0) Bullseye for flat surfaces, and Surface. Upcoming in 2.0.0. A tone and haptic feedback at 0.0°, each with its own switch. Upcoming in 2.0.0. Set a relative zero, or hold a reading to freeze it. Upcoming in 2.0.0. The direction of the low side is now shown correctly.
+  - Ruler and Vernier caliper: An on-screen ruler in mm, cm or inches, with sixteenths of an inch. Upcoming in 2.0.0. Dual-jaw caliper: move the two jaws around a small object and read the distance between them on the vernier scale. Calibrate the ruler against a bank card.
+  - Angle and Touch Protractor: Incline readout in degrees, percent, x:12 and mm/m, including roof pitch and grade. Angle finder with a reference zero. Upcoming in 2.0.0. Touch Protractor: put the corner on the hub, then swing the arms with your fingers.
   - Sound meter: A quick decibel check of the room, with lowest, energy-averaged and peak levels. Audio is measured on your device and never recorded.
   - Guided Jobs: Hang a Picture, Level a Shelf, Roof Pitch and Level Furniture walk you through the job step by step and save the result.
-  - Measurement log: Keep your readings, add a photo and a note, and group them into projects. Export the log as CSV or PDF with Caliper Pro.
+  - Measurement log: Keep your readings, add a photo and a note, and group them into projects. Upcoming in 2.0.0. Export the log as CSV or PDF with Caliper Pro.
 
 Questions and answers:
 
@@ -561,11 +561,11 @@ Questions and answers:
 - Q: What does Caliper Pro add?
   A: Every guided Job, the unlimited measurement log with projects, CSV and PDF export, and precision calibration. The four instruments are free, and the free log keeps your most recent 25 readings.
 - Q: What is new in Caliper 2.0?
-  A: A new brushed titanium and amber glass design, Bullseye and Surface level modes, a corrected level direction, a tone and haptic feedback at 0.0°, dual-jaw Vernier caliper, the Touch Protractor, and CSV or PDF export of the log.
+  A: Upcoming in 2.0.0. A new brushed titanium and amber glass design, Bullseye and Surface level modes, a corrected level direction, a tone and haptic feedback at 0.0°, dual-jaw Vernier caliper, the Touch Protractor, and CSV or PDF export of the log.
 - Q: Is my data private?
   A: Yes. Caliper has zero telemetry, no ads and no accounts, and collects no data. Measurements stay on your device.
 - Q: Can I use Caliper in Light mode?
-  A: Yes. Caliper 2.0 opens in Dark mode by default; choose Auto, Day or Night in Settings. Light mode uses brushed aluminum.
+  A: Upcoming in 2.0.0. Yes. Caliper 2.0 opens in Dark mode by default; choose Auto, Day or Night in Settings. Light mode uses brushed aluminum.
 
 #### Ratora
 

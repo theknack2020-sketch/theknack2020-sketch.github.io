@@ -12,7 +12,7 @@ TheKnack (theknackapps.com) publishes small, focused apps for iPhone and iPad, f
 - [dB Meter: Decibel Sound Level](https://theknackapps.com/db-meter/): A sound level meter in dBA that keeps measuring with the screen locked and adds up today’s noise dose. App Store: https://apps.apple.com/app/id6760597296
 - [NoBuy: No Spend Day Tracker](https://theknackapps.com/no-buy/): Tracks no-spend days with one question each night, plus an urge timer and a waiting list. App Store: https://apps.apple.com/app/id6760716822
 - [FanWake: Flash & Light Alarm](https://theknackapps.com/fanwake/): An alarm clock whose screen flashes between two colors you pick, with an optional flashlight. App Store: https://apps.apple.com/app/id6760596100
-- [Caliper: Level, Ruler & Angle](https://theknackapps.com/caliper/): A spirit level, Vernier caliper and ruler, Touch Protractor and sound meter, rebuilt in titanium and amber glass. Caliper Pro: $4.99/month or $39.99/year, 7-day free trial. App Store: https://apps.apple.com/app/id6794116622
+- [Caliper: Level, Ruler & Angle](https://theknackapps.com/caliper/): A spirit level, Vernier caliper and ruler, Touch Protractor and sound meter. Upcoming in 2.0.0: rebuilt in titanium and amber glass. Caliper Pro: $4.99/month or $39.99/year, 7-day free trial. App Store: https://apps.apple.com/app/id6794116622
 
 ## All 33 iOS apps by category
 
@@ -47,7 +47,7 @@ TheKnack (theknackapps.com) publishes small, focused apps for iPhone and iPad, f
 
 - [dB Meter: Decibel Sound Level](https://theknackapps.com/db-meter/): A sound level meter in dBA that keeps measuring with the screen locked and adds up today’s noise dose.
 - [FanWake: Flash & Light Alarm](https://theknackapps.com/fanwake/): An alarm clock whose screen flashes between two colors you pick, with an optional flashlight.
-- [Caliper: Level, Ruler & Angle](https://theknackapps.com/caliper/): A spirit level, Vernier caliper and ruler, Touch Protractor and sound meter, rebuilt in titanium and amber glass.
+- [Caliper: Level, Ruler & Angle](https://theknackapps.com/caliper/): A spirit level, Vernier caliper and ruler, Touch Protractor and sound meter. Upcoming in 2.0.0: rebuilt in titanium and amber glass.
 - [Ratora](https://theknackapps.com/ratora/): A unit converter for 14 unit families that shows the answer as you type.
 - [did I? - Daily Check Reminder](https://theknackapps.com/did-i/): Confirms everyday checks, such as locking the door, with one tap that records the time and, with location on, the place.
 - [Shrinkora: Video Compressor](https://theknackapps.com/shrinkora/): Compresses a video on your iPhone so it fits the size limit of where you are sending it.

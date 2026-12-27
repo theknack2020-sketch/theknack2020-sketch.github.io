@@ -3934,8 +3934,8 @@
       "slug": "caliper",
       "name": "Caliper: Level, Ruler & Angle",
       "category": "Everyday tools",
-      "summary": "A spirit level, Vernier caliper and ruler, Touch Protractor and sound meter, rebuilt in titanium and amber glass.",
-      "description": "Caliper 2.0 is a pocket precision toolbox for iPhone, rebuilt in brushed titanium and glowing amber glass. It brings together a 1-Axis, Bullseye and Surface spirit level, a dual-jaw Vernier caliper with a ruler you calibrate against a bank card, a Touch Protractor and an energy-averaged dB sound meter, with guided Jobs and a measurement log you can export as CSV or PDF. It opens in Dark mode by default, and a brushed aluminum Light mode is a tap away in Settings.",
+      "summary": "A spirit level, Vernier caliper and ruler, Touch Protractor and sound meter. Upcoming in 2.0.0: rebuilt in titanium and amber glass.",
+      "description": "Upcoming in 2.0.0. Caliper 2.0 is a pocket precision toolbox for iPhone, rebuilt in brushed titanium and glowing amber glass. It brings together a 1-Axis, Bullseye and Surface spirit level, a dual-jaw Vernier caliper with a ruler you calibrate against a bank card, a Touch Protractor and an energy-averaged dB sound meter, with guided Jobs and a measurement log you can export as CSV or PDF. It opens in Dark mode by default, and a brushed aluminum Light mode is a tap away in Settings.",
       "url": "https://theknackapps.com/caliper/",
       "app_store_url": "https://apps.apple.com/app/id6794116622",
       "app_store_id": "6794116622",
@@ -3953,7 +3953,7 @@
       "extra_facts": {},
       "features": [
         {
-          "heading": "A new titanium and amber glass design",
+          "heading": "Upcoming in 2.0.0 — A new titanium and amber glass design",
           "paragraphs": [
             "Caliper 2.0 is rebuilt in brushed titanium and glowing amber glass, matched to the new app icon. Dark mode is the default, on an obsidian bench; Light mode uses brushed aluminum. Amber marks what is live or true: the vial glows when a reading is level. Large numerals, clear marks, and support for Increase Contrast, Reduce Motion and VoiceOver make every reading easy to see."
           ],
@@ -3964,37 +3964,37 @@
           "heading": "What it does",
           "paragraphs": [],
           "items": [
-            "Three faces: 1-Axis along any edge, Bullseye for flat surfaces, and Surface.",
-            "A tone and haptic feedback at 0.0°, each with its own switch.",
-            "Set a relative zero, or hold a reading to freeze it.",
-            "The direction of the low side is now shown correctly.",
+            "Three faces: 1-Axis along any edge, (Upcoming in 2.0.0) Bullseye for flat surfaces, and Surface.",
+            "Upcoming in 2.0.0. A tone and haptic feedback at 0.0°, each with its own switch.",
+            "Upcoming in 2.0.0. Set a relative zero, or hold a reading to freeze it.",
+            "Upcoming in 2.0.0. The direction of the low side is now shown correctly.",
             "An on-screen ruler in mm, cm or inches, with sixteenths of an inch.",
-            "Dual-jaw caliper: move the two jaws around a small object and read the distance between them on the vernier scale.",
+            "Upcoming in 2.0.0. Dual-jaw caliper: move the two jaws around a small object and read the distance between them on the vernier scale.",
             "Calibrate the ruler against a bank card.",
             "Incline readout in degrees, percent, x:12 and mm/m, including roof pitch and grade.",
             "Angle finder with a reference zero.",
-            "Touch Protractor: put the corner on the hub, then swing the arms with your fingers.",
+            "Upcoming in 2.0.0. Touch Protractor: put the corner on the hub, then swing the arms with your fingers.",
             "A quick decibel check of the room, with lowest, energy-averaged and peak levels.",
             "Audio is measured on your device and never recorded.",
             "Hang a Picture, Level a Shelf, Roof Pitch and Level Furniture walk you through the job step by step and save the result.",
             "Keep your readings, add a photo and a note, and group them into projects.",
-            "Export the log as CSV or PDF with Caliper Pro."
+            "Upcoming in 2.0.0. Export the log as CSV or PDF with Caliper Pro."
           ],
           "subsections": [
             {
               "name": "Spirit level",
               "points": [
-                "Three faces: 1-Axis along any edge, Bullseye for flat surfaces, and Surface.",
-                "A tone and haptic feedback at 0.0°, each with its own switch.",
-                "Set a relative zero, or hold a reading to freeze it.",
-                "The direction of the low side is now shown correctly."
+                "Three faces: 1-Axis along any edge, (Upcoming in 2.0.0) Bullseye for flat surfaces, and Surface.",
+                "Upcoming in 2.0.0. A tone and haptic feedback at 0.0°, each with its own switch.",
+                "Upcoming in 2.0.0. Set a relative zero, or hold a reading to freeze it.",
+                "Upcoming in 2.0.0. The direction of the low side is now shown correctly."
               ]
             },
             {
               "name": "Ruler and Vernier caliper",
               "points": [
                 "An on-screen ruler in mm, cm or inches, with sixteenths of an inch.",
-                "Dual-jaw caliper: move the two jaws around a small object and read the distance between them on the vernier scale.",
+                "Upcoming in 2.0.0. Dual-jaw caliper: move the two jaws around a small object and read the distance between them on the vernier scale.",
                 "Calibrate the ruler against a bank card."
               ]
             },
@@ -4003,7 +4003,7 @@
               "points": [
                 "Incline readout in degrees, percent, x:12 and mm/m, including roof pitch and grade.",
                 "Angle finder with a reference zero.",
-                "Touch Protractor: put the corner on the hub, then swing the arms with your fingers."
+                "Upcoming in 2.0.0. Touch Protractor: put the corner on the hub, then swing the arms with your fingers."
               ]
             },
             {
@@ -4023,7 +4023,7 @@
               "name": "Measurement log",
               "points": [
                 "Keep your readings, add a photo and a note, and group them into projects.",
-                "Export the log as CSV or PDF with Caliper Pro."
+                "Upcoming in 2.0.0. Export the log as CSV or PDF with Caliper Pro."
               ]
             }
           ]
@@ -4044,7 +4044,7 @@
         },
         {
           "question": "What is new in Caliper 2.0?",
-          "answer": "A new brushed titanium and amber glass design, Bullseye and Surface level modes, a corrected level direction, a tone and haptic feedback at 0.0°, dual-jaw Vernier caliper, the Touch Protractor, and CSV or PDF export of the log."
+          "answer": "Upcoming in 2.0.0. A new brushed titanium and amber glass design, Bullseye and Surface level modes, a corrected level direction, a tone and haptic feedback at 0.0°, dual-jaw Vernier caliper, the Touch Protractor, and CSV or PDF export of the log."
         },
         {
           "question": "Is my data private?",
@@ -4052,7 +4052,7 @@
         },
         {
           "question": "Can I use Caliper in Light mode?",
-          "answer": "Yes. Caliper 2.0 opens in Dark mode by default; choose Auto, Day or Night in Settings. Light mode uses brushed aluminum."
+          "answer": "Upcoming in 2.0.0. Yes. Caliper 2.0 opens in Dark mode by default; choose Auto, Day or Night in Settings. Light mode uses brushed aluminum."
         }
       ],
       "legal": {
@@ -4076,7 +4076,7 @@
         "nl": "https://theknackapps.com/nl/caliper/",
         "pl": "https://theknackapps.com/pl/caliper/"
       },
-      "page_title": "Caliper 2.0: Level, Ruler & Angle — titanium & amber glass"
+      "page_title": "Caliper: Level, Ruler & Angle"
     },
     {
       "slug": "ratora",
