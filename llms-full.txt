@@ -286,7 +286,7 @@ Micro Journal is an app for iPhone and iPad: a journal for one sentence a day, w
 - Current version: 2.3.0
 - Price: Free to download. The price of any optional purchase, in your currency, is shown in the app and on the App Store before you confirm.
 - Data collected: None. The App Store privacy label says Data Not Collected.
-- Legal and support: privacy policy: https://theknackapps.com/microjournal-privacy/support.html
+- Legal and support: privacy policy: https://theknackapps.com/microjournal-privacy/; support: https://theknackapps.com/microjournal-privacy/support.html; terms: https://theknackapps.com/microjournal-privacy/terms.html
 - Localized pages: es https://theknackapps.com/es/micro-journal/, de https://theknackapps.com/de/micro-journal/, fr https://theknackapps.com/fr/micro-journal/, ja https://theknackapps.com/ja/micro-journal/, pt https://theknackapps.com/pt/micro-journal/, tr https://theknackapps.com/tr/micro-journal/, zh https://theknackapps.com/zh/micro-journal/, ar https://theknackapps.com/ar/micro-journal/, ru https://theknackapps.com/ru/micro-journal/, ko https://theknackapps.com/ko/micro-journal/, it https://theknackapps.com/it/micro-journal/, id https://theknackapps.com/id/micro-journal/, nl https://theknackapps.com/nl/micro-journal/, pl https://theknackapps.com/pl/micro-journal/
 
 #### Tendril Habits
@@ -442,7 +442,7 @@ dB Meter is a sound level meter for iPhone and iPad: it shows the level around y
 - Account needed: No. There is no account and no ads.
 - Data collected: None declared: the app’s privacy manifest lists no collected data and no tracking.
 - Measures: With dB Meter open or with the screen locked, up to 8 hours per measurement.
-- Legal and support: privacy policy: https://theknackapps.com/dbmeter-privacy/support/
+- Legal and support: privacy policy: https://theknackapps.com/dbmeter-privacy/privacy/; support: https://theknackapps.com/dbmeter-privacy/support/; terms: https://theknackapps.com/dbmeter-privacy/terms/
 - Localized pages: es https://theknackapps.com/es/db-meter/, de https://theknackapps.com/de/db-meter/, fr https://theknackapps.com/fr/db-meter/, ja https://theknackapps.com/ja/db-meter/, pt https://theknackapps.com/pt/db-meter/, tr https://theknackapps.com/tr/db-meter/, zh https://theknackapps.com/zh/db-meter/, ar https://theknackapps.com/ar/db-meter/, ru https://theknackapps.com/ru/db-meter/, ko https://theknackapps.com/ko/db-meter/, it https://theknackapps.com/it/db-meter/, id https://theknackapps.com/id/db-meter/, nl https://theknackapps.com/nl/db-meter/, pl https://theknackapps.com/pl/db-meter/
 
 Features:
@@ -597,7 +597,7 @@ did I? is an app for iPhone that confirms everyday checks, such as locking the d
 - Current version: 1.3.0
 - Price: Free to download. The price of any optional purchase, in your currency, is shown in the app and on the App Store before you confirm.
 - Data collected: None. The App Store privacy label says Data Not Collected.
-- Legal and support: privacy policy: https://theknackapps.com/didi-privacy/support.html
+- Legal and support: privacy policy: https://theknackapps.com/didi-privacy/; support: https://theknackapps.com/didi-privacy/support.html
 - Localized pages: es https://theknackapps.com/es/did-i/, de https://theknackapps.com/de/did-i/, fr https://theknackapps.com/fr/did-i/, ja https://theknackapps.com/ja/did-i/, pt https://theknackapps.com/pt/did-i/, tr https://theknackapps.com/tr/did-i/, zh https://theknackapps.com/zh/did-i/, ar https://theknackapps.com/ar/did-i/, ru https://theknackapps.com/ru/did-i/, ko https://theknackapps.com/ko/did-i/, it https://theknackapps.com/it/did-i/, id https://theknackapps.com/id/did-i/, nl https://theknackapps.com/nl/did-i/, pl https://theknackapps.com/pl/did-i/
 
 #### Shrinkora: Video Compressor

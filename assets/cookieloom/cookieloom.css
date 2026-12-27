@@ -14,8 +14,8 @@ body.ss { --ss: #b3a6ff; --ss2: #8b7cff; --ss-soft: rgba(139, 124, 255, .12); --
 [dir="rtl"] .ss h2 { letter-spacing: 0; line-height: 1.4; }
 
 /* buttons */
-.ss .btn.ss-primary { background: #7c5cff; color: #fff; border-color: #7c5cff; box-shadow: 0 10px 30px -12px rgba(124, 92, 255, .7); }
-.ss .btn.ss-primary:hover { background: #8f74ff; border-color: #8f74ff; }
+.ss .btn.ss-primary { background: #6d4de6; color: #fff; border-color: #6d4de6; box-shadow: 0 10px 30px -12px rgba(109, 77, 230, .7); }
+.ss .btn.ss-primary:hover { background: #5b49d6; border-color: #5b49d6; }
 .ss .btn svg { inline-size: 1.05em; block-size: 1.05em; }
 .ss-cta { display: flex; flex-wrap: wrap; gap: .75rem; margin: 0; }
 

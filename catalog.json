@@ -3196,7 +3196,9 @@
       "features": [],
       "faq": [],
       "legal": {
-        "privacy_policy": "https://theknackapps.com/microjournal-privacy/support.html"
+        "privacy_policy": "https://theknackapps.com/microjournal-privacy/",
+        "support": "https://theknackapps.com/microjournal-privacy/support.html",
+        "terms": "https://theknackapps.com/microjournal-privacy/terms.html"
       },
       "localized_urls": {
         "es": "https://theknackapps.com/es/micro-journal/",
@@ -3741,7 +3743,9 @@
         }
       ],
       "legal": {
-        "privacy_policy": "https://theknackapps.com/dbmeter-privacy/support/"
+        "privacy_policy": "https://theknackapps.com/dbmeter-privacy/privacy/",
+        "support": "https://theknackapps.com/dbmeter-privacy/support/",
+        "terms": "https://theknackapps.com/dbmeter-privacy/terms/"
       },
       "localized_urls": {
         "es": "https://theknackapps.com/es/db-meter/",
@@ -4144,7 +4148,8 @@
       "features": [],
       "faq": [],
       "legal": {
-        "privacy_policy": "https://theknackapps.com/didi-privacy/support.html"
+        "privacy_policy": "https://theknackapps.com/didi-privacy/",
+        "support": "https://theknackapps.com/didi-privacy/support.html"
       },
       "localized_urls": {
         "es": "https://theknackapps.com/es/did-i/",
