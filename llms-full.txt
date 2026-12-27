@@ -30,7 +30,7 @@ Ethiopian Bible: Lost Books is an English Bible reader for iPhone and iPad that 
 - Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad; macOS 14.0 or later on a Mac with an Apple M1 chip or later; visionOS 1.0 or later on Apple Vision
 - App Store category: Books (also listed under Reference)
 - App language: English
-- Current version: 3.1.0
+- Current version: 3.0.0
 - Price: Free to download. Everything listed under Included works without the Full Library. The Full Library is an optional subscription: $4.99 a month or $44.99 a year, with a 7-day free trial for readers who have not used one before. There is no Lifetime option for new sales; readers who bought the one-time Full Library unlock keep permanent access. The price in your currency is shown in the app and on the App Store before you confirm.
 - Works without a connection: Reading, yes: the whole library is on the device. Listening, once a book is downloaded; otherwise the narration streams.
 - Account needed: No. There is no account and no ads.
@@ -41,7 +41,7 @@ Ethiopian Bible: Lost Books is an English Bible reader for iPhone and iPad that 
 
 Features:
 
-- New in version 3.1
+- Upcoming in version 3.1
   - Audio narration on the Lock Screen and in the Dynamic Island: All 86 books and 1,649 chapters are read aloud. From version 3.1, while the narration plays, a Live Activity shows the line being read on the Lock Screen and in the Dynamic Island, with play, pause and skip controls.
   - Daily Verse widgets: Two widgets for the Home Screen and the Lock Screen show a verse a day: one from the lost books, and one from the King James Bible. A tap opens the verse.
   - 41 canon-verified parallel study pairs: Where one book quotes or retells another, such as 1 Enoch and Jude, or Genesis and Jubilees, the two passages open side by side. Touch and hold the verse and choose Parallel Passages, or use the line at the end of the chapter.
@@ -535,7 +535,7 @@ Caliper 2.0 is a pocket precision toolbox for iPhone, rebuilt in brushed titaniu
 - Requires: iOS 17.0 or later
 - App Store category: Utilities
 - App language: English
-- Current version: 2.0.0
+- Current version: 1.1.0
 - Price: Free to download. Caliper Pro: $4.99 per month or $39.99 per year, each with a 7-day free trial.
 - Data collected: None. The App Store privacy label says Data Not Collected.
 - Legal and support: privacy policy: https://theknackapps.com/caliper/privacy-policy.html; support: https://theknackapps.com/caliper/support.html; terms: https://theknackapps.com/caliper/terms-of-use.html
@@ -543,7 +543,7 @@ Caliper 2.0 is a pocket precision toolbox for iPhone, rebuilt in brushed titaniu
 
 Features:
 
-- A new titanium and amber glass design: Caliper 2.0 is rebuilt in brushed titanium and glowing amber glass, matched to the new app icon. Dark mode is the default, on an obsidian bench; Light mode uses brushed aluminum. Amber marks what is live or true: the vial glows when a reading is level. Large numerals, clear marks, and support for Increase Contrast, Reduce Motion and VoiceOver make every reading easy to see.
+- Upcoming in 2.0.0 — A new titanium and amber glass design: Caliper 2.0 is rebuilt in brushed titanium and glowing amber glass, matched to the new app icon. Dark mode is the default, on an obsidian bench; Light mode uses brushed aluminum. Amber marks what is live or true: the vial glows when a reading is level. Large numerals, clear marks, and support for Increase Contrast, Reduce Motion and VoiceOver make every reading easy to see.
 - What it does
   - Spirit level: Three faces: 1-Axis along any edge, Bullseye for flat surfaces, and Surface. A tone and haptic feedback at 0.0°, each with its own switch. Set a relative zero, or hold a reading to freeze it. The direction of the low side is now shown correctly.
   - Ruler and Vernier caliper: An on-screen ruler in mm, cm or inches, with sixteenths of an inch. Dual-jaw caliper: move the two jaws around a small object and read the distance between them on the vernier scale. Calibrate the ruler against a bank card.
