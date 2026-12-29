@@ -653,27 +653,41 @@ WrenchLog is a car maintenance log for iPhone and iPad with a VIN decoder and sa
 
 #### TV Valet: Universal Remote
 
-TV Valet turns your iPhone or iPad into a universal remote for LG webOS, Samsung Tizen, Google TV, Android TV and Philips TVs. It finds your TV on your own Wi-Fi and talks to it directly over the local network, with no cloud relay in between. The v2 overhaul dresses every screen in obsidian and machined titanium with amber light, adds a brushed silver Light mode, and brings the remote to your Home Screen, Lock Screen, widgets, Shortcuts and Siri.
+TV Valet turns your iPhone or iPad into a universal remote for LG webOS, Samsung Tizen, Google TV, Android TV and Philips TVs. It finds your TV on your own Wi-Fi and talks to it directly over the local network, with no cloud relay in between. Version 1.0 gives you a machined dial, a touchpad, a number pad and a keyboard, sorts your TVs into rooms, and puts the remote on your Lock Screen, in widgets, in Shortcuts and in Siri.
 
 - Page: https://theknackapps.com/tv-valet/
 - Category on theknackapps.com: Everyday tools
 - App Store: https://apps.apple.com/app/id6843641898
 - Platforms: iPhone and iPad
 - Requires: iOS 26.0 or later; iPadOS 26.0 or later on iPad
+- App language: English
 - Current version: 1.0
-- Price: Free to download. TV Valet Pro: $4.99 per month with a 3-day free trial, or $39.99 per year with a 7-day free trial. No Lifetime purchase.
-- Data collected: None. No telemetry, no analytics, no ads, no accounts and no third-party tracking.
+- Price: Free to download. TV Valet Pro: $4.99 per month with a 3-day free trial, or $39.99 per year with a 7-day free trial.
+- Data collected: None. No telemetry, no analytics, no ads, no accounts and no third-party tracking. App Store privacy label: Data Not Collected.
 - Legal and support: privacy policy: https://theknackapps.com/tv-valet/privacy-policy.html; support: https://theknackapps.com/tv-valet/support.html; terms: https://theknackapps.com/tv-valet/terms-of-use.html
 - Localized pages: es https://theknackapps.com/es/tv-valet/, de https://theknackapps.com/de/tv-valet/, fr https://theknackapps.com/fr/tv-valet/, ja https://theknackapps.com/ja/tv-valet/, pt https://theknackapps.com/pt/tv-valet/, tr https://theknackapps.com/tr/tv-valet/, zh https://theknackapps.com/zh/tv-valet/, ar https://theknackapps.com/ar/tv-valet/, ru https://theknackapps.com/ru/tv-valet/, ko https://theknackapps.com/ko/tv-valet/, it https://theknackapps.com/it/tv-valet/, id https://theknackapps.com/id/tv-valet/, nl https://theknackapps.com/nl/tv-valet/, pl https://theknackapps.com/pl/tv-valet/
+- Localized privacy policy: es https://theknackapps.com/es/tv-valet/privacy-policy.html, de https://theknackapps.com/de/tv-valet/privacy-policy.html, fr https://theknackapps.com/fr/tv-valet/privacy-policy.html, ja https://theknackapps.com/ja/tv-valet/privacy-policy.html, pt https://theknackapps.com/pt/tv-valet/privacy-policy.html, tr https://theknackapps.com/tr/tv-valet/privacy-policy.html, zh https://theknackapps.com/zh/tv-valet/privacy-policy.html, ar https://theknackapps.com/ar/tv-valet/privacy-policy.html, ru https://theknackapps.com/ru/tv-valet/privacy-policy.html, ko https://theknackapps.com/ko/tv-valet/privacy-policy.html, it https://theknackapps.com/it/tv-valet/privacy-policy.html, id https://theknackapps.com/id/tv-valet/privacy-policy.html, nl https://theknackapps.com/nl/tv-valet/privacy-policy.html, pl https://theknackapps.com/pl/tv-valet/privacy-policy.html
+- Localized support: es https://theknackapps.com/es/tv-valet/support.html, de https://theknackapps.com/de/tv-valet/support.html, fr https://theknackapps.com/fr/tv-valet/support.html, ja https://theknackapps.com/ja/tv-valet/support.html, pt https://theknackapps.com/pt/tv-valet/support.html, tr https://theknackapps.com/tr/tv-valet/support.html, zh https://theknackapps.com/zh/tv-valet/support.html, ar https://theknackapps.com/ar/tv-valet/support.html, ru https://theknackapps.com/ru/tv-valet/support.html, ko https://theknackapps.com/ko/tv-valet/support.html, it https://theknackapps.com/it/tv-valet/support.html, id https://theknackapps.com/id/tv-valet/support.html, nl https://theknackapps.com/nl/tv-valet/support.html, pl https://theknackapps.com/pl/tv-valet/support.html
+- Localized terms: es https://theknackapps.com/es/tv-valet/terms-of-use.html, de https://theknackapps.com/de/tv-valet/terms-of-use.html, fr https://theknackapps.com/fr/tv-valet/terms-of-use.html, ja https://theknackapps.com/ja/tv-valet/terms-of-use.html, pt https://theknackapps.com/pt/tv-valet/terms-of-use.html, tr https://theknackapps.com/tr/tv-valet/terms-of-use.html, zh https://theknackapps.com/zh/tv-valet/terms-of-use.html, ar https://theknackapps.com/ar/tv-valet/terms-of-use.html, ru https://theknackapps.com/ru/tv-valet/terms-of-use.html, ko https://theknackapps.com/ko/tv-valet/terms-of-use.html, it https://theknackapps.com/it/tv-valet/terms-of-use.html, id https://theknackapps.com/id/tv-valet/terms-of-use.html, nl https://theknackapps.com/nl/tv-valet/terms-of-use.html, pl https://theknackapps.com/pl/tv-valet/terms-of-use.html
 
 Features:
 
-- Obsidian and machined titanium: TV Valet v2 is finished like a precision instrument. The directional pad is a machined dial with fine knurling and an amber ring that lights up on the key you press; buttons, cards and rows are plates of the same titanium. Dark mode sits on deep obsidian, and Light mode is brushed silver. Every screen uses the same material: setup, the remote, apps, typing, the TV list, settings, plans, widgets and the Lock Screen remote.
+- What TV Valet 1.0 brings: The first release puts the whole remote on your iPhone and iPad, from the dial under your thumb to the keys on your Lock Screen.
+  - A dial made for your thumb: Arrows and OK sit on one machined titanium dial with an amber ring. Back, Home, volume, mute, playback and input are right beside it, and you can feel each press.
+  - A remote on the Lock Screen: Show a TV on the Lock Screen as a Live Activity, with volume, mute, play or pause and power. On supported iPhone models it appears in the Dynamic Island too.
+  - Touchpad: Swipe to move, tap to select and scroll long lists with two fingers.
+  - Number pad: Digits, channels, guide and the four color keys, where the TV takes them.
+  - Keyboard: Type searches and sign-ins on the TV with the keyboard of your iPhone or iPad.
+  - Rooms: Sort your TVs into rooms such as Living Room and Bedroom, and switch between them.
+  - Widgets and controls: Home Screen widgets for the remote, volume or power, and Control Center controls for power, volume and mute.
+  - Left-handed mode: Moves the volume keys under your left thumb. Set it for each TV.
+- Obsidian and machined titanium: TV Valet is finished like a precision instrument. The directional pad is a machined dial with fine knurling and an amber ring; buttons, cards and rows are plates of the same titanium. The Dark theme sits on deep obsidian, and the Light theme is brushed silver. TV Valet opens in Dark; choose Auto, Light or Dark in Settings.
 - What it does
-  - Find and pair on your Wi-Fi: TV Valet searches your local network with Bonjour and lists the TVs that answer. Pair by accepting the prompt on the TV or by typing the code the TV shows, depending on the TV. No TV found? Enter the TV’s address by hand. A short live test confirms the TV responds before you start.
-  - The whole remote: The machined dial or a touchpad for arrows, OK, Back and Home. Power, volume, mute, channels, inputs, playback and the TV’s color keys, where the TV supports them. Type on the TV with the iPhone keyboard, and open the TV’s apps from a grid of tiles. Group your TVs into rooms such as Living Room or Bedroom.
-  - Widgets, Lock Screen, Shortcuts and Siri: Home Screen widgets for volume, mute, play or pause and power. A Lock Screen remote with volume, mute, play or pause and power. Shortcuts and Siri intents to press a key, change the volume, mute, turn a TV on or off, or open an app on the TV.
+  - Find and pair on your Wi-Fi: TV Valet searches your local network with Bonjour and lists the TVs that answer. Pair by accepting the prompt on the TV or by typing the code the TV shows, depending on the TV. No TV found? Enter the TV’s address by hand. A short live test confirms the TV responds before you start. If the router gives a TV a new address, TV Valet finds it again. If a connection drops, it reconnects. When a TV is asleep, TV Valet says so and offers Wake where the TV allows it.
+  - The whole remote: The machined dial or a touchpad for arrows, OK, Back and Home. Power, volume, mute, channels, inputs, playback and the TV’s color keys, where the TV supports them. Type on the TV with the iPhone keyboard, and open the TV’s apps from a grid of tiles. Group your TVs into rooms such as Living Room or Bedroom. A left-handed layout with the volume keys on the left, set for each TV.
+  - Widgets, Lock Screen, Shortcuts and Siri: Home Screen widgets: one with power, mute, volume, Home, Back, play or pause and input, and small ones for volume or power. A Lock Screen remote, shown as a Live Activity, with volume, mute, play or pause and power. Control Center controls for power, volume and mute. Shortcuts and Siri intents to press a key, change the volume, mute, turn a TV on or off, or open an app on the TV.
   - Demo TV: A practice TV built into the app, so you can try the remote before pairing a real TV. It sends nothing to your network.
+- TV Valet on iPad: On iPad, the dial, volume and playback keys stay on one side while apps, numbers, the touchpad or typing open beside them.
 
 Questions and answers:
 
@@ -681,14 +695,14 @@ Questions and answers:
   A: LG webOS, Samsung Tizen, Google TV / Android TV and Philips JointSpace / Titan TVs. A built-in Demo TV lets you try the remote without a real television.
 - Q: How much does TV Valet Pro cost?
   A: TV Valet Pro costs $4.99 per month or $39.99 per year. The annual plan starts with a 7-day free trial, and the monthly plan starts with a 3-day free trial. Both are auto-renewing subscriptions through the App Store, which shows the price in your local currency before you confirm.
-- Q: Is there a Lifetime purchase?
-  A: No. TV Valet Pro is offered only as a monthly or annual subscription.
+- Q: Can I control my TV from the Lock Screen?
+  A: Yes. Choose Show on Lock Screen for a TV, and a Live Activity puts volume, mute, play or pause and power on the Lock Screen of your iPhone or iPad. Your device may ask you to unlock it before a key works. A Live Activity stays active for up to eight hours, and you can show it again at any time.
 - Q: What is free, and what needs Pro?
   A: Finding, adding and pairing TVs is free for everyone. Using the remote, including the widgets, the Lock Screen remote, Shortcuts and Siri, needs TV Valet Pro.
 - Q: Does TV Valet need the internet or a cloud account?
   A: No. TV Valet controls your TV directly over your local Wi-Fi network, with no cloud relay and no account. Your iPhone or iPad and the TV only need to be on the same Wi-Fi.
 - Q: Is my data private?
-  A: Yes. TV Valet has zero telemetry, zero analytics, zero ads, zero accounts and zero third-party tracking. Nothing about your TVs or your presses leaves your local network.
+  A: Yes. TV Valet has zero telemetry, zero analytics, zero ads, zero accounts and zero third-party tracking. Nothing about your TVs or your presses leaves your local network. App Store privacy label: Data Not Collected.
 - Q: Can I use TV Valet in Light mode?
   A: Yes. TV Valet opens in Dark mode by default; choose Auto, Light or Dark in Settings. Light mode is brushed silver.
 - Q: How do I cancel my subscription?

@@ -18,7 +18,7 @@
 .tv-platform b { font-weight: 640; color: var(--ink); letter-spacing: -.005em; }
 .tv-platform span { color: var(--ink3); font-size: .9375rem; line-height: 1.45; }
 .tv-v2 .cal-plans { display: grid; gap: 1.25rem; grid-template-columns: minmax(0, 1fr); margin-block: 1.5rem 1.25rem; }
-@media (min-width: 40rem) { .tv-v2 .cal-plans { grid-template-columns: repeat(2, minmax(0, 22rem)); } }
+@media (min-width: 40rem) { .tv-v2 .cal-plans { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .tv-v2 .cal-plan { position: relative; padding: 1.6rem 1.5rem 1.5rem; border-radius: 1.35rem; border: 1px solid var(--line2); background: linear-gradient(180deg, #1b1e25, #121419); }
 .tv-v2 .cal-plan.best { border-color: var(--amber-line); background: linear-gradient(180deg, rgba(240, 162, 74, .10), #121419 62%); box-shadow: 0 30px 70px -42px rgba(240, 162, 74, .55); }
 .tv-v2 .cal-plan .tag { position: absolute; top: -.8rem; inset-inline-end: 1.25rem; padding: .18rem .7rem; border-radius: 999px; background: linear-gradient(180deg, #f7b463, #e08a2e); color: #1a1006; font-size: .8rem; font-weight: 700; letter-spacing: .02em; }
@@ -26,6 +26,42 @@
 .tv-v2 .cal-price { display: flex; align-items: baseline; gap: .5rem; margin: 0 0 .9rem; }
 .tv-v2 .cal-price b { font-size: clamp(2.25rem, 1.8rem + 1.6vw, 2.9rem); letter-spacing: -.04em; font-weight: 680; line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums; }
 .tv-v2 .cal-price span { color: var(--ink3); font-size: .95rem; }
-.tv-v2 .cal-trial { display: inline-block; margin: 0; padding: .2rem .65rem; border-radius: 999px; border: 1px solid var(--line2); color: var(--ink2); font-size: .875rem; }
+.tv-v2 .cal-trial { display: inline-block; margin: 0; padding: .3rem .8rem; border-radius: 1.1rem; border: 1px solid var(--line2); color: var(--ink2); font-size: .875rem; }
 .tv-v2 .cal-plan.best .cal-trial { border-color: var(--amber-line); color: #f6bd7a; }
 .tv-v2 .sect .note { color: var(--ink3); font-size: .95rem; }
+
+/* screenshot galleries: iPhone strip under the header, iPad strip inside the column */
+.tv-v2 .shot figure { margin: 0; }
+.tv-v2 .shot img { block-size: auto; background: #121419; }
+.tv-v2 .shot figcaption { margin-block-start: .85rem; color: var(--ink2); font-size: .9688rem; font-weight: 520; line-height: 1.4; }
+.tv-ipad .shots-head { padding-inline: 0; margin-block-end: .75rem; }
+.tv-ipad .shots-head h2 { font-size: clamp(1.625rem, 1.25rem + 1.4vw, 2.25rem); }
+.tv-ipad .shots { margin-block-start: 1.5rem; margin-inline: calc(-1 * var(--gut)); scroll-padding-inline: var(--gut); }
+.tv-ipad .shots-track { padding-inline: var(--gut); }
+.tv-ipad .shot { inline-size: min(74vw, 22.5rem); }
+.tv-ipad .shot img { border-radius: 1.25rem; }
+@media (min-width: 70rem) {
+  .tv-ipad .shots { margin-inline: 0; scroll-padding-inline: 0; border-radius: 1.25rem; }
+  .tv-ipad .shots-track { padding-inline: 1px; }
+}
+
+/* what 1.0 brings */
+.tv-cards { display: grid; gap: .9rem; grid-template-columns: minmax(0, 1fr); list-style: none; margin: 1.75rem 0 0; padding: 0; }
+.tv-card { display: flex; gap: 1.1rem; min-inline-size: 0; padding: 1.25rem; border-radius: 1.35rem; border: 1px solid var(--line2); background: linear-gradient(180deg, #1b1e25, #121419); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .05); overflow: hidden; }
+.tv-card h3 { margin: 0 0 .35rem; font-size: 1.125rem; font-weight: 620; letter-spacing: -.015em; color: var(--ink); }
+.tv-card p { margin: 0; color: var(--ink2); font-size: .9688rem; line-height: 1.5; }
+.tv-card-wide { flex-direction: column; gap: 0; padding: 0; }
+.tv-card-wide img { display: block; inline-size: 100%; block-size: auto; border-block-end: 1px solid var(--line2); }
+.tv-card-wide > div { padding: 1.35rem 1.4rem 1.5rem; }
+.tv-card-wide h3 { font-size: 1.3125rem; letter-spacing: -.022em; }
+.tv-ico { flex: none; display: grid; place-items: center; inline-size: 2.75rem; block-size: 2.75rem; border-radius: .85rem; border: 1px solid var(--amber-line); background: var(--amber-soft); color: #f6bd7a; }
+.tv-ico svg { inline-size: 1.4rem; block-size: 1.4rem; }
+@media (min-width: 48rem) {
+  .tv-cards { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1.1rem; }
+  .tv-card { grid-column: span 2; flex-direction: column; padding: 1.4rem; }
+  .tv-card-wide { grid-column: span 3; padding: 0; }
+}
+
+/* the two themes side by side */
+.tv-themes img { display: block; background: #121419; }
+@media (min-width: 40rem) { .tv-themes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
