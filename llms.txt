@@ -6,7 +6,7 @@ TheKnack (theknackapps.com) publishes small, focused apps for iPhone and iPad, f
 
 ## Flagship iOS apps
 
-- [Ethiopian Bible: Lost Books](https://theknackapps.com/ethiopian-bible/): An English Bible reader that reads every book aloud, from the King James Bible to the Book of Enoch. App Store: https://apps.apple.com/app/id6793595535
+- [Ethiopian Bible: Lost Books](https://theknackapps.com/ethiopian-bible/): An English Bible reader that reads every book aloud, from the King James Bible to the Book of Enoch. Version 3.1.0: 86 books and 115+ hours of narration, 41 parallel passage pairs, Daily Verse widgets and optional iCloud sync. App Store: https://apps.apple.com/app/id6793595535
 - [Septuagint LXX: Old Testament](https://theknackapps.com/septuagint/): The Greek Old Testament in Brenton’s English translation, with his Greek text beside it. App Store: https://apps.apple.com/app/id6799791328
 - [Migora: Migraine Tracker](https://theknackapps.com/migora/): A private migraine and headache diary that records the air pressure around your attacks. App Store: https://apps.apple.com/app/id6789600102
 - [dB Meter: Decibel Sound Level](https://theknackapps.com/db-meter/): A sound level meter in dBA that keeps measuring with the screen locked and adds up today’s noise dose. App Store: https://apps.apple.com/app/id6760597296
@@ -18,7 +18,7 @@ TheKnack (theknackapps.com) publishes small, focused apps for iPhone and iPad, f
 
 ### Faith & reading
 
-- [Ethiopian Bible: Lost Books](https://theknackapps.com/ethiopian-bible/): An English Bible reader that reads every book aloud, from the King James Bible to the Book of Enoch.
+- [Ethiopian Bible: Lost Books](https://theknackapps.com/ethiopian-bible/): An English Bible reader that reads every book aloud, from the King James Bible to the Book of Enoch. Version 3.1.0: 86 books and 115+ hours of narration, 41 parallel passage pairs, Daily Verse widgets and optional iCloud sync.
 - [Septuagint LXX: Old Testament](https://theknackapps.com/septuagint/): The Greek Old Testament in Brenton’s English translation, with his Greek text beside it.
 
 ### Health & fitness

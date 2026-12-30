@@ -1,0 +1,73 @@
+/* Ethiopian Bible product page: burgundy leather and gold */
+.eb-v31 { --accent: #e3b45f; --eb-gold: #f2ce7a; --eb-line: rgba(227, 180, 95, .34); --eb-soft: rgba(227, 180, 95, .12); --eb-plate: linear-gradient(150deg, #4a121d, #2a0c13 58%, #16090c); --eb-foil: linear-gradient(180deg, #f6d98f, #d9a441); }
+.eb-v31 .door { background: radial-gradient(60rem 34rem at 80% -10%, rgba(132, 28, 46, .52), transparent 72%), radial-gradient(36rem 26rem at 4% 30%, rgba(217, 164, 65, .08), transparent 70%); }
+.eb-v31 .app-icon { box-shadow: 0 0 0 1px var(--eb-line), 0 24px 48px -18px rgba(0, 0, 0, .9), 0 0 70px -14px rgba(160, 36, 56, .75); }
+.eb-v31 .app-meta { align-items: center; }
+.eb-badge { display: inline-flex; align-items: center; gap: .5rem; padding: .2rem .8rem; border: 1px solid var(--eb-line); border-radius: 999px; background: var(--eb-soft); color: var(--eb-gold); font-size: .875rem; font-weight: 600; }
+.eb-badge::before { content: ""; inline-size: .4rem; block-size: .4rem; background: var(--eb-gold); transform: rotate(45deg); }
+.eb-v31 .door-art { border-color: var(--eb-line); box-shadow: 0 50px 100px -60px rgba(150, 34, 52, .9); }
+.eb-v31 .door-art img { aspect-ratio: 3840 / 1646; }
+@media (max-width: 40rem) { .eb-v31 .door-art img { aspect-ratio: 3 / 2; } }
+
+/* the edition in numbers */
+.eb-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; margin: clamp(1.25rem, 3vw, 2rem) 0 0; overflow: hidden; border: 1px solid var(--eb-line); border-radius: 1.5rem; background: rgba(227, 180, 95, .2); }
+.door > .eb-stats { grid-column: 1 / -1; }
+.eb-stats div { display: flex; flex-direction: column; min-inline-size: 0; padding: 1.35rem 1.25rem 1.4rem; background: var(--eb-plate) #1f0a10; }
+.eb-stats div:first-child { grid-column: 1 / -1; }
+.eb-stats dd { order: -1; margin: 0 0 .45rem; color: var(--eb-gold); font-size: clamp(1.875rem, 1.45rem + 1.7vw, 2.75rem); font-weight: 620; line-height: 1.05; letter-spacing: -.035em; font-variant-numeric: tabular-nums; }
+.eb-stats dt { color: #dcc6ae; font-size: .9375rem; line-height: 1.42; }
+@media (min-width: 56rem) {
+  .eb-stats { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .eb-stats div { grid-column: span 3; padding: 1.6rem 1.75rem 1.7rem; }
+  .eb-stats div:first-child { grid-column: span 6; }
+  .eb-stats div:first-child dt { max-inline-size: 28rem; }
+}
+
+/* galleries */
+.eb-v31 .shot figure { margin: 0; }
+.eb-v31 .shot img { block-size: auto; background: #2a0c13; box-shadow: 0 0 0 1px var(--eb-line); }
+.eb-v31 .shot figcaption { margin-block-start: .85rem; color: var(--ink2); font-size: .9688rem; font-weight: 520; line-height: 1.4; }
+.eb-ipad .shots-head { padding-inline: 0; margin-block-end: .75rem; }
+.eb-ipad .shots-head h2 { font-size: clamp(1.625rem, 1.25rem + 1.4vw, 2.25rem); }
+.eb-ipad .shots { margin-block-start: 1.5rem; margin-inline: calc(-1 * var(--gut)); scroll-padding-inline: var(--gut); }
+.eb-ipad .shots-track { padding-inline: var(--gut); }
+.eb-ipad .shot { inline-size: min(74vw, 22.5rem); }
+.eb-ipad .shot img { border-radius: 1.25rem; }
+@media (min-width: 70rem) {
+  .eb-ipad .shots { margin-inline: 0; scroll-padding-inline: 0; border-radius: 1.25rem; }
+  .eb-ipad .shots-track { padding-inline: 1px; }
+}
+
+/* what 3.1 brings */
+.eb-cards { display: grid; gap: 1.1rem; grid-template-columns: minmax(0, 1fr); margin-block-start: 2rem; }
+.eb-v31 .eb-card { display: flex; flex-direction: column; min-inline-size: 0; overflow: hidden; border: 1px solid var(--eb-line); border-radius: 1.35rem; background: linear-gradient(180deg, #260c12, #14090c); }
+.eb-card > img, .eb-card > .eb-glyph { display: block; inline-size: 100%; block-size: auto; border-block-end: 1px solid var(--eb-line); }
+.eb-card > div { padding: 1.35rem 1.4rem 1.5rem; }
+.eb-v31 .eb-card h3 { margin: 0 0 .45rem; font-size: 1.25rem; letter-spacing: -.02em; }
+.eb-card p { margin: 0; line-height: 1.55; }
+.eb-card > .eb-glyph { display: grid; place-items: center; aspect-ratio: 3 / 2; padding: 0; background: radial-gradient(75% 90% at 50% 42%, #611825, #350d16 62%, #1c080c); color: var(--eb-gold); }
+.eb-glyph svg { inline-size: 42%; block-size: auto; filter: drop-shadow(0 14px 22px rgba(0, 0, 0, .55)); }
+@media (min-width: 48rem) {
+  .eb-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .eb-card:first-child { grid-column: 1 / -1; }
+  .eb-card:first-child > div { padding: 1.6rem 1.75rem 1.75rem; }
+}
+.eb-v31 .listen-art img { box-shadow: 0 0 0 1px var(--eb-line); }
+.eb-v31 .split :is(th, td):last-child { background: rgba(132, 28, 46, .2); }
+
+/* pricing */
+.eb-plans { display: grid; gap: 1.25rem; grid-template-columns: minmax(0, 1fr); margin-block: 1.75rem 1.25rem; }
+@media (min-width: 40rem) { .eb-plans { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.eb-plan { position: relative; padding: 1.6rem 1.5rem 1.5rem; border: 1px solid var(--line2); border-radius: 1.35rem; background: linear-gradient(180deg, #1d1315, #121012); }
+.eb-plan.best { border-color: rgba(227, 180, 95, .6); background: var(--eb-plate); box-shadow: 0 30px 70px -42px rgba(170, 40, 60, .9); }
+.eb-plan .tag { position: absolute; inset-block-start: -.8rem; inset-inline-end: 1.25rem; padding: .18rem .75rem; border-radius: 999px; background: var(--eb-foil); color: #3b1018; font-size: .8125rem; font-weight: 700; }
+.eb-v31 .eb-plan h3 { margin: 0 0 .7rem; color: var(--ink2); font-size: 1rem; font-weight: 600; letter-spacing: 0; }
+.eb-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .5rem; margin: 0 0 .9rem; }
+.eb-v31 .eb-price b { color: var(--ink); font-size: clamp(2.25rem, 1.8rem + 1.6vw, 2.9rem); font-weight: 680; line-height: 1; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.eb-plan.best .eb-price b { color: var(--eb-gold); }
+.eb-price span { color: var(--ink3); font-size: .95rem; }
+.eb-trial { margin: 0; font-size: .9375rem; line-height: 1.45; }
+.eb-plan.best :is(.eb-trial, .eb-price span) { color: #dcc6ae; }
+.eb-v31 .versions li:first-child .ver { color: var(--eb-gold); }
+
+@media print { .eb-stats, .eb-card, .eb-plan { background: none !important; } .eb-stats :is(dd, dt), .eb-badge, .eb-plan * { color: #000 !important; } .eb-ipad .shots, .eb-card > img, .eb-glyph { display: none !important; } }

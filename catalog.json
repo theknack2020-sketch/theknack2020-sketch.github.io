@@ -2363,21 +2363,23 @@
       "requires": "iOS 17.0 or later; iPadOS 17.0 or later on iPad; macOS 14.0 or later on a Mac with an Apple M1 chip or later; visionOS 1.0 or later on Apple Vision",
       "app_store_category": "Books (also listed under Reference)",
       "app_languages": "English",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "price": "Free to download. Everything listed under Included works without the Full Library. The Full Library is an optional subscription: $4.99 a month or $44.99 a year, with a 7-day free trial for readers who have not used one before. There is no Lifetime option for new sales; readers who bought the one-time Full Library unlock keep permanent access. The price in your currency is shown in the app and on the App Store before you confirm.",
       "download_price": "Free",
       "offline": "Reading, yes: the whole library is on the device. Listening, once a book is downloaded; otherwise the narration streams.",
       "account": "No. There is no account and no ads.",
       "data_collected": "None. The App Store privacy label says Data Not Collected.",
       "extra_facts": {
-        "Read aloud": "86 books, 1,649 chapters, more than 115 hours, in one computer-generated voice"
+        "Read aloud": "86 books, 1,649 chapters, more than 115 hours, in one computer-generated voice",
+        "In numbers": "81 books in the Tewahedo canon, all on the Canon Map, 72 can be read here in English, 3 of them in part; 86 books read aloud; 115+ hours of narration; 43,912 verses to read and search; 44,104 cross-references; 6,959 margin notes from 1611; 41 parallel passage pairs"
       },
       "features": [
         {
-          "heading": "Upcoming in version 3.1",
+          "heading": "What’s new in version 3.1",
           "paragraphs": [
-            "Version 3.1 adds four things to the reader and to its narration of all 86 books and 1,649 chapters.",
-            "All 86 books and 1,649 chapters are read aloud. From version 3.1, while the narration plays, a Live Activity shows the line being read on the Lock Screen and in the Dynamic Island, with play, pause and skip controls.",
+            "Version 3.1 dresses the whole app in burgundy leather and 24k gold, and adds four things to the reader and to its narration of all 86 books and 1,649 chapters.",
+            "A new look for iPhone and iPad, in light and dark: leather plates, gold numerals and interlaced hareg borders, drawn after the app’s seal, ፹፩, the Ge’ez numeral for 81.",
+            "All 86 books and 1,649 chapters are read aloud. While the narration plays, a Live Activity shows the line being read on the Lock Screen and in the Dynamic Island, with play, pause and skip controls. The Dynamic Island is available on supported iPhone models.",
             "Two widgets for the Home Screen and the Lock Screen show a verse a day: one from the lost books, and one from the King James Bible. A tap opens the verse.",
             "Where one book quotes or retells another, such as 1 Enoch and Jude, or Genesis and Jubilees, the two passages open side by side. Touch and hold the verse and choose Parallel Passages, or use the line at the end of the chapter.",
             "Turn on iCloud Sync to keep bookmarks, highlights, notes, reading places and plan progress in step across your Apple devices, in your own iCloud. It is optional and can be switched off in Settings."
@@ -2385,9 +2387,15 @@
           "items": [],
           "subsections": [
             {
+              "name": "Burgundy leather and 24k gold",
+              "points": [
+                "A new look for iPhone and iPad, in light and dark: leather plates, gold numerals and interlaced hareg borders, drawn after the app’s seal, ፹፩, the Ge’ez numeral for 81."
+              ]
+            },
+            {
               "name": "Audio narration on the Lock Screen and in the Dynamic Island",
               "points": [
-                "All 86 books and 1,649 chapters are read aloud. From version 3.1, while the narration plays, a Live Activity shows the line being read on the Lock Screen and in the Dynamic Island, with play, pause and skip controls."
+                "All 86 books and 1,649 chapters are read aloud. While the narration plays, a Live Activity shows the line being read on the Lock Screen and in the Dynamic Island, with play, pause and skip controls. The Dynamic Island is available on supported iPhone models."
               ]
             },
             {
@@ -2560,7 +2568,7 @@
         },
         {
           "question": "Are there widgets?",
-          "answer": "Yes, from version 3.1: two Daily Verse widgets for the Home Screen and the Lock Screen, one with a verse a day from the lost books and one from the King James Bible. A tap opens the verse."
+          "answer": "Yes: two Daily Verse widgets for the Home Screen and the Lock Screen, one with a verse a day from the lost books and one from the King James Bible. A tap opens the verse."
         },
         {
           "question": "What are the parallel passages?",
