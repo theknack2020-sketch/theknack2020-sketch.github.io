@@ -100,7 +100,7 @@ Septuagint LXX: Old Testament is an iPhone and iPad app for reading the Septuagi
 - App Store category: Reference (also listed under Books)
 - App language: English. The scripture can also be shown in Brenton’s Greek.
 - Current version: 2.0.0
-- Price: Free to download. Everything listed under Included works without Septuagint Pro. Septuagint Pro is optional; its purchase options and the price in your currency are shown in the app and on the App Store before you confirm.
+- Price: Free to download. Everything listed under Included works without Septuagint Pro. Septuagint Pro is an optional subscription: $39.99 a year or $4.99 a month, with a 7-day free trial for readers who have not used one before. The price in your currency is shown in the app and on the App Store before you confirm.
 - Works without a connection: Yes. The English and Greek text and the map are inside the app, and the app’s own code makes no network calls.
 - Account needed: No. There is no account and no ads, and the app asks for no permissions.
 - Data collected: None. The app’s privacy manifest declares no collected data and no tracking, and its App Store privacy answer is Data Not Collected.

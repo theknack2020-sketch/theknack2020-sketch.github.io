@@ -1,0 +1,18 @@
+/* Septuagint product page: pricing, sapphire and antique gold */
+[aria-labelledby="pricing"] :is(p, h3) { text-align: start; word-spacing: normal; }
+[aria-labelledby="pricing"] .lxx-trial, html:lang(ar) [aria-labelledby="pricing"] > p { text-wrap: balance; }
+.lxx-nb { white-space: nowrap; }
+.lxx-plans { display: grid; gap: 1.25rem; grid-template-columns: minmax(0, 1fr); margin-block: 1.75rem 1.25rem; }
+@media (min-width: 40rem) { .lxx-plans { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.lxx-plan { position: relative; padding: 1.6rem 1.5rem 1.5rem; border: 1px solid var(--line2); border-radius: 1.35rem; background: linear-gradient(180deg, #15171d, #101115); }
+.lxx-plan.best { border-color: rgba(217, 180, 98, .55); background: linear-gradient(150deg, #13296b, #0c1a47 58%, #0a1127); box-shadow: 0 30px 70px -42px rgba(50, 92, 210, .9); }
+.lxx-plan .tag { position: absolute; inset-block-start: -.8rem; inset-inline-end: 1.25rem; padding: .18rem .75rem; border-radius: 999px; background: linear-gradient(180deg, #f0d694, #cfa04a); color: #0d1a42; font-size: .8125rem; font-weight: 700; }
+.lxx-plan h3 { margin: 0 0 .7rem; color: var(--ink2); font-size: 1rem; font-weight: 600; letter-spacing: 0; }
+.lxx-plan .lxx-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .5rem; margin: 0 0 .9rem; }
+.lxx-price b { color: var(--ink); font-size: clamp(2.25rem, 1.8rem + 1.6vw, 2.9rem); font-weight: 680; line-height: 1; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.lxx-price span { color: var(--ink3); font-size: .95rem; }
+.lxx-plan .lxx-trial { margin: 0; font-size: .9375rem; line-height: 1.45; }
+.lxx-plan.best .lxx-price b { color: #ecc977; }
+.lxx-plan.best :is(h3, .lxx-trial, .lxx-price span) { color: #c9d3ee; }
+
+@media print { .lxx-plan { background: none !important; } .lxx-plan * { color: #000 !important; } }
