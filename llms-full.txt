@@ -355,8 +355,8 @@ NoBuy: No Spend Day Tracker is an iPhone and iPad app for no-spend and no-buy ch
 - Requires: iOS 17.0 or later; iPadOS 17.0 or later on iPad
 - App Store category: Finance (also listed under Lifestyle)
 - App language: English
-- Current version: 2.1.1
-- Price: Free to download. Everything listed under Included works without NoBuy Pro. NoBuy Pro is optional; its purchase options and the price in your currency are shown in the app and on the App Store before you confirm.
+- Current version: 2.2.0
+- Price: Free to download. Everything listed under Included works without NoBuy Pro. NoBuy Pro is an optional auto-renewing subscription: $4.99 a month or $39.99 a year, both with a 7-day free trial for new subscribers. Lifetime is no longer sold; if you bought the earlier one-time NoBuy Pro unlock, you keep Pro. The price in your currency is shown in the app and on the App Store before you confirm.
 - Works without a connection: Yes. Everything the app does runs on the device. Buying or restoring NoBuy Pro and the system rating request go through Apple, and web pages open only when you tap a link.
 - Account needed: No. There is no account, no bank connection and no ads.
 - Data collected: None. The App Store privacy label says Data Not Collected.
@@ -365,11 +365,18 @@ NoBuy: No Spend Day Tracker is an iPhone and iPad app for no-spend and no-buy ch
 
 Features:
 
+- What NoBuy 2.2 brings: Version 2.2 redraws NoBuy around its new icon on iPhone and iPad, and makes everyday use quicker to read and easier to correct.
+  - A new icon and a machined dial: The icon is an obsidian titanium chronometer with an emerald arc and a champagne-gold hand, and the dial in the app matches it: a metal bezel, an arc that glows in Dark Mode, and a gold hand that seats when you answer. The five dial finishes are redrawn to suit it.
+  - Undo on Today: Tapped the wrong answer? Undo it right there. The calendar still changes any day.
+  - Stats at a glance: Stats opens with your streak, your best streak and your no-spend rate, above clearer charts and a sharper yearly overview.
+  - Your challenge on the calendar: Your active challenge sits right under the month: see how far it has come, and change it there.
+  - An urge timer you can pause: Ten minutes on a dial, for the moment you want to buy. Pause it when you are interrupted, or reset it and start again.
+  - One design, every size: Every screen, the widgets and your milestone cards wear the icon’s colors, in light and dark. On iPad the calendar is larger and charts stand side by side when there is room, and at the largest text sizes the dial, calendar and buttons have more room.
 - What it does
-  - Every night: One question each night, answered No or Yes in the app or with one tap on the Home Screen widget; a kept day can also be marked from Control Center on iOS 18 or later, or by telling Siri “No spend day in NoBuy”. Kept days fill a dial that counts toward the next milestone: 7, 14, 30, 60, 100 days and beyond. Rent, bills, transport and groceries never break a streak: you mark the day “essentials only”. A wrong answer can be edited or deleted, and the evening reminder knows when you have already answered.
-  - When the urge hits: The urge timer runs ten minutes on a dial, started from the app or from Control Center on iOS 18 or later. The impulse checklist asks five questions before you buy, such as “Will I remember wanting it in a month?”, and you can add your own, remove or reorder them. The waiting list holds a thing for 24, 48 or 72 hours, with a reminder, before you decide.
-  - Your record: Your streak, your best streak and the month so far, with the calendar and the last 90 days. An estimate of what your current run has kept, from a typical spend day you enter, in your own currency; the total over every kept day is in Stats with NoBuy Pro. 12 achievements, from your first day to 365, and a milestone card in story or square size to share or save. Home Screen and Lock Screen widgets, Control Center buttons on iOS 18 or later, and Siri: “No spend day in NoBuy” and “Check my streak in NoBuy”. CSV export of every day on record, and erase at any time.
-  - With NoBuy Pro: Every day on record back to the first, and the analysis: monthly trend, weekday pattern, streak history chart, day breakdown and no-spend rate. Challenges of 14, 30, 60 or 100 days, or a length of your own up to 365 days.
+  - Every night: One question each night, answered No or Yes in the app or with one tap on the Home Screen widget; a kept day can also be marked from Control Center on iOS 18 or later, or by telling Siri “No spend day in NoBuy”. Kept days fill a dial that counts toward the next milestone: 7, 14, 30, 60, 100 days and beyond. Rent, bills, transport and groceries never break a streak: you mark the day “essentials only”. A wrong answer can be undone right on Today, any day can be changed in the calendar, and the evening reminder knows when you have already answered.
+  - When the urge hits: The urge timer runs ten minutes on a dial, started from the app or from Control Center on iOS 18 or later, and you can pause or reset it. The impulse checklist asks five questions before you buy, such as “Will I remember wanting it in a month?”, and you can add your own, remove or reorder them. The waiting list holds a thing for 24, 48 or 72 hours, with a reminder, before you decide.
+  - Your record: Stats opens with your streak, your best streak and your no-spend rate, followed by the month so far and the last 90 days. The calendar marks each day as kept, spent, essential or frozen, with your active challenge right under the month, where you can also change it. An estimate of what your current run has kept, from a typical spend day you enter, in your own currency; the total over every kept day is in Stats with NoBuy Pro. 12 achievements, from your first day to 365, and a milestone card in story or square size to share or save. Home Screen and Lock Screen widgets, Control Center buttons on iOS 18 or later, and Siri: “No spend day in NoBuy” and “Check my streak in NoBuy”. CSV export of every day on record, and erase at any time.
+  - With NoBuy Pro: Every day on record back to the first, and the analysis: monthly trend, weekday pattern, streak history chart, day breakdown, monthly no-spend rate and savings estimate. Challenges of 14, 30, 60 or 100 days, or a length of your own up to 365 days.
 - How it works: A day you answer No keeps your streak, and so does a day you mark “essentials only”. A streak freeze protects your streak for a day: one a month is included, and NoBuy Pro makes them unlimited. The milestones are 7, 14, 30, 60 and 100 days and beyond, and the achievements run to 365 days.
 
 Questions and answers:
@@ -379,7 +386,7 @@ Questions and answers:
 - Q: Is there an app with a waiting period before buying something?
   A: Yes. NoBuy’s waiting list holds a thing for 24, 48 or 72 hours with a reminder, then you decide. Without NoBuy Pro you can add up to 3 things at once from the list itself; NoBuy Pro opens the list.
 - Q: Does it have an urge timer for impulse spending?
-  A: Yes. The urge timer runs ten minutes on a dial, started from the app or from Control Center on iOS 18 or later. If you still want the thing afterward, you can put it on the waiting list.
+  A: Yes. The urge timer runs ten minutes on a dial, started from the app or from Control Center on iOS 18 or later, and you can pause or reset it. If you still want the thing afterward, you can put it on the waiting list.
 - Q: Do rent, bills and groceries break my streak?
   A: No. Mark the day “essentials only” and it keeps your streak; rent and bills, groceries and transport are built in as essentials.
 - Q: Can I track a no-buy year?
@@ -388,6 +395,8 @@ Questions and answers:
   A: No. There is no bank connection and no account: you answer one question a day, and everything stays on your device.
 - Q: Do I need NoBuy Pro?
   A: No. The nightly question, your streak, the calendar and the last 90 days, the urge timer, the impulse checklist, the waiting list, every widget and CSV export work without NoBuy Pro. NoBuy Pro adds your full history, the analysis, longer challenges, unlimited streak freezes and an open waiting list.
+- Q: How much does NoBuy Pro cost?
+  A: NoBuy Pro costs $4.99 a month or $39.99 a year, both with a 7-day free trial for new subscribers. These are US prices; the App Store shows your local price before you confirm. Lifetime is no longer sold, and people who bought the earlier one-time unlock keep Pro permanently.
 - Q: How do I find this NoBuy on the App Store?
   A: Its full name is NoBuy: No Spend Day Tracker and its App Store ID is 6760716822; the App Store link on this page opens it directly.
 

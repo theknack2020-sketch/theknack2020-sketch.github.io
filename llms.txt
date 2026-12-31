@@ -10,7 +10,7 @@ TheKnack (theknackapps.com) publishes small, focused apps for iPhone and iPad, f
 - [Septuagint LXX: Old Testament](https://theknackapps.com/septuagint/): The Greek Old Testament in Brenton’s English translation, with his Greek text beside it. App Store: https://apps.apple.com/app/id6799791328
 - [Migora: Migraine Tracker](https://theknackapps.com/migora/): A private migraine and headache diary that records the air pressure around your attacks. App Store: https://apps.apple.com/app/id6789600102
 - [dB Meter: Decibel Sound Level](https://theknackapps.com/db-meter/): A sound level meter in dBA that keeps measuring with the screen locked and adds up today’s noise dose. App Store: https://apps.apple.com/app/id6760597296
-- [NoBuy: No Spend Day Tracker](https://theknackapps.com/no-buy/): Tracks no-spend days with one question each night, plus an urge timer and a waiting list. App Store: https://apps.apple.com/app/id6760716822
+- [NoBuy: No Spend Day Tracker](https://theknackapps.com/no-buy/): Tracks no-spend days with one question each night, plus an urge timer and a waiting list. Version 2.2.0: a new icon and machined dial, Undo on Today, Stats that opens with your streak and no-spend rate, your challenge on the calendar, and an urge timer you can pause and reset. NoBuy Pro: $4.99/month or $39.99/year, 7-day free trial for new subscribers; Lifetime is no longer sold, and existing Lifetime owners keep Pro. App Store: https://apps.apple.com/app/id6760716822
 - [FanWake: Flash & Light Alarm](https://theknackapps.com/fanwake/): An alarm clock whose screen flashes between two colors you pick, with an optional flashlight. App Store: https://apps.apple.com/app/id6760596100
 - [Caliper: Level, Ruler & Angle](https://theknackapps.com/caliper/): A spirit level, Vernier caliper and ruler, Touch Protractor and sound meter. Upcoming in 2.0.0: rebuilt in titanium and amber glass. Caliper Pro: $4.99/month or $39.99/year, 7-day free trial. App Store: https://apps.apple.com/app/id6794116622
 
@@ -39,7 +39,7 @@ TheKnack (theknackapps.com) publishes small, focused apps for iPhone and iPad, f
 
 ### Money
 
-- [NoBuy: No Spend Day Tracker](https://theknackapps.com/no-buy/): Tracks no-spend days with one question each night, plus an urge timer and a waiting list.
+- [NoBuy: No Spend Day Tracker](https://theknackapps.com/no-buy/): Tracks no-spend days with one question each night, plus an urge timer and a waiting list. Version 2.2.0: a new icon and machined dial, Undo on Today, Stats that opens with your streak and no-spend rate, your challenge on the calendar, and an urge timer you can pause and reset. NoBuy Pro: $4.99/month or $39.99/year, 7-day free trial for new subscribers; Lifetime is no longer sold, and existing Lifetime owners keep Pro.
 - [ThingCost - Daily Cost Tracker](https://theknackapps.com/thingcost/): Shows the daily cost of the things you own: what you paid, divided by how long you have owned it.
 - [Cadora: Gift Readiness](https://theknackapps.com/cadora/): Keeps gift ideas for the people in your life and shows how ready you are for each occasion.
 

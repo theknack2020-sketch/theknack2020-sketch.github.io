@@ -3378,8 +3378,8 @@
       "requires": "iOS 17.0 or later; iPadOS 17.0 or later on iPad",
       "app_store_category": "Finance (also listed under Lifestyle)",
       "app_languages": "English",
-      "version": "2.1.1",
-      "price": "Free to download. Everything listed under Included works without NoBuy Pro. NoBuy Pro is optional; its purchase options and the price in your currency are shown in the app and on the App Store before you confirm.",
+      "version": "2.2.0",
+      "price": "Free to download. Everything listed under Included works without NoBuy Pro. NoBuy Pro is an optional auto-renewing subscription: $4.99 a month or $39.99 a year, both with a 7-day free trial for new subscribers. Lifetime is no longer sold; if you bought the earlier one-time NoBuy Pro unlock, you keep Pro. The price in your currency is shown in the app and on the App Store before you confirm.",
       "download_price": "Free",
       "offline": "Yes. Everything the app does runs on the device. Buying or restoring NoBuy Pro and the system rating request go through Apple, and web pages open only when you tap a link.",
       "account": "No. There is no account, no bank connection and no ads.",
@@ -3387,22 +3387,74 @@
       "extra_facts": {},
       "features": [
         {
+          "heading": "What NoBuy 2.2 brings",
+          "paragraphs": [
+            "Version 2.2 redraws NoBuy around its new icon on iPhone and iPad, and makes everyday use quicker to read and easier to correct.",
+            "The icon is an obsidian titanium chronometer with an emerald arc and a champagne-gold hand, and the dial in the app matches it: a metal bezel, an arc that glows in Dark Mode, and a gold hand that seats when you answer. The five dial finishes are redrawn to suit it.",
+            "Tapped the wrong answer? Undo it right there. The calendar still changes any day.",
+            "Stats opens with your streak, your best streak and your no-spend rate, above clearer charts and a sharper yearly overview.",
+            "Your active challenge sits right under the month: see how far it has come, and change it there.",
+            "Ten minutes on a dial, for the moment you want to buy. Pause it when you are interrupted, or reset it and start again.",
+            "Every screen, the widgets and your milestone cards wear the icon’s colors, in light and dark. On iPad the calendar is larger and charts stand side by side when there is room, and at the largest text sizes the dial, calendar and buttons have more room."
+          ],
+          "items": [],
+          "subsections": [
+            {
+              "name": "A new icon and a machined dial",
+              "points": [
+                "The icon is an obsidian titanium chronometer with an emerald arc and a champagne-gold hand, and the dial in the app matches it: a metal bezel, an arc that glows in Dark Mode, and a gold hand that seats when you answer. The five dial finishes are redrawn to suit it."
+              ]
+            },
+            {
+              "name": "Undo on Today",
+              "points": [
+                "Tapped the wrong answer? Undo it right there. The calendar still changes any day."
+              ]
+            },
+            {
+              "name": "Stats at a glance",
+              "points": [
+                "Stats opens with your streak, your best streak and your no-spend rate, above clearer charts and a sharper yearly overview."
+              ]
+            },
+            {
+              "name": "Your challenge on the calendar",
+              "points": [
+                "Your active challenge sits right under the month: see how far it has come, and change it there."
+              ]
+            },
+            {
+              "name": "An urge timer you can pause",
+              "points": [
+                "Ten minutes on a dial, for the moment you want to buy. Pause it when you are interrupted, or reset it and start again."
+              ]
+            },
+            {
+              "name": "One design, every size",
+              "points": [
+                "Every screen, the widgets and your milestone cards wear the icon’s colors, in light and dark. On iPad the calendar is larger and charts stand side by side when there is room, and at the largest text sizes the dial, calendar and buttons have more room."
+              ]
+            }
+          ]
+        },
+        {
           "heading": "What it does",
           "paragraphs": [],
           "items": [
             "One question each night, answered No or Yes in the app or with one tap on the Home Screen widget; a kept day can also be marked from Control Center on iOS 18 or later, or by telling Siri “No spend day in NoBuy”.",
             "Kept days fill a dial that counts toward the next milestone: 7, 14, 30, 60, 100 days and beyond.",
             "Rent, bills, transport and groceries never break a streak: you mark the day “essentials only”.",
-            "A wrong answer can be edited or deleted, and the evening reminder knows when you have already answered.",
-            "The urge timer runs ten minutes on a dial, started from the app or from Control Center on iOS 18 or later.",
+            "A wrong answer can be undone right on Today, any day can be changed in the calendar, and the evening reminder knows when you have already answered.",
+            "The urge timer runs ten minutes on a dial, started from the app or from Control Center on iOS 18 or later, and you can pause or reset it.",
             "The impulse checklist asks five questions before you buy, such as “Will I remember wanting it in a month?”, and you can add your own, remove or reorder them.",
             "The waiting list holds a thing for 24, 48 or 72 hours, with a reminder, before you decide.",
-            "Your streak, your best streak and the month so far, with the calendar and the last 90 days.",
+            "Stats opens with your streak, your best streak and your no-spend rate, followed by the month so far and the last 90 days.",
+            "The calendar marks each day as kept, spent, essential or frozen, with your active challenge right under the month, where you can also change it.",
             "An estimate of what your current run has kept, from a typical spend day you enter, in your own currency; the total over every kept day is in Stats with NoBuy Pro.",
             "12 achievements, from your first day to 365, and a milestone card in story or square size to share or save.",
             "Home Screen and Lock Screen widgets, Control Center buttons on iOS 18 or later, and Siri: “No spend day in NoBuy” and “Check my streak in NoBuy”.",
             "CSV export of every day on record, and erase at any time.",
-            "Every day on record back to the first, and the analysis: monthly trend, weekday pattern, streak history chart, day breakdown and no-spend rate.",
+            "Every day on record back to the first, and the analysis: monthly trend, weekday pattern, streak history chart, day breakdown, monthly no-spend rate and savings estimate.",
             "Challenges of 14, 30, 60 or 100 days, or a length of your own up to 365 days."
           ],
           "subsections": [
@@ -3412,13 +3464,13 @@
                 "One question each night, answered No or Yes in the app or with one tap on the Home Screen widget; a kept day can also be marked from Control Center on iOS 18 or later, or by telling Siri “No spend day in NoBuy”.",
                 "Kept days fill a dial that counts toward the next milestone: 7, 14, 30, 60, 100 days and beyond.",
                 "Rent, bills, transport and groceries never break a streak: you mark the day “essentials only”.",
-                "A wrong answer can be edited or deleted, and the evening reminder knows when you have already answered."
+                "A wrong answer can be undone right on Today, any day can be changed in the calendar, and the evening reminder knows when you have already answered."
               ]
             },
             {
               "name": "When the urge hits",
               "points": [
-                "The urge timer runs ten minutes on a dial, started from the app or from Control Center on iOS 18 or later.",
+                "The urge timer runs ten minutes on a dial, started from the app or from Control Center on iOS 18 or later, and you can pause or reset it.",
                 "The impulse checklist asks five questions before you buy, such as “Will I remember wanting it in a month?”, and you can add your own, remove or reorder them.",
                 "The waiting list holds a thing for 24, 48 or 72 hours, with a reminder, before you decide."
               ]
@@ -3426,7 +3478,8 @@
             {
               "name": "Your record",
               "points": [
-                "Your streak, your best streak and the month so far, with the calendar and the last 90 days.",
+                "Stats opens with your streak, your best streak and your no-spend rate, followed by the month so far and the last 90 days.",
+                "The calendar marks each day as kept, spent, essential or frozen, with your active challenge right under the month, where you can also change it.",
                 "An estimate of what your current run has kept, from a typical spend day you enter, in your own currency; the total over every kept day is in Stats with NoBuy Pro.",
                 "12 achievements, from your first day to 365, and a milestone card in story or square size to share or save.",
                 "Home Screen and Lock Screen widgets, Control Center buttons on iOS 18 or later, and Siri: “No spend day in NoBuy” and “Check my streak in NoBuy”.",
@@ -3436,7 +3489,7 @@
             {
               "name": "With NoBuy Pro",
               "points": [
-                "Every day on record back to the first, and the analysis: monthly trend, weekday pattern, streak history chart, day breakdown and no-spend rate.",
+                "Every day on record back to the first, and the analysis: monthly trend, weekday pattern, streak history chart, day breakdown, monthly no-spend rate and savings estimate.",
                 "Challenges of 14, 30, 60 or 100 days, or a length of your own up to 365 days."
               ]
             }
@@ -3464,7 +3517,7 @@
         },
         {
           "question": "Does it have an urge timer for impulse spending?",
-          "answer": "Yes. The urge timer runs ten minutes on a dial, started from the app or from Control Center on iOS 18 or later. If you still want the thing afterward, you can put it on the waiting list."
+          "answer": "Yes. The urge timer runs ten minutes on a dial, started from the app or from Control Center on iOS 18 or later, and you can pause or reset it. If you still want the thing afterward, you can put it on the waiting list."
         },
         {
           "question": "Do rent, bills and groceries break my streak?",
@@ -3481,6 +3534,10 @@
         {
           "question": "Do I need NoBuy Pro?",
           "answer": "No. The nightly question, your streak, the calendar and the last 90 days, the urge timer, the impulse checklist, the waiting list, every widget and CSV export work without NoBuy Pro. NoBuy Pro adds your full history, the analysis, longer challenges, unlimited streak freezes and an open waiting list."
+        },
+        {
+          "question": "How much does NoBuy Pro cost?",
+          "answer": "NoBuy Pro costs $4.99 a month or $39.99 a year, both with a 7-day free trial for new subscribers. These are US prices; the App Store shows your local price before you confirm. Lifetime is no longer sold, and people who bought the earlier one-time unlock keep Pro permanently."
         },
         {
           "question": "How do I find this NoBuy on the App Store?",
