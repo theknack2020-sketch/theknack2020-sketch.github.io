@@ -448,7 +448,7 @@ dB Meter is a sound level meter for iPhone and iPad: it shows the level around y
 - App Store category: Utilities
 - App language: English
 - Current version: 3.0.0
-- Price: Free to download. Everything listed under Included works without dB Meter Pro. dB Meter Pro is optional; its purchase options and the price in your currency are shown in the app and on the App Store before you confirm.
+- Price: Free to download. Everything listed under Included works without dB Meter Pro. dB Meter Pro is an optional auto-renewing subscription: $4.99 a month or $39.99 a year for new subscribers, with a 7-day free trial on the yearly plan. Existing subscribers keep their current price. Lifetime Pro is no longer sold, and people who bought it earlier keep dB Meter Pro. The price in your currency is shown in the app and on the App Store before you confirm.
 - Works without a connection: Yes. Everything the app does runs on the device. Buying or restoring dB Meter Pro and the system rating request go through Apple, and web pages open only when you tap a link.
 - Account needed: No. There is no account and no ads.
 - Data collected: None declared: the app’s privacy manifest lists no collected data and no tracking.
@@ -458,6 +458,13 @@ dB Meter is a sound level meter for iPhone and iPad: it shows the level around y
 
 Features:
 
+- Coming in dB Meter 3.1: Version 3.1.0 is coming soon and is now in App Review; the App Store still has 3.0.0. It will bring a new look on iPhone and iPad, built around the new titanium dial icon. Your saved measurements, clips, calibration and settings will carry over.
+  - The Titanium Arc Meter icon, and a design to match: The new icon is a titanium dial with a glowing arc from teal through yellow to coral. The app will follow it, with a titanium dial on the Meter in Light and Dark, and Automatic, Light or Dark to choose in Settings > Appearance. You will be able to pick the Titanium Arc or the Classic icon.
+  - You see that it is measuring: The Meter will show when it is measuring and for how long, with today’s dose, calibration and weighting close at hand.
+  - Filters in History: History will filter by noise level, or by Today, 7 days or 30 days. Search by level, dB value or date stays.
+  - A clearer end to each measurement: The result sheet will confirm that the measurement is saved, and offer View in History and Measure Again.
+  - Recordings and Settings: Each clip in Recordings will have a visible delete button, and Settings will have a What’s New row.
+  - Side by side on iPad, more room for larger text: iPad will have two-column layouts, and screens on iPhone and iPad will be improved for larger text.
 - What it does
   - Measure: One large reading in decibels, its zone in words (Quiet, Moderate, Loud, Very Loud, Dangerous) and an everyday comparison such as “Like a conversation or an office”. Under it: the minimum, the LEQ (energy average) and the maximum, and a graph of the last 60 seconds. Below what the microphone can hear the meter shows “<30”, and “OVER” when the input overloads. Until the first reading arrives it shows “--” and “Listening...”, not 0.0 dB; a measurement over 2 seconds that never gets a reading is not saved and says “No sound detected. Check microphone access.” Readings are in dBA without dB Meter Pro; dBC and dBZ come with dB Meter Pro. The peak in a measurement’s summary is always C-weighted. One haptic tap when the level crosses 85 dB, not again until it falls back below; it follows the Haptic Feedback switch in Settings.
   - Measure for hours: A measurement you start keeps running when the screen locks or you switch apps, up to 8 hours, without dB Meter Pro. On iPhone, a Live Activity on the Lock Screen and in the Dynamic Island shows the level, with a Stop button that stops and saves the measurement. While it runs, a summary is written every 10 seconds, so if iOS closes dB Meter the measurement up to that point is saved the next time you open it.
@@ -482,6 +489,8 @@ Questions and answers:
   A: It uploads nothing, and measuring saves only numbers. Audio is saved only when you record a clip with dB Meter Pro, and the clip leaves your device only in your own device backups or when you share it.
 - Q: What do I get without dB Meter Pro?
   A: The live meter in dBA with the minimum, LEQ and maximum, calibration, today’s noise dose, measuring with the screen locked, the last 7 days of history, widgets, Siri, the Control Center control and 2 of the 5 themes. dB Meter Pro adds dBC and dBZ, dose alerts and the NIOSH detail, charts, all your history, CSV export, audio clips and all 5 themes.
+- Q: How much does dB Meter Pro cost?
+  A: dB Meter Pro costs $4.99 a month or $39.99 a year for new subscribers. The yearly plan starts with a 7-day free trial for new subscribers; the monthly plan has no free trial. Existing subscribers keep their current price, and people who bought Lifetime Pro earlier keep dB Meter Pro. These are US prices; the App Store shows your local price before you confirm. dB Meter itself is free to download, and everything listed under Included works without dB Meter Pro.
 - Q: What can I do with Siri, widgets and Control Center?
   A: Ask “How loud is it with dB Meter” for a 3-second check, “Measure noise with dB Meter” to start measuring, or “What’s my noise dose in dB Meter” for today’s dose. A tap on a widget, or the Control Center control on iOS 18 and later, opens the Meter, and once setup is finished it starts measuring if the microphone is allowed.
 

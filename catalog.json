@@ -3674,7 +3674,7 @@
       "app_store_category": "Utilities",
       "app_languages": "English",
       "version": "3.0.0",
-      "price": "Free to download. Everything listed under Included works without dB Meter Pro. dB Meter Pro is optional; its purchase options and the price in your currency are shown in the app and on the App Store before you confirm.",
+      "price": "Free to download. Everything listed under Included works without dB Meter Pro. dB Meter Pro is an optional auto-renewing subscription: $4.99 a month or $39.99 a year for new subscribers, with a 7-day free trial on the yearly plan. Existing subscribers keep their current price. Lifetime Pro is no longer sold, and people who bought it earlier keep dB Meter Pro. The price in your currency is shown in the app and on the App Store before you confirm.",
       "download_price": "Free",
       "offline": "Yes. Everything the app does runs on the device. Buying or restoring dB Meter Pro and the system rating request go through Apple, and web pages open only when you tap a link.",
       "account": "No. There is no account and no ads.",
@@ -3683,6 +3683,57 @@
         "Measures": "With dB Meter open or with the screen locked, up to 8 hours per measurement."
       },
       "features": [
+        {
+          "heading": "Coming in dB Meter 3.1",
+          "paragraphs": [
+            "Version 3.1.0 is coming soon and is now in App Review; the App Store still has 3.0.0. It will bring a new look on iPhone and iPad, built around the new titanium dial icon. Your saved measurements, clips, calibration and settings will carry over.",
+            "The new icon is a titanium dial with a glowing arc from teal through yellow to coral. The app will follow it, with a titanium dial on the Meter in Light and Dark, and Automatic, Light or Dark to choose in Settings > Appearance. You will be able to pick the Titanium Arc or the Classic icon.",
+            "The Meter will show when it is measuring and for how long, with today’s dose, calibration and weighting close at hand.",
+            "History will filter by noise level, or by Today, 7 days or 30 days. Search by level, dB value or date stays.",
+            "The result sheet will confirm that the measurement is saved, and offer View in History and Measure Again.",
+            "Each clip in Recordings will have a visible delete button, and Settings will have a What’s New row.",
+            "iPad will have two-column layouts, and screens on iPhone and iPad will be improved for larger text."
+          ],
+          "items": [],
+          "subsections": [
+            {
+              "name": "The Titanium Arc Meter icon, and a design to match",
+              "points": [
+                "The new icon is a titanium dial with a glowing arc from teal through yellow to coral. The app will follow it, with a titanium dial on the Meter in Light and Dark, and Automatic, Light or Dark to choose in Settings > Appearance. You will be able to pick the Titanium Arc or the Classic icon."
+              ]
+            },
+            {
+              "name": "You see that it is measuring",
+              "points": [
+                "The Meter will show when it is measuring and for how long, with today’s dose, calibration and weighting close at hand."
+              ]
+            },
+            {
+              "name": "Filters in History",
+              "points": [
+                "History will filter by noise level, or by Today, 7 days or 30 days. Search by level, dB value or date stays."
+              ]
+            },
+            {
+              "name": "A clearer end to each measurement",
+              "points": [
+                "The result sheet will confirm that the measurement is saved, and offer View in History and Measure Again."
+              ]
+            },
+            {
+              "name": "Recordings and Settings",
+              "points": [
+                "Each clip in Recordings will have a visible delete button, and Settings will have a What’s New row."
+              ]
+            },
+            {
+              "name": "Side by side on iPad, more room for larger text",
+              "points": [
+                "iPad will have two-column layouts, and screens on iPhone and iPad will be improved for larger text."
+              ]
+            }
+          ]
+        },
         {
           "heading": "What it does",
           "paragraphs": [],
@@ -3801,6 +3852,10 @@
         {
           "question": "What do I get without dB Meter Pro?",
           "answer": "The live meter in dBA with the minimum, LEQ and maximum, calibration, today’s noise dose, measuring with the screen locked, the last 7 days of history, widgets, Siri, the Control Center control and 2 of the 5 themes. dB Meter Pro adds dBC and dBZ, dose alerts and the NIOSH detail, charts, all your history, CSV export, audio clips and all 5 themes."
+        },
+        {
+          "question": "How much does dB Meter Pro cost?",
+          "answer": "dB Meter Pro costs $4.99 a month or $39.99 a year for new subscribers. The yearly plan starts with a 7-day free trial for new subscribers; the monthly plan has no free trial. Existing subscribers keep their current price, and people who bought Lifetime Pro earlier keep dB Meter Pro. These are US prices; the App Store shows your local price before you confirm. dB Meter itself is free to download, and everything listed under Included works without dB Meter Pro."
         },
         {
           "question": "What can I do with Siri, widgets and Control Center?",

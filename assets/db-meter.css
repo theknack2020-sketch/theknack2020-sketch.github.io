@@ -1,0 +1,59 @@
+/* dB Meter product page 3.1: deep teal, titanium silver, and the dial's arc from teal through yellow to coral */
+.db-v31 { --db-teal: #5fe0d0; --db-teal-line: rgba(47, 212, 196, .36); --db-teal-soft: rgba(47, 212, 196, .12); --db-yellow: #ffd166; --db-yellow-line: rgba(255, 209, 102, .36); --db-yellow-soft: rgba(255, 209, 102, .1); --db-coral: #ff7a5c; --db-silver: #d5dcde; --db-silver-line: rgba(213, 220, 222, .2); --db-arc: linear-gradient(90deg, #2fd4c4, #7ed957 35%, #ffd166 62%, #ff6b57); --db-plate: linear-gradient(160deg, #0f2c33, #0a1d23 60%, #061318); }
+@media screen { .db-v31 { --accent: var(--db-teal); } }
+.db-v31 .door { background: radial-gradient(58rem 32rem at 82% -12%, rgba(47, 212, 196, .15), transparent 70%), radial-gradient(40rem 28rem at 2% 26%, rgba(18, 92, 108, .2), transparent 70%); }
+.db-v31 .app-icon { box-shadow: 0 0 0 1px rgba(255, 255, 255, .12), 0 24px 48px -18px rgba(0, 0, 0, .9), 0 0 64px -16px rgba(47, 212, 196, .5); }
+.db-v31 .app-meta { align-items: center; row-gap: .5rem; column-gap: .75rem; }
+.db-badge { display: inline-flex; align-items: center; gap: .5rem; padding: .2rem .8rem; border: 1px solid var(--db-teal-line); border-radius: 999px; background: var(--db-teal-soft); color: var(--db-teal); font-size: .875rem; font-weight: 600; }
+.db-badge::before { content: ""; inline-size: .45rem; block-size: .45rem; border-radius: 50%; background: #2fd4c4; box-shadow: 0 0 10px 2px rgba(47, 212, 196, .5); }
+.db-soon { display: inline-flex; align-items: center; padding: .2rem .75rem; border: 1px solid var(--db-yellow-line); border-radius: 999px; background: var(--db-yellow-soft); color: var(--db-yellow); font-size: .875rem; font-weight: 600; line-height: 1.6; letter-spacing: 0; white-space: nowrap; }
+.db-v31 h2 .db-soon { margin-inline-start: .5rem; font-size: .8125rem; vertical-align: middle; }
+.db-v31 .door-art { border-color: var(--db-silver-line); box-shadow: 0 50px 100px -60px rgba(47, 212, 196, .5); }
+@media (max-width: 40rem) { .db-v31 .door-art img { aspect-ratio: 3 / 2; } }
+
+/* galleries */
+.db-v31 .shot figure { margin: 0; }
+.db-v31 .shot img { block-size: auto; background: #06161b; box-shadow: 0 0 0 1px rgba(255, 255, 255, .08); }
+.db-v31 .shot figcaption { margin-block-start: .85rem; color: var(--ink2); font-size: .9688rem; font-weight: 520; line-height: 1.4; }
+.db-ipad .shots-head { padding-inline: 0; margin-block-end: .75rem; }
+.db-ipad .shots-head h2 { font-size: clamp(1.625rem, 1.25rem + 1.4vw, 2.25rem); }
+.db-ipad .shots { margin-block-start: 1.5rem; margin-inline: calc(-1 * var(--gut)); scroll-padding-inline: var(--gut); }
+.db-ipad .shots-track { padding-inline: var(--gut); }
+.db-ipad .shot { inline-size: min(74vw, 22.5rem); }
+.db-ipad .shot img { border-radius: 1.25rem; }
+@media (min-width: 70rem) {
+  .db-ipad .shots { margin-inline: 0; scroll-padding-inline: 0; border-radius: 1.25rem; }
+  .db-ipad .shots-track { padding-inline: 1px; }
+}
+
+/* coming in 3.1 */
+.db-cards { display: grid; gap: .9rem; grid-template-columns: minmax(0, 1fr); list-style: none; margin: 1.75rem 0 0; padding: 0; }
+.db-card { display: flex; gap: 1.1rem; min-inline-size: 0; padding: 1.25rem; border-radius: 1.35rem; border: 1px solid var(--db-silver-line); background: var(--db-plate); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .06); }
+.db-card h3 { margin: 0 0 .35rem; font-size: 1.125rem; font-weight: 620; letter-spacing: -.015em; color: var(--ink); }
+.db-card p { margin: 0; color: var(--ink2); font-size: .9688rem; line-height: 1.5; }
+.db-ico { flex: none; display: grid; place-items: center; inline-size: 2.75rem; block-size: 2.75rem; border-radius: .85rem; border: 1px solid var(--db-teal-line); background: var(--db-teal-soft); color: var(--db-teal); }
+.db-ico svg { inline-size: 1.4rem; block-size: 1.4rem; }
+.db-card:nth-child(3n+2) .db-ico { border-color: var(--db-yellow-line); background: var(--db-yellow-soft); color: var(--db-yellow); }
+.db-card:nth-child(3n) .db-ico { border-color: rgba(255, 122, 92, .36); background: rgba(255, 122, 92, .1); color: #ff9d86; }
+@media (min-width: 48rem) {
+  .db-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem; }
+  .db-card { flex-direction: column; padding: 1.4rem; }
+}
+
+/* pricing */
+.db-plans { display: grid; gap: 1.25rem; grid-template-columns: minmax(0, 1fr); margin-block: 1.75rem 1.25rem; }
+@media (min-width: 40rem) { .db-plans { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.db-plan { position: relative; padding: 1.6rem 1.5rem 1.5rem; border: 1px solid var(--db-silver-line); border-radius: 1.35rem; background: linear-gradient(180deg, #0f2a31, #08191e); }
+.db-plan.best { border-color: var(--db-teal-line); background: linear-gradient(180deg, rgba(47, 212, 196, .1), #08191e 62%); box-shadow: 0 30px 70px -42px rgba(47, 212, 196, .5); }
+.db-plan.best::after { content: ""; position: absolute; inset-inline: 1.5rem; inset-block-end: 0; block-size: 2px; border-radius: 2px; background: var(--db-arc); }
+.db-plan .tag { position: absolute; inset-block-start: -.8rem; inset-inline-end: 1.25rem; padding: .18rem .75rem; border-radius: 999px; background: linear-gradient(180deg, #7ae8da, #2fc4b5); color: #03201d; font-size: .8125rem; font-weight: 700; }
+.db-v31 .db-plan h3 { margin: 0 0 .7rem; color: var(--db-silver); font-size: 1rem; font-weight: 600; letter-spacing: 0; }
+.db-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .5rem; margin: 0 0 .9rem; }
+.db-v31 .db-price b { color: var(--ink); font-size: clamp(2.25rem, 1.8rem + 1.6vw, 2.9rem); font-weight: 680; line-height: 1; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.db-v31 .db-plan.best .db-price b { color: var(--db-teal); }
+.db-price span { color: var(--ink2); font-size: .95rem; }
+.db-trial { margin: 0; font-size: .9375rem; line-height: 1.45; }
+.db-plan.best .db-trial { color: #bfe9e3; }
+.db-v31 .versions li:first-child .ver { color: var(--db-yellow); }
+
+@media print { .db-card, .db-plan { background: none !important; } .db-badge, .db-soon, .db-plan * { color: #000 !important; } .db-ipad .shots { display: none !important; } }
