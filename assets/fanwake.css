@@ -1,0 +1,53 @@
+/* FanWake product page 3.2: midnight indigo, champagne gold, coral and amber sunrise */
+.fw-v32 { --fw-gold: #e6c98a; --fw-gold-line: rgba(214, 184, 120, .36); --fw-gold-soft: rgba(214, 184, 120, .12); --fw-coral: #ff7a59; --fw-coral-line: rgba(255, 122, 89, .36); --fw-plate: linear-gradient(160deg, #1b1d3a, #12142b 60%, #0c0d1e); }
+.fw-v32 .door { background: radial-gradient(58rem 32rem at 82% -12%, rgba(255, 122, 89, .12), transparent 70%), radial-gradient(40rem 28rem at 2% 26%, rgba(214, 184, 120, .08), transparent 70%); }
+.fw-v32 .app-icon { box-shadow: 0 0 0 1px rgba(255, 255, 255, .12), 0 24px 48px -18px rgba(0, 0, 0, .9), 0 0 64px -16px rgba(255, 150, 80, .5); }
+.fw-v32 .app-meta { align-items: center; }
+.fw-badge { display: inline-flex; align-items: center; gap: .5rem; padding: .2rem .8rem; border: 1px solid var(--fw-gold-line); border-radius: 999px; background: var(--fw-gold-soft); color: var(--fw-gold); font-size: .875rem; font-weight: 600; }
+.fw-badge::before { content: ""; inline-size: .45rem; block-size: .45rem; border-radius: 50%; background: linear-gradient(135deg, #ff6b5b, #ffb347); box-shadow: 0 0 10px 2px rgba(255, 150, 80, .5); }
+.fw-v32 .door-art { border-color: var(--fw-gold-line); box-shadow: 0 50px 100px -60px rgba(255, 150, 80, .5); }
+@media (max-width: 40rem) { .fw-v32 .door-art img { aspect-ratio: 3 / 2; } }
+
+/* galleries */
+.fw-v32 .shot figure { margin: 0; }
+.fw-v32 .shot img { block-size: auto; background: #0f1124; box-shadow: 0 0 0 1px rgba(255, 255, 255, .08); }
+.fw-v32 .shot figcaption { margin-block-start: .85rem; color: var(--ink2); font-size: .9688rem; font-weight: 520; line-height: 1.4; }
+.fw-ipad .shots-head { padding-inline: 0; margin-block-end: .75rem; }
+.fw-ipad .shots-head h2 { font-size: clamp(1.625rem, 1.25rem + 1.4vw, 2.25rem); }
+.fw-ipad .shots { margin-block-start: 1.5rem; margin-inline: calc(-1 * var(--gut)); scroll-padding-inline: var(--gut); }
+.fw-ipad .shots-track { padding-inline: var(--gut); }
+.fw-ipad .shot { inline-size: min(74vw, 22.5rem); }
+.fw-ipad .shot img { border-radius: 1.25rem; }
+@media (min-width: 70rem) {
+  .fw-ipad .shots { margin-inline: 0; scroll-padding-inline: 0; border-radius: 1.25rem; }
+  .fw-ipad .shots-track { padding-inline: 1px; }
+}
+
+/* what 2.2 brings */
+.fw-cards { display: grid; gap: .9rem; grid-template-columns: minmax(0, 1fr); list-style: none; margin: 1.75rem 0 0; padding: 0; }
+.fw-card { display: flex; gap: 1.1rem; min-inline-size: 0; padding: 1.25rem; border-radius: 1.35rem; border: 1px solid var(--line2); background: var(--fw-plate); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .05); }
+.fw-card h3 { margin: 0 0 .35rem; font-size: 1.125rem; font-weight: 620; letter-spacing: -.015em; color: var(--ink); }
+.fw-card p { margin: 0; color: var(--ink2); font-size: .9688rem; line-height: 1.5; }
+.fw-ico { flex: none; display: grid; place-items: center; inline-size: 2.75rem; block-size: 2.75rem; border-radius: .85rem; border: 1px solid var(--fw-coral-line); background: rgba(255, 122, 89, .1); color: #ffb08f; }
+.fw-ico svg { inline-size: 1.4rem; block-size: 1.4rem; }
+@media (min-width: 48rem) {
+  .fw-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem; }
+  .fw-card { flex-direction: column; padding: 1.4rem; }
+}
+
+/* pricing */
+.fw-plans { display: grid; gap: 1.25rem; grid-template-columns: minmax(0, 1fr); margin-block: 1.75rem 1.25rem; }
+@media (min-width: 40rem) { .fw-plans { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.fw-plan { position: relative; padding: 1.6rem 1.5rem 1.5rem; border: 1px solid var(--line2); border-radius: 1.35rem; background: linear-gradient(180deg, #1a1c38, #101226); }
+.fw-plan.best { border-color: var(--fw-gold-line); background: linear-gradient(180deg, rgba(214, 184, 120, .09), #101226 62%); box-shadow: 0 30px 70px -42px rgba(214, 184, 120, .5); }
+.fw-plan .tag { position: absolute; inset-block-start: -.8rem; inset-inline-end: 1.25rem; padding: .18rem .75rem; border-radius: 999px; background: linear-gradient(180deg, #f0dba6, #cfae6c); color: #1d1709; font-size: .8125rem; font-weight: 700; }
+.fw-v32 .fw-plan h3 { margin: 0 0 .7rem; color: var(--ink2); font-size: 1rem; font-weight: 600; letter-spacing: 0; }
+.fw-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .5rem; margin: 0 0 .9rem; }
+.fw-v32 .fw-price b { color: var(--ink); font-size: clamp(2.25rem, 1.8rem + 1.6vw, 2.9rem); font-weight: 680; line-height: 1; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.fw-plan.best .fw-price b { color: var(--fw-gold); }
+.fw-price span { color: var(--ink3); font-size: .95rem; }
+.fw-trial { margin: 0; font-size: .9375rem; line-height: 1.45; }
+.fw-plan.best .fw-trial { color: #e3d3ae; }
+.fw-v32 .versions li:first-child .ver { color: var(--fw-gold); }
+
+@media print { .fw-card, .fw-plan { background: none !important; } .fw-badge, .fw-plan * { color: #000 !important; } .fw-ipad .shots { display: none !important; } }

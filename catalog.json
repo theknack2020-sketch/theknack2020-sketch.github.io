@@ -3844,8 +3844,8 @@
       "requires": "iOS 17.0 or later; iPadOS 17.0 or later on iPad",
       "app_store_category": "Utilities (also listed under Lifestyle)",
       "app_languages": "English",
-      "version": "3.1.0",
-      "price": "Free to download. Everything listed under Included works without FanWake Pro. FanWake Pro is optional; its purchase options and the price in your currency are shown in the app and on the App Store before you confirm.",
+      "version": "3.2.0",
+      "price": "Free to download. Everything listed under Included works without FanWake Pro. FanWake Pro is an optional auto-renewing subscription: $4.99 a month or $39.99 a year, both with a 7-day free trial for new subscribers. The price in your currency is shown in the app and on the App Store before you confirm.",
       "download_price": "Free",
       "offline": "Yes. Everything the app does runs on the device. Buying or restoring FanWake Pro and the system rating request go through Apple, and web pages open only when you tap a link.",
       "account": "No. There is no account and no ads.",
@@ -3855,6 +3855,78 @@
       },
       "features": [
         {
+          "heading": "What FanWake 3.2 brings",
+          "paragraphs": [
+            "Version 3.2 redraws FanWake around its new icon on iPhone and iPad, and adds quicker ways to set an alarm and to check it before it rings.",
+            "The icon is a gold chronograph dial on midnight indigo, with coral and amber at its heart. The app follows it: midnight indigo in Dark Mode, warm paper in Light Mode, champagne gold for the controls, and coral and amber for the flash.",
+            "The home screen shows your next alarm on a dial in its own two colors, with “Rings in” and the time left, and what it will do: sound, flash, challenge and flashlight.",
+            "One tap sets an alarm 10, 20 or 30 minutes from now, or in an hour. Undo is there for a few seconds.",
+            "Swipe an alarm to the right, or press and hold it. The copy opens in the editor, and nothing is set until you save.",
+            "In the editor, Preview plays the alarm’s flash and sound together, and another button plays the sound. The snooze length, 3, 5, 7 or 10 minutes and used by every alarm, can now be set there too.",
+            "If FanWake may not set alarms on iOS 26, or notifications are off, the home screen says so and has one button to fix it.",
+            "On iPad, the home screen, the alarm editor, Stats and Settings use two columns, and themes and color pairs sit in grids. Screens are improved for larger text on iPhone and iPad.",
+            "A new color pair, the default for new alarms, brings the set to 25. During setup you also choose the time and colors of your first alarm.",
+            "Your alarms, themes, streak and settings stay as they are. Flashing-light safety is unchanged too: FanWake changes color at most twice a second, and Reduce Flash is still in Settings."
+          ],
+          "items": [],
+          "subsections": [
+            {
+              "name": "The Sunrise Chronograph icon, and a design to match",
+              "points": [
+                "The icon is a gold chronograph dial on midnight indigo, with coral and amber at its heart. The app follows it: midnight indigo in Dark Mode, warm paper in Light Mode, champagne gold for the controls, and coral and amber for the flash."
+              ]
+            },
+            {
+              "name": "Your next alarm on the dial",
+              "points": [
+                "The home screen shows your next alarm on a dial in its own two colors, with “Rings in” and the time left, and what it will do: sound, flash, challenge and flashlight."
+              ]
+            },
+            {
+              "name": "Quick alarms",
+              "points": [
+                "One tap sets an alarm 10, 20 or 30 minutes from now, or in an hour. Undo is there for a few seconds."
+              ]
+            },
+            {
+              "name": "Duplicate an alarm",
+              "points": [
+                "Swipe an alarm to the right, or press and hold it. The copy opens in the editor, and nothing is set until you save."
+              ]
+            },
+            {
+              "name": "See it and hear it first",
+              "points": [
+                "In the editor, Preview plays the alarm’s flash and sound together, and another button plays the sound. The snooze length, 3, 5, 7 or 10 minutes and used by every alarm, can now be set there too."
+              ]
+            },
+            {
+              "name": "You know whether it can ring",
+              "points": [
+                "If FanWake may not set alarms on iOS 26, or notifications are off, the home screen says so and has one button to fix it."
+              ]
+            },
+            {
+              "name": "Two columns on iPad, more room for larger text",
+              "points": [
+                "On iPad, the home screen, the alarm editor, Stats and Settings use two columns, and themes and color pairs sit in grids. Screens are improved for larger text on iPhone and iPad."
+              ]
+            },
+            {
+              "name": "Coral and amber",
+              "points": [
+                "A new color pair, the default for new alarms, brings the set to 25. During setup you also choose the time and colors of your first alarm."
+              ]
+            },
+            {
+              "name": "Everything carries over",
+              "points": [
+                "Your alarms, themes, streak and settings stay as they are. Flashing-light safety is unchanged too: FanWake changes color at most twice a second, and Reduce Flash is still in Settings."
+              ]
+            }
+          ]
+        },
+        {
           "heading": "What it does",
           "paragraphs": [],
           "items": [
@@ -3862,15 +3934,19 @@
             "On iOS 17 to 25, with notifications allowed, each alarm is a time-sensitive notification that repeats every 30 seconds for about five minutes, even in Focus, and tapping it starts the flash. FanWake can plan these repeats only for the soonest alarm times, counted from the last time FanWake ran (opened, or Stop, Snooze or a tap on its notification): about the next six alarm times when you have one to three alarms (six mornings with one daily alarm, two mornings with three), fewer with alarms on chosen days, with many alarms, or while an alarm is snoozed or ringing. After that an alarm may ring only once, and with very many alarms some may not ring at all, in which case FanWake warns you on its home screen. Each time FanWake runs, it plans the repeats again.",
             "Left open on its bedside clock, on the charger, FanWake takes the screen with the flash at alarm time, with sound even on silent.",
             "Snooze rings again even when FanWake is closed, and alarms keep their time when you travel.",
+            "Quick alarms ring 10, 20 or 30 minutes from now, or in an hour, with one tap, and Undo is offered for a few seconds.",
+            "Any alarm can be duplicated: swipe it to the right, or press and hold it, then edit the copy and save.",
+            "The editor plays an alarm’s flash and sound together before you save, and also holds the snooze length, one setting used by every alarm.",
+            "If FanWake may not set alarms on iOS 26, or notifications are off, the home screen says so and has one button to fix it.",
             "Your two colors take turns on the screen, between a solid bar at the top with the time and one at the bottom with Stop and Snooze.",
             "Slow and Medium speeds are included; Fast and Accelerating come with FanWake Pro.",
             "The flashlight blinks with every change, switched on or off for each alarm, on an iPhone or an iPad that has a camera flash.",
             "The phone buzzes on every change, and the sound builds over 30 seconds: Classic, Digital, Gentle or Random.",
             "Math (add or multiply two numbers) and Shake (shake the phone 15 times) are included; Typing (type a short phrase) and Memory (match 6 pairs of colors) come with FanWake Pro, or you can use no challenge at all.",
             "On iOS 26 the Lock Screen always shows Stop; on an alarm with a challenge, Stop brings the alarm back two minutes later, up to 10 times, until you finish the challenge in FanWake.",
-            "24 color pairs and 26 ready-made themes, or any two colors you like with FanWake Pro.",
+            "25 color pairs and 26 ready-made themes, or any two colors you like with FanWake Pro.",
             "Make and edit your own themes: 5 saved without FanWake Pro, unlimited with it.",
-            "Your next alarm, in its own colors, is the home screen, and Preview shows its flash.",
+            "Your next alarm sits on the home screen’s dial in its own two colors, with how long until it rings and what it will do, and Preview shows its flash.",
             "A large, dim clock with your next alarm under it, opened from Settings or by saying “Start bedside in FanWake”.",
             "5 sleep sounds with a 15 to 90 minute timer, which stop when an alarm rings, and a bedtime timer that sets the alarm for how long you want to sleep.",
             "A wake-up streak, a streak freeze for one missed morning, and goals at 7, 14, 30, 60 and 100 days.",
@@ -3884,6 +3960,15 @@
                 "On iOS 17 to 25, with notifications allowed, each alarm is a time-sensitive notification that repeats every 30 seconds for about five minutes, even in Focus, and tapping it starts the flash. FanWake can plan these repeats only for the soonest alarm times, counted from the last time FanWake ran (opened, or Stop, Snooze or a tap on its notification): about the next six alarm times when you have one to three alarms (six mornings with one daily alarm, two mornings with three), fewer with alarms on chosen days, with many alarms, or while an alarm is snoozed or ringing. After that an alarm may ring only once, and with very many alarms some may not ring at all, in which case FanWake warns you on its home screen. Each time FanWake runs, it plans the repeats again.",
                 "Left open on its bedside clock, on the charger, FanWake takes the screen with the flash at alarm time, with sound even on silent.",
                 "Snooze rings again even when FanWake is closed, and alarms keep their time when you travel."
+              ]
+            },
+            {
+              "name": "Setting an alarm",
+              "points": [
+                "Quick alarms ring 10, 20 or 30 minutes from now, or in an hour, with one tap, and Undo is offered for a few seconds.",
+                "Any alarm can be duplicated: swipe it to the right, or press and hold it, then edit the copy and save.",
+                "The editor plays an alarm’s flash and sound together before you save, and also holds the snooze length, one setting used by every alarm.",
+                "If FanWake may not set alarms on iOS 26, or notifications are off, the home screen says so and has one button to fix it."
               ]
             },
             {
@@ -3905,9 +3990,9 @@
             {
               "name": "Colors",
               "points": [
-                "24 color pairs and 26 ready-made themes, or any two colors you like with FanWake Pro.",
+                "25 color pairs and 26 ready-made themes, or any two colors you like with FanWake Pro.",
                 "Make and edit your own themes: 5 saved without FanWake Pro, unlimited with it.",
-                "Your next alarm, in its own colors, is the home screen, and Preview shows its flash."
+                "Your next alarm sits on the home screen’s dial in its own two colors, with how long until it rings and what it will do, and Preview shows its flash."
               ]
             },
             {
@@ -3969,7 +4054,11 @@
         },
         {
           "question": "Do I need FanWake Pro?",
-          "answer": "No. 3 alarms, 24 color pairs and 26 themes, Slow and Medium flash, the Math and Shake challenges, the bedside clock and sleep sounds work without FanWake Pro. If FanWake Pro ends, every alarm you set keeps ringing as you set it."
+          "answer": "No. 3 alarms, 25 color pairs and 26 themes, Slow and Medium flash, the Math and Shake challenges, the bedside clock and sleep sounds work without FanWake Pro. If FanWake Pro ends, every alarm you set keeps ringing as you set it."
+        },
+        {
+          "question": "How much does FanWake Pro cost?",
+          "answer": "FanWake Pro costs $4.99 a month or $39.99 a year, both with a 7-day free trial for new subscribers. These are US prices; the App Store shows your local price before you confirm. FanWake itself is free to download, and everything listed under Included works without FanWake Pro."
         }
       ],
       "legal": {
